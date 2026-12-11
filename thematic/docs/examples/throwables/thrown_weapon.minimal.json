@@ -1,0 +1,15 @@
+{
+  "_comment": "Goes in data/<ns>/throwables/<id>.json. A thrown club: it flies straight (no gravity), bounces off blocks per axis (off a floor only its rise turns, kept at 0.6; off a wall only the part into it, kept at 0.7; never slower than 0.6), turns home once 30 blocks from where it left, and a body its thrower may not hit turns it home rather than being struck.",
+  "model": "mypack:club",
+  "velocity": 2.0,
+  "gravity": 0,
+  "damage": 6,
+  "discard_on_entity_hit": false,
+  "item_source": "using",
+  "thrown_item": { "pickup": "owner" },
+  "bounce": { "vertical": 0.6, "horizontal": 0.7, "min_speed": 0.6 },
+  "max_bounces": 3,
+  "return": { "after_ticks": -1, "on_entity_hit": true, "max_distance": 30, "speed": 1.8, "catch_distance": 2.0, "noclip": true },
+  "on_refused_hit": "return",
+  "on_entity_hit": [ { "type": "thematic:projectile_damage" } ]
+}

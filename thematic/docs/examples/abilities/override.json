@@ -1,0 +1,7 @@
+{
+  "_comment": "The other kind of abilities/ file: no \"type\", an \"identifier\" of an ability that already exists, and new options/assets for it. It changes that ability everywhere (every suit that has it). To give one hero a variant, make a new id instead (ability.minimal.json).",
+  "identifier": "heat_vision",
+  "assets": {
+    "beam": { "startColor": "#FFFFFF", "endColor": "#FF3300" }
+  }
+}

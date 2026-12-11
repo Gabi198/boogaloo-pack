@@ -1,0 +1,5 @@
+{
+  "abilities": [
+    {"identifier": "weakness_fire_damaging", "keybind": "key.thematic.passive"}
+  ]
+}

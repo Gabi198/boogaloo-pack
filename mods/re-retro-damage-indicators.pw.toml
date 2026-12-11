@@ -1,0 +1,13 @@
+name = "Re-Retro Damage Indicators"
+filename = "retrodamageindicators-1.21.1-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ed7c24a89a708a4a04545d0eb105ac77b376d060"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10145366
+project-id = 1456876

@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. Stairs from a block of your own: base is the block they take their explosion and walk-on behaviour from (a data block must sort before these stairs by id). The slab, wall, fence, pane and carpet types need only a type and a copy the same way.",
+  "type": "thematic:stairs",
+  "copy": "minecraft:calcite",
+  "base": "minecraft:calcite"
+}

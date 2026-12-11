@@ -1,0 +1,4 @@
+{
+  "_comment": "A new ability id (the file name) built from an existing type: here Thematic's leap. Pick any type from DOCS/ability-types.md; its fields go next to \"type\". Name it in assets/thematic/lang/en_us.json.",
+  "type": "thematic:leaping_ability"
+}

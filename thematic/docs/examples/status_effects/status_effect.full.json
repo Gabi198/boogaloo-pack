@@ -1,0 +1,33 @@
+{
+  "_comment": "Thematic's own frozen effect: an attribute modifier per level (give it your own uuid), the powder-snow shiver (freeze_ticks), a tick_interval, and a level that follows the time left (amplifier_by_duration: [ticks left, level] pairs). docs/content-types.md lists every status effect field.",
+  "category": "harmful",
+  "color": "#04BEFF",
+  "tick_interval": 1,
+  "attribute_modifiers": [
+    {
+      "attribute": "minecraft:generic.movement_speed",
+      "uuid": "7107DE5E-7CE8-4030-940E-514C1F160891",
+      "amount": -0.5,
+      "operation": "multiply_total"
+    }
+  ],
+  "freeze_ticks": 20,
+  "amplifier_by_duration": [
+    [
+      0,
+      0
+    ],
+    [
+      100,
+      1
+    ],
+    [
+      140,
+      2
+    ],
+    [
+      180,
+      3
+    ]
+  ]
+}

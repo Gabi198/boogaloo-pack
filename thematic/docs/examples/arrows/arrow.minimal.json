@@ -1,0 +1,7 @@
+{
+  "_comment": "Goes in data/<ns>/arrows/<id>.json. The least that works: an arrow drawn with its own geo model (geo/entity/<id>.geo.json) that freezes what it lands near and breaks on impact.",
+  "on_impact": [
+    { "type": "thematic:freeze" }
+  ],
+  "break_on_impact": true
+}

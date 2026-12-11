@@ -1,0 +1,24 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A decoy double: summon it with thematic:summon (its place, health, lasts and echo_melee come from the summon) and it walks near its owner on its own legs, flies when he flies, mirrors his phase, shows his moves, punches what stands beside it for its share of his hit, and bursts when it is destroyed. It goes when he loses the decoy move, or after 30 seconds. It is tinted blue and a little see-through, and a blow that hurts it hurts him too.",
+  "type": "thematic:owner_copy",
+  "size": [0.6, 1.8],
+  "attributes": {
+    "minecraft:generic.max_health": 30,
+    "minecraft:generic.movement_speed": 0.34,
+    "minecraft:generic.follow_range": 48
+  },
+  "copy": "live",
+  "lifespan": 600,
+  "owner_ability": "decoy",
+  "hittable": true,
+  "solid": true,
+  "hurts_owner": true,
+  "suit": true,
+  "tint": "#88aaff",
+  "alpha": 0.8,
+  "draw_alpha": 1,
+  "phased": true,
+  "targetable": true,
+  "station": { "leash": 16, "regroup": 7, "regroup_every": 60, "loose": 3, "spread": 3, "punch_reach": 2.5, "punch_every": 20 },
+  "death_burst": { "radius": 3, "knockback": 0.45, "sunlight_scaled": false }
+}

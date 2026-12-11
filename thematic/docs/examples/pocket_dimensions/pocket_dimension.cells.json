@@ -1,0 +1,66 @@
+{
+  "dimension": "thematic:speed_force",
+  "spawn": [
+    30000,
+    66,
+    30000
+  ],
+  "stay": {
+    "min": 6000,
+    "max": 6000
+  },
+  "gravity": 0.3,
+  "cells": {
+    "seed": 7,
+    "size": 96,
+    "radius": 4,
+    "bubble": {
+      "min": 10,
+      "max": 18
+    },
+    "thickness": 1,
+    "lumps": {
+      "min": 0,
+      "max": 2
+    },
+    "windows": {
+      "min": 1,
+      "max": 3
+    },
+    "stones": {
+      "min": 2,
+      "max": 4
+    },
+    "orbitals": {
+      "min": 1,
+      "max": 2
+    },
+    "shells": [
+      "minecraft:cyan_stained_glass",
+      "minecraft:magenta_stained_glass"
+    ],
+    "core": "minecraft:sea_lantern"
+  },
+  "look": {
+    "pulse": {
+      "period": 2.0,
+      "strength": 0.3
+    },
+    "motes": [
+      {
+        "particle": "minecraft:end_rod",
+        "per_second": 8,
+        "radius": 12,
+        "drift": 0.012
+      }
+    ],
+    "fog": {
+      "colors": [
+        "#0b3f1f",
+        "#0b2a52"
+      ],
+      "amount": 0.05,
+      "scale": 160
+    }
+  }
+}

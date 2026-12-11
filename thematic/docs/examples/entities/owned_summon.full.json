@@ -1,0 +1,26 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A strike fighter: summon it with a target (summon(\"<ns>:<id>\", { target: \"locked\", lasts: 20, damage: 16, options: { extra_shots: 2 } })) and it circles the target 40 blocks out, dives on it every few seconds firing its gun, and fires five homing missiles at it over its flight, trailing its owner's corps colour; shot down it explodes without breaking blocks. Health, flying speed and follow range are the shared attributes (a fixed-wing flier flies at its flying_speed, 0.4 unless set).",
+  "type": "thematic:owned_summon",
+  "size": [3.0, 1.5],
+  "track_range": 8,
+  "attributes": {
+    "minecraft:generic.max_health": 80,
+    "minecraft:generic.flying_speed": 1.5,
+    "minecraft:generic.follow_range": 96
+  },
+  "render": { "model": "thematic:jet", "texture": "thematic:textures/item/construct.png" },
+  "base": "fixed_wing",
+  "lifespan": 400,
+  "damage": 12,
+  "tint_from_owner": true,
+  "orbit": { "radius": 40, "radius_jitter": 8, "height": 16, "height_jitter": 4 },
+  "strafe": { "first_after": 40, "first_jitter": 20, "again_after": 60, "again_jitter": 40, "pass_height": 5, "overshoot": 25 },
+  "attack": {
+    "ranged": { "shot": "thematic:missile_entity", "count": 3, "every": 40, "jitter": 10, "speed": 8, "homing": 0.9 },
+    "strafe_fire": { "shot": "thematic:laser_entity", "damage_share": 0.1, "speed": 4.5, "sound": "thematic:m134minigun" },
+    "death_explosion": { "radius": 2.5, "fire": false, "break_blocks": false }
+  },
+  "trail": { "particle": "minecraft:smoke", "every": 2 },
+  "sounds": { "ambient": "minecraft:entity.phantom.ambient", "volume": 0.5 },
+  "look": { "glow": true, "tint_from_trail": true, "render_distance": 128 }
+}

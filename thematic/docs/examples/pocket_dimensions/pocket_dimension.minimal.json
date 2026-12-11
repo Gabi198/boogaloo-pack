@@ -1,0 +1,4 @@
+{
+  "_comment": "Goes in data/<ns>/pocket_dimensions/<id>.json; the file name is the pocket's id. The least that works: a pocket in an existing world (its dimension JSON and dimension_type are vanilla data). The wearer lands at [0, 64, 0], stays 800 to 1000 ticks and is brought back; nothing is built.",
+  "dimension": "minecraft:the_end"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "supplementaries:item/cannon_boat/wan_ancient_beasts/cannon_boat_ginkgo"
+  }
+}

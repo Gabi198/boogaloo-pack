@@ -1,0 +1,13 @@
+name = "KubeJS Oritech"
+filename = "kubejs_oritech-neoforge-1.21.1-0.4.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5b518ea975c400e50ae8c2a844608773c91f6139"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9698606
+project-id = 1153301

@@ -1,0 +1,8 @@
+{
+  "_comment": "A gadget: the 'item' block also registers item <namespace>:<id> (restart needed for new items). Reuses the batarang's model. Thrown with the gadget key from the gadget inventory.",
+  "model": "thematic:gadget_batarang",
+  "damage": 4,
+  "cooldown": 1,
+  "item": { "max_count": 1 },
+  "on_entity_hit": [ { "type": "thematic:projectile_damage" } ]
+}

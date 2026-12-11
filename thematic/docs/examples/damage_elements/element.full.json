@@ -1,0 +1,8 @@
+{
+  "_comment": "Every field an element takes (this is the engine's fire.json, plus a type). A hit counts as fire when its damage type is thematic:fire, when it is in minecraft:is_fire (lava, burning, fireballs) or thematic:is_fire, or when it is one of types. Written as data/thematic/damage_elements/fire.json in a pack, it replaces the engine's fire for that world.",
+  "type": "thematic:element",
+  "damage_type": "thematic:fire",
+  "tags": ["minecraft:is_fire"],
+  "types": ["minecraft:hot_floor"],
+  "color": "red"
+}

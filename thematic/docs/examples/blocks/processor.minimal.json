@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A press worked by hand: using it with an item that makes one of the recipe type's recipes puts one in, it works for 100 ticks, and using it empty-handed takes the result. The recipe type must be registered (vanilla's, or a mod's own).",
+  "type": "thematic:processor",
+  "copy": "minecraft:iron_block",
+  "processor": { "recipe_type": "mypack:pressing", "interaction": "in_world", "time": 100 }
+}

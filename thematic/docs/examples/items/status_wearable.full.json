@@ -1,0 +1,67 @@
+{
+  "_comment": "Goes in data/<ns>/items/<id>.json. A head item worn for show: equips from the hand, stays on under a suit (suit_head_allowed), and runs while_worn every tick (a wisp of smoke 10% of ticks, a puff every 3 s through a stack timer). Flags and hooks retune on /reload; render fields (model, geo_subtype, texture) need a restart. Other flags: stun, curses, cancel_swing, clear_on_owner_respawn, expires_unless_owner_active, tint_from_nbt, name_key.",
+  "type": "thematic:status_wearable",
+  "max_damage": 5,
+  "suit_head_allowed": true,
+  "equip_on_use": true,
+  "model": "thematic:cig",
+  "geo_subtype": "armor",
+  "texture": "thematic:textures/armor/constantine.png",
+  "while_worn": [
+    {
+      "type": "thematic:if",
+      "if": {
+        "chance": 0.1
+      },
+      "do": [
+        {
+          "type": "thematic:particles",
+          "particle": "minecraft:smoke",
+          "from": {
+            "point": "eyes",
+            "offset": [
+              0.25,
+              0.1,
+              0.25
+            ],
+            "relative": "world"
+          },
+          "count": 1,
+          "spread": 0.05,
+          "speed": 0.02
+        }
+      ]
+    },
+    {
+      "type": "thematic:if",
+      "if": {
+        "not": {
+          "stack_timer": "puff"
+        }
+      },
+      "do": [
+        {
+          "type": "thematic:stack_state",
+          "key": "puff",
+          "op": "start_timer",
+          "seconds": 3
+        },
+        {
+          "type": "thematic:particles",
+          "particle": "minecraft:smoke",
+          "from": "eyes",
+          "forward": 1.5,
+          "y_offset": -0.15,
+          "scatter": {
+            "across": 0.3,
+            "up": 0.3
+          },
+          "bursts": 3,
+          "count": 1,
+          "spread": 0.02,
+          "speed": 0.01
+        }
+      ]
+    }
+  ]
+}

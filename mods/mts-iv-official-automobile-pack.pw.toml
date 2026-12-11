@@ -1,0 +1,13 @@
+name = "Immersive Vehicles - Official Automobile Pack - [OAmP] - Best Cars Race and new cars Ultimate Drive"
+filename = "OAmP-1.21.1-V4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d9fb17410f527462900eb65c9c16eddfe5ac8799"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10156549
+project-id = 1387229

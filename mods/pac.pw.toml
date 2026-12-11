@@ -1,0 +1,13 @@
+name = "PAC"
+filename = "pac-1.0.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "81cfc8052d1cb03febeaeada1d06cd728ea4f9b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9342060
+project-id = 1545585

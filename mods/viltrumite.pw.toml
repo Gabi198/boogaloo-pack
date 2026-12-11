@@ -1,0 +1,13 @@
+name = "Viltrumite"
+filename = "viltrumitecore-1.12.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "18d6d7b1c0051d41e5238772474e73ee4225673b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10113853
+project-id = 1553010

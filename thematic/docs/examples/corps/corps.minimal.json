@@ -1,0 +1,5 @@
+{
+  "_comment": "A corps: the colour a Lantern-style ring, its meter and its constructs wear. Only prefix and color are needed; goes to data/<ns>/corps/<id>.json.",
+  "prefix": "sapphire",
+  "color": "violet"
+}

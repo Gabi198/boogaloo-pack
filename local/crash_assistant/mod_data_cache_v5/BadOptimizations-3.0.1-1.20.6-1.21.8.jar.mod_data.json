@@ -1,0 +1,1 @@
+{"fileSize":122050,"lastModifiedMillis":1797007269688,"mod":{"jarName":"BadOptimizations-3.0.1-1.20.6-1.21.8.jar","modId":"badoptimizations","name":"BadOptimizations","version":"3.0.1","mixinConfigs":["badoptimizations-fabric.mixins.json","badoptimizations-forge.mixins.json"],"jarJarMods":[],"curseForgeHash":1383953985,"modrinthHash":"80bcb46057b0f7b8c0e4995f5408d894af994257"}}

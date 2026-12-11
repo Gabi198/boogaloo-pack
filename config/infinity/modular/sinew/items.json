@@ -1,0 +1,12 @@
+{
+	"elements": [
+		{
+			"weight": 1.0,
+			"key": "sinew:debug_mount_summoner"
+		},
+		{
+			"weight": 1.0,
+			"key": "sinew:debug_summoner"
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "thematic:ingredient",
+  "max_count": 16,
+  "rarity": "uncommon",
+  "fireproof": true,
+  "creative_tab": "thematic:ingredients",
+  "creative_order": 6500
+}

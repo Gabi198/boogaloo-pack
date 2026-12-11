@@ -1,0 +1,8 @@
+{
+  "_comment": "Throwing cards: using the stack throws as many as it holds, up to three, in a fan along the look (throw_held count), and takes that many.",
+  "type": "thematic:weapon",
+  "max_count": 16,
+  "on_use": [
+    { "type": "thematic:throw_held", "entity": "minecraft:snowball", "count": { "from_stack": true, "max": 3 } }
+  ]
+}

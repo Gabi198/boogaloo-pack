@@ -1,0 +1,37 @@
+{
+  "_comment": "Goes in data/<ns>/flight_profiles/<id>.json and is named by a suit's \"flight_profile\". A heavy jetpack flyer, to show the knobs that make a machine feel heavy. Fields: DOCS/addon-format.md section Flight profiles. /reload picks up edits without a restart. You supply: a suit that names it (\"flight_profile\": \"my_pack:jetpack_heavy\"); no art is needed.",
+  "parent": "thematic:jetpack",
+  "hover": {
+    "_comment": "0.175 is Thematic's normal hover. Lower is a drift, higher is a shove.",
+    "speed": 0.14
+  },
+  "fast": {
+    "_comment": "0.375 is Thematic's normal fast flight. acceleration is how hard the velocity is pulled toward where they are looking. turnRate is the most degrees a tick the thrust may swing toward the look (0: unlimited); 3 to 5 makes a heavy flyer drift wide through a turn.",
+    "speed": 0.45,
+    "acceleration": 0.2,
+    "responsiveness": 0.06,
+    "turnRate": 4.0
+  },
+  "lean": {
+    "_comment": "How far the body lays over, and how quickly it gets there. fastPitchBias noses it further down than level in fast flight (degrees). stepTicks and snapDegrees make the attitude change in clicks, like a servo, instead of a glide: 0 for both is the smooth default.",
+    "maxTilt": 22.0,
+    "springIn": 0.2,
+    "fastPitchBias": 12,
+    "stepTicks": 2,
+    "snapDegrees": 5
+  },
+  "poses": {
+    "_comment": "style \"propelled\" is a thruster flyer: legs together and trailing, arms stiff. armBack sweeps the arms back at full speed, armOut stands them off the body while hovering, armHover is their pitch at rest (negative: forward), armTwist turns the palms (mirrored, so rearward when swept back).",
+    "style": "propelled",
+    "legTilt": 8,
+    "bob": 0,
+    "armBack": 30,
+    "armOut": 10,
+    "armHover": -10,
+    "armTwist": 40
+  },
+  "effects": {
+    "_comment": "Speed lines are off by default (speedLineRate 0). Give the profile a rate to bring them back: expected lines per tick at full lean and full speed.",
+    "speedLineRate": 0
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_comment": "Every field thematic:melee reads: a held tool or weapon with durability, attributes and every use hook. Hooks are action lists (the ability verbs), or { \"if\": {guard}, \"cooldown\": s, \"every\": ticks, \"do\": [...] }. on_use_on_block, on_block_broken and on_incoming_projectile answer a game event: their own if may ask its keys (block_type, projectile_type), and cancel_event in on_incoming_projectile lets the projectile through. mining rules come first (the first that matches a block decides), then mineable. denied_sound refuses a swing while the item cools down.",
+  "type": "thematic:melee",
+  "model": "spear",
+  "look": { "kind": "energy_construct" },
+  "animations": ["spin"],
+  "traits": ["construct"],
+  "stats": { "damage": 4 },
+  "durability": 250,
+  "attack_damage": 7.0,
+  "attack_speed": -2.8,
+  "knockback": 0.5,
+  "attributes": [
+    { "attribute": "minecraft:generic.movement_speed", "amount": 0.05, "operation": "multiply_base", "uuid": "3b0f5e43-0d8c-4c43-9f3e-5a1f0a3c7e11" }
+  ],
+  "mining_speed": 6.0,
+  "mineable": "minecraft:mineable/pickaxe",
+  "mining": [
+    { "blocks": ["#minecraft:logs", "#minecraft:planks"], "speed": 8 },
+    { "tag": "minecraft:leaves", "speed": 3, "suitable": false },
+    { "speed": 2, "suitable": false }
+  ],
+  "can_mine": ["#minecraft:mineable/pickaxe", "#minecraft:logs", "#minecraft:planks", "#minecraft:leaves"],
+  "use_action": "block",
+  "max_use_time": 72000,
+  "glint": false,
+  "enchantments": { "minecraft:unbreaking": 1 },
+  "item_bar": { "source": "durability", "color": "stack_color" },
+  "construct": { "power_cost": 2, "tint": "corps" },
+  "denied_sound": "minecraft:item.shield.block",
+  "dual_wield": true,
+  "recipe_remainder": { "item": "self", "break_chance": 0.1 },
+  "tuning_from": "power_charge",
+  "creative_tab": "thematic:equipment",
+  "on_hit": [
+    { "type": "thematic:wear", "amount": 1 },
+    { "type": "thematic:push", "who": "target", "direction": "away_from_owner", "strength": 0.4 },
+    { "type": "thematic:notify", "message": "item.thematic.construct.tooltip.hair_cut", "who": "target", "args": ["owner_name"], "color": "red" }
+  ],
+  "on_use": [],
+  "on_use_tick": { "every": 5, "do": [
+    { "type": "thematic:consume_gauge", "amount": 1, "else": [{ "type": "thematic:stop_using" }] }
+  ] },
+  "on_release": [],
+  "on_use_on_block": { "if": { "sneaking": true, "block_type": "#minecraft:logs" }, "do": [
+    { "type": "thematic:break_pattern", "pattern": "tree", "filter": "#minecraft:logs", "max": 64 }
+  ] },
+  "on_use_on_entity": [],
+  "on_block_broken": { "if": { "block_type": "#minecraft:mineable/pickaxe" }, "do": [ { "type": "thematic:wear", "amount": 2 } ] },
+  "on_incoming_projectile": { "if": { "projectile_type": "#minecraft:arrows" }, "cooldown": 1, "do": [
+    { "type": "thematic:if", "if": { "chance": 0.25 }, "do": [{ "type": "thematic:cancel_event" }] }
+  ] },
+  "on_held_tick": { "every": 20, "do": [] },
+  "on_inventory_tick": { "every": 10, "do": [
+    { "type": "thematic:stack_state", "key": "heat", "op": "add_gauge", "value": -0.1, "min": 0 }
+  ] },
+  "on_break": [
+    { "type": "thematic:sound", "sound": "minecraft:entity.item.break", "volume": 1.0, "pitch": 0.8 }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. The rising mushroom cloud of a great blast, three and a half seconds long: summon it where the blast went off (it hurts nobody; the move deals the blast).",
+  "type": "thematic:mushroom_cloud",
+  "size": [1.0, 1.0]
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "Goes in data/<ns>/vfx/<id>.json; the file name is the id a vfx action plays (vfx(\"<ns>:<id>\")). The least that works: a ring of the renderer's default size, white and half see-through, for 30 ticks.",
+  "type": "thematic:ring"
+}

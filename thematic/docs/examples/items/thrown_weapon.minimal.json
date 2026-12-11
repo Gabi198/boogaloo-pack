@@ -1,0 +1,5 @@
+{
+  "_comment": "Smallest working thrown weapon: drawn back like a trident for 10 ticks, then thrown as a throwables definition (or any entity type with \"entity\"). Ship assets/<ns>/geo/item/<id>.geo.json, textures/item/<id>.png and models/item/<id>.json (parent builtin/entity) in the pack.",
+  "type": "thematic:thrown_weapon",
+  "throw": { "throwable": "thematic:my_spear" }
+}

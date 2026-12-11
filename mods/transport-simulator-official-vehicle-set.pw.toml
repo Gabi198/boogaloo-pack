@@ -1,0 +1,13 @@
+name = "Immersive Vehicles (MTS/IV) - Official Content Pack - [OCP] - Planes, Cars, Helicopters & More!"
+filename = "MTS-Official-Pack-1.21.1-V30.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "076f89000cdf4faac1d4b291f7723e8405ee986e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10156204
+project-id = 292217

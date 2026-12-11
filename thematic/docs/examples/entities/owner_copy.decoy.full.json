@@ -1,0 +1,37 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A decoy that fights: an `ai` copy in its owner's suit that picks a target and charges it (summon it with thematic:summon, handing it a target). touch hurts what stands beside it for a tenth of the owner's attack and plays strike_clip on its suit each time its strike lands; hurts_owner bills every blow it takes to the owner, die_with_owner and sustained_by end it when he does or stops the move. targetable lets aimed moves pick it, so enemies waste hits on it. You supply: the ability id in sustained_by (the decoy move), a suit clip named punch (or your own clip name in strike_clip), the move that summons it with a target, and a restart to register the id.",
+  "type": "thematic:owner_copy",
+  "size": [
+    0.6,
+    1.8
+  ],
+  "attributes": {
+    "minecraft:generic.max_health": 20,
+    "minecraft:generic.movement_speed": 0.3
+  },
+  "copy": "ai",
+  "lifespan": 200,
+  "sustained_by": "my_decoy_ability",
+  "die_with_owner": true,
+  "hittable": true,
+  "hurts_owner": true,
+  "targetable": true,
+  "draw_alpha": 0.6,
+  "ai": {
+    "movement": "leap",
+    "charge": {
+      "speed": 3.5,
+      "range": 14,
+      "cooldown": 20,
+      "prefer_target": true
+    },
+    "touch": {
+      "reach": 2,
+      "share": 0.1,
+      "swing": true,
+      "knockback": 0.4
+    },
+    "strike_clip": "punch",
+    "breaks_when_hurt": false
+  }
+}

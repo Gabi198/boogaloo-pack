@@ -1,0 +1,13 @@
+name = "Viltrumite Flight"
+filename = "viltrumiteflight-1.6.10-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f9aa3177fa153a5fc69e778bde33f3a046a465b5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10022132
+project-id = 1528087

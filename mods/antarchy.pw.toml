@@ -1,0 +1,13 @@
+name = "Antarchy"
+filename = "antarchy-2.5.2-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "68f0ab4a3e8c8d51a8f0454bc671309a4684b0fd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10073362
+project-id = 1504802

@@ -1,0 +1,23 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. Every field a block takes: an ore-like solid block that glows, drops only to the right tool (list it in minecraft:mineable/pickaxe), gives experience and burns. A new block, or a change to any field but render_layer, needs a restart.",
+  "type": "thematic:solid",
+  "copy": "minecraft:deepslate",
+  "hardness": 4.5,
+  "resistance": 3,
+  "requires_tool": true,
+  "luminance": 7,
+  "non_opaque": false,
+  "render_layer": "cutout",
+  "flammable": [5, 20],
+  "drops": "self",
+  "experience": [3, 7],
+  "item": {
+    "creative_tab": "thematic:blocks",
+    "creative_order": 10,
+    "tooltip": ["block.my_heroes.ruby_gaze_ore.tooltip"],
+    "rarity": "uncommon"
+  },
+  "aliases": ["my_heroes:old_ruby_ore"],
+  "requires": "thematic",
+  "enabled": true
+}

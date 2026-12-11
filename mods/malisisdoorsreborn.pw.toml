@@ -1,0 +1,13 @@
+name = "MalisisDoors Reborn"
+filename = "malisisdoorsreborn-neoforge-1.21.1-1.0.20.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "304606a421233e035d6ffea99b351e837d7e8afa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9877953
+project-id = 1541149

@@ -1,0 +1,7 @@
+{
+  "type": "thematic:fluid_container",
+  "max_count": 1,
+  "fluid": "thematic:ooze",
+  "swap_to": "thematic:filled_ooze_canister",
+  "model": "ooze_lid"
+}

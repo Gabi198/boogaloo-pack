@@ -1,0 +1,21 @@
+{
+  "_comment": "Every field thematic:tether_launcher reads. Fields starting with _ are ignored. The projectile's network id is kept on the stack under the NBT key \"entity\" until it is cut; recall says how a cut removes it (discard or kill); cut_on_use makes using the launcher again cut it. Hooks: on_fire (hit = the projectile), on_cut, on_hit, while_held. traits are what abilities ask about (grapple_gun: Widow's Grapple kick and Acrobatics read it).",
+  "type": "thematic:tether_launcher",
+  "creative_tab": "thematic:equipment",
+  "creative_order": 1590,
+  "traits": ["grapple_gun"],
+  "attack_damage": 4.0,
+  "attack_speed": -2.0,
+  "projectile": "thematic:grapple_hook_entity",
+  "speed": 8.0,
+  "spread": 0.8,
+  "cooldown": 5,
+  "recall": "discard",
+  "cut_on_use": false,
+  "on_fire": [
+    { "type": "thematic:sound", "sound": "minecraft:item.crossbow.shoot" }
+  ],
+  "on_cut": [
+    { "type": "thematic:sound", "sound": "minecraft:entity.leash_knot.break" }
+  ]
+}

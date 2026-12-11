@@ -1,0 +1,19 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/spin_press.json. A machine drawn by another block's geo model (mypack:press_frame: assets/mypack/geo/block/press_frame.geo.json) with its own texture, glassy, looping its idle clip from assets/mypack/animations/block/press_frame.animation.json; its item is drawn with the model at 80% and a little lower. Its outline is written facing north and turned with it. Above it floats its name, lit whatever the light. Its block entity is saved under mypack:press, which the pack's other presses share. A geo block's block entity holds no items, so it takes no item_display: a container or processor that names geo draws its items with one.",
+  "type": "thematic:geo",
+  "copy": "minecraft:iron_block",
+  "hardness": 3.5,
+  "requires_tool": true,
+  "facing": "horizontal",
+  "shape": [[1, 0, 1, 15, 14, 15]],
+  "geo": {
+    "model": "mypack:press_frame",
+    "texture": "mypack:press_frame_steel",
+    "render_type": "translucent",
+    "animation": { "idle": "animation.press_frame.idle" },
+    "item_geo": { "scale": 0.8, "offset": [0, -0.1, 0] }
+  },
+  "text_readout": { "source": "text:block.mypack.spin_press", "color": "#55FF55", "offset": [0.5, 1.1, 0.5], "scale": 0.15, "glow": true },
+  "block_entity": "mypack:press",
+  "item": { "creative_tab": "thematic:blocks", "creative_order": 30 }
+}

@@ -1,0 +1,4 @@
+{
+  "_comment": "data/<namespace>/throwables/<id>.json. The smallest useful throwable: thrown code-side (an ability, a criminal) as <namespace>:<id>, drawn with geo/entity/<id>.geo.json, sticks where it lands and hurts what it hits.",
+  "on_entity_hit": [ { "type": "thematic:projectile_damage" } ]
+}

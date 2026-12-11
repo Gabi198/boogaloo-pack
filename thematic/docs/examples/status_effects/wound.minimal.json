@@ -1,0 +1,10 @@
+{
+  "_comment": "A status effect that hurts on its own clock: one point of magic damage every 20 ticks it has left. tick_damage runs on the effect's ticks, so it needs a tick_interval.",
+  "category": "harmful",
+  "color": "#8B0000",
+  "tick_interval": 20,
+  "tick_damage": {
+    "damage_type": "minecraft:magic",
+    "amount": 1
+  }
+}

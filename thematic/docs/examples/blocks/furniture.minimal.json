@@ -1,0 +1,7 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A chair: faces whoever places it, its outline written once facing north (a seat, and a back rest at the south side, in pixels) and turned for the other facings, and players sit on it. Ship its blockstate (one variant per facing, y-rotated), model, loot table and name like any block's.",
+  "type": "thematic:furniture",
+  "copy": "minecraft:oak_planks",
+  "shape": [[2, 0, 2, 14, 10, 14], [2, 10, 12, 14, 22, 14]],
+  "seat": { "offset_y": 0 }
+}

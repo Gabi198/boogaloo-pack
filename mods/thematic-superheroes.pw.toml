@@ -1,0 +1,13 @@
+name = "[VISIONQUEST UPDATE] Thematic Superheroes"
+filename = "thematic-heroes-1.21.1-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "266d71fefb1cb066747e940b3e1098fe7deec698"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9611775
+project-id = 334893

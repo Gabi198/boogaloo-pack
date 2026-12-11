@@ -1,0 +1,8 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A smaller, slower cloud: it takes five seconds, its cap spreads 8 blocks and it climbs 10. Summon it without lasts to let it run its whole lifetime (lasts cuts it short).",
+  "type": "thematic:mushroom_cloud",
+  "size": [1.0, 1.0],
+  "lifetime": 100,
+  "radius": 8,
+  "rise": 10
+}

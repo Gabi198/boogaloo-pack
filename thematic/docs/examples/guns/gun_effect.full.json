@@ -1,0 +1,16 @@
+{
+  "_comment": "The Wilfred test pack's stage_flash with every common field. duration and delay are milliseconds; color is a decimal RGB int (not \"#hex\"); alpha and width take a number or an interpolator.",
+  "type": "MUZZLE_FLASH",
+  "texture": "thematic:textures/effect/muzzle_yellow.png",
+  "duration": 80,
+  "delay": 0,
+  "blendMode": "ADDITIVE",
+  "depthTest": true,
+  "glow": true,
+  "brightness": 1,
+  "numRotations": 0,
+  "color": 16777215,
+  "alpha": { "type": "LINEAR", "startValue": 1.0, "endValue": 0.0 },
+  "width": 1.6,
+  "sprites": { "rows": 1, "columns": 1, "fps": 60, "type": "LOOP" }
+}

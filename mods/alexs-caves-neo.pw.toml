@@ -1,0 +1,13 @@
+name = "Alex's Caves Neo"
+filename = "alexscaves-2.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dc05367863e98c877ffbe6c3253c4115c0c0ef7f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9585102
+project-id = 1613404

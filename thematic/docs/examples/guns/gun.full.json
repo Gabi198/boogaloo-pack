@@ -1,0 +1,94 @@
+{
+  "_comment": "A shotgun that reuses alfreds_shotgun's art, reloads shell by shell, and fires a custom muzzle flash (gun_effect.full.json saved as data/thematic/gun_effects/stage_flash.json). Every field and default: addon-format.md section Guns. Animation names must exist in the reused animation file (alfreds_shotgun has draw, prepare, load, finish, fire and bash), so both branches of each conditional phase use the same clip here; a model with its own empty-reload clip names it in the onEmptyReload / preparingReload branch. Each phase's duration is its clip's length in ms.",
+  "type": "GUN",
+  "model": "alfreds_shotgun",
+  "maxAmmoCapacity": 6,
+  "chamberCapacity": 1,
+  "maxAmmoPerReloadIteration": 1,
+  "pelletCount": 30,
+  "pelletSpread": 0.1,
+  "damage": 1.5,
+  "maxShootingDistance": 40,
+  "rpm": 68,
+  "fireModes": [
+    "SINGLE"
+  ],
+  "fireSound": "shotgun_fire",
+  "fireSoundVolume": 4.0,
+  "gunRecoilInitialAmplitude": 1.3,
+  "shakeRecoilAmplitude": 2.0,
+  "shakeRecoilSpeed": 2.0,
+  "viewRecoilAmplitude": 10.0,
+  "bobbing": 1.2,
+  "sustainedRecoil": {
+    "pitchIncrement": 0.004,
+    "decayTime": 500
+  },
+  "effects": [
+    {
+      "phase": "HIT_SCAN_ACQUIRED",
+      "name": "tracer"
+    }
+  ],
+  "features": [
+    {
+      "type": "MuzzleFlash",
+      "effects": [
+        {
+          "phase": "FIRING",
+          "name": "stage_flash"
+        }
+      ]
+    },
+    {
+      "type": "Aiming",
+      "zoom": 0.25
+    }
+  ],
+  "phasedReloads": [
+    {
+      "phase": "PREPARING",
+      "condition": {
+        "preparingReload": true
+      },
+      "duration": 250,
+      "animation": "animation.model.prepare"
+    },
+    {
+      "phase": "PREPARING",
+      "condition": {
+        "preparingReload": false
+      },
+      "duration": 250,
+      "animation": "animation.model.prepare"
+    },
+    {
+      "phase": "RELOADING",
+      "condition": {
+        "onEmptyReload": true
+      },
+      "duration": 700,
+      "animation": "animation.model.load",
+      "shakeEffects": [
+        {
+          "start": 0,
+          "duration": 400,
+          "initialAmplitude": 0.2
+        }
+      ]
+    },
+    {
+      "phase": "RELOADING",
+      "condition": {
+        "onEmptyReload": false
+      },
+      "duration": 700,
+      "animation": "animation.model.load"
+    },
+    {
+      "phase": "COMPLETING",
+      "duration": 600,
+      "animation": "animation.model.finish"
+    }
+  ]
+}

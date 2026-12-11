@@ -1,0 +1,13 @@
+name = "Epic Structures: Villages "
+filename = "Epic-Villages-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae47ce9479a0abbf6dab0aaf7db94b9601faa1ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10017371
+project-id = 1308486

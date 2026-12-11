@@ -1,0 +1,8 @@
+{
+  "_comment": "data/thematic/armors/<collection>/<id>.json, e.g. data/thematic/armors/my_heroes/night_warden.json. The file name is the suit id; the folder is its collection. \"wip\": false marks it finished (the default, true, adds a work-in-progress tooltip and keeps it off the suit bench). No .geo.json? It wears the built-in skin-style model with textures/armor/<id>.png (128x64). Also ship assets/thematic/models/item/<id>.json and a lang name. New suits need a restart.",
+  "wip": false,
+  "tier": 2,
+  "abilities": [
+    { "identifier": "punch", "keybind": "key.thematic.ability_1" }
+  ]
+}

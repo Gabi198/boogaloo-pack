@@ -1,0 +1,13 @@
+name = "Anthology: Time & Space API"
+filename = "anthology-1.0.10-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "20ba29f4b29a7ef081c40fa8e627ebf42db2dd25"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10072908
+project-id = 1741821

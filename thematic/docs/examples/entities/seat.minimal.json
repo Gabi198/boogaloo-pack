@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A seat entity of the pack's own: invisible, ridden while sitting, gone when its rider gets off. Furniture blocks with a seat option already use Thematic's (thematic:chair_entity), so a pack only needs this to tell its seats apart.",
+  "type": "thematic:seat",
+  "size": [0.5, 0.6],
+  "spawn_group": "misc"
+}

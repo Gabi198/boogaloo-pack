@@ -1,0 +1,17 @@
+{
+  "_comment": "The thrown construct (thematic:thrown_construct): the item it carries drawn twice its size, full bright, pointed along its flight and rolling 9 degrees a tick about it; unfalling at 1.5 a tick for at most 700 ticks (a thrower's lifetime or max_age wins). The first body it meets is struck by the item it carries (stack_strike: its on-hit, then its attack damage as the thrower's mob attack) and it is gone; a block stops it too; either way an arrow's hit sound. A move throws it with projectile { body: \"thrown\", throwable: \"thematic:thrown_construct\", carries: { items: [...], tint: \"yellow\" } }.",
+  "look": "item",
+  "render": { "scale": 2.0, "item_facing": "flight", "spin": { "speed": 9, "axis": "x" }, "lit": true },
+  "size": 2.5,
+  "velocity": 1.5,
+  "gravity": 0,
+  "lifetime": 700,
+  "thrown_item": { "pickup": "none" },
+  "explode_on_block_hit": true,
+  "on_entity_hit": [
+    { "type": "thematic:stack_strike" }
+  ],
+  "on_impact": [
+    { "type": "thematic:sound", "sound": "minecraft:entity.arrow.hit", "at": "impact", "world": true }
+  ]
+}

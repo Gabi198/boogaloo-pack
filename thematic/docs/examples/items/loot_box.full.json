@@ -1,0 +1,9 @@
+{
+  "_comment": "Every field thematic:loot_box reads. pool is an item tag, an item id, or a list mixing both; opening one spends it and gives one of everything they name, picked at random.",
+  "type": "thematic:loot_box",
+  "pool": ["#thematic:movie_posters", "thematic:cover_mad"],
+  "max_count": 16,
+  "rarity": "rare",
+  "creative_tab": "thematic:ingredients",
+  "creative_order": 9500
+}

@@ -1,0 +1,13 @@
+name = "Integregted Greg"
+filename = "greg-neoforge-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8dd0f91aa42f1ec3836e73b5585ae5f076b152f6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9398955
+project-id = 1777386

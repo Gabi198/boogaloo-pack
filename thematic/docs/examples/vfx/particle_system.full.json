@@ -1,0 +1,9 @@
+{
+  "_comment": "A preset that spawns one of Thematic's particle systems once where it is played, instead of a drawn shape. Here the turning ring, 2 blocks out and one block up, 15 particles of dragon's breath. Some systems read only some of the numbers (see the system field in docs/content-types.md).",
+  "type": "thematic:particle_system",
+  "system": "spinning_ring",
+  "particle": "minecraft:dragon_breath",
+  "radius": 2,
+  "height": 1,
+  "count": 15
+}

@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/anim_controllers/<id>.json, beside the engine's thematic:armor (which it adds to, never replaces). The least that works: while its wearer rides a moving horse, the suit's clip controller loops the horse-riding clip of an armor animation file this pack ships.",
+  "states": [
+    { "clip": "riding.horse", "when": { "riding": "minecraft:horse", "vehicle_moving": true } }
+  ]
+}

@@ -1,0 +1,68 @@
+-----------------------------------------------------------------------------------
+DateTime: 11.12.2026 12:58:54:804 -04:00; PID: 17592
+This file contains the stderr stream of the Minecraft process logged to a file.
+It does not include stdout or log (log4j) messages to avoid performance impact.
+-----------------------------------------------------------------------------------
+[12:59:59:631] [STDERR]: [38;2;93;173;226m[12:59:59] [INFO]: [Logger#info] Initializing BDA[0m
+[12:59:59:631] [STDERR]: [38;2;93;173;226m[12:59:59] [INFO]: [Logger#info] Loaded 0 side mod(s)[0m
+[12:59:59:631] [STDERR]: [38;2;93;173;226m[12:59:59] [INFO]: [Logger#info] Initialized 0 COMMON side mod(s)[0m
+[13:02:13:059] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/green_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:060] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/light_blue_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:060] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/chest_center.json: Missing format_version, expected to find a string[0m
+[13:02:13:060] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/brown_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:177] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/pink_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:193] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/bell_ceiling.json: Missing format_version, expected to find a string[0m
+[13:02:13:193] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/lime_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:209] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/orange_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:209] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/bell_between_walls.json: Missing format_version, expected to find a string[0m
+[13:02:13:210] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/ender_chest_center.json: Missing format_version, expected to find a string[0m
+[13:02:13:210] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/yellow_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:224] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/chest_left.json: Missing format_version, expected to find a string[0m
+[13:02:13:224] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/trapped_chest_left.json: Missing format_version, expected to find a string[0m
+[13:02:13:224] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/red_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:224] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/decorated_pot.json: Missing format_version, expected to find a string[0m
+[13:02:13:224] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/purple_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:224] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/trapped_chest_center.json: Missing format_version, expected to find a string[0m
+[13:02:13:228] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:229] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/white_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:229] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/magenta_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:229] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/bell_floor.json: Missing format_version, expected to find a string[0m
+[13:02:13:231] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/light_gray_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:231] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/chest_right.json: Missing format_version, expected to find a string[0m
+[13:02:13:231] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/bell_wall.json: Missing format_version, expected to find a string[0m
+[13:02:13:253] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/blue_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:313] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/trapped_chest_right.json: Missing format_version, expected to find a string[0m
+[13:02:13:313] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/black_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:319] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/gray_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:13:319] [STDERR]: [38;2;255;0;0m[13:02:13] [ERROR]: Error baking builtin:models/cyan_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:889] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/light_blue_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:889] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/green_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:897] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/chest_center.json: Missing format_version, expected to find a string[0m
+[13:02:17:903] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/brown_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:910] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/pink_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:943] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/bell_ceiling.json: Missing format_version, expected to find a string[0m
+[13:02:17:944] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/lime_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:946] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/orange_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:946] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/bell_between_walls.json: Missing format_version, expected to find a string[0m
+[13:02:17:947] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/ender_chest_center.json: Missing format_version, expected to find a string[0m
+[13:02:17:947] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/yellow_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:950] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/trapped_chest_left.json: Missing format_version, expected to find a string[0m
+[13:02:17:951] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/chest_left.json: Missing format_version, expected to find a string[0m
+[13:02:17:951] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/red_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:951] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/decorated_pot.json: Missing format_version, expected to find a string[0m
+[13:02:17:951] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/purple_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:951] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/trapped_chest_center.json: Missing format_version, expected to find a string[0m
+[13:02:17:952] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:952] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/white_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:952] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/magenta_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:952] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/bell_floor.json: Missing format_version, expected to find a string[0m
+[13:02:17:953] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/light_gray_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:953] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/chest_right.json: Missing format_version, expected to find a string[0m
+[13:02:17:953] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/bell_wall.json: Missing format_version, expected to find a string[0m
+[13:02:17:958] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/blue_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:959] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/trapped_chest_right.json: Missing format_version, expected to find a string[0m
+[13:02:17:960] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/black_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:963] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/gray_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:17:963] [STDERR]: [38;2;255;0;0m[13:02:17] [ERROR]: Error baking builtin:models/cyan_shulker_box.json: Missing format_version, expected to find a string[0m
+[13:02:22:989] [STDERR]: [38;2;93;173;226m[13:02:22] [INFO]: [Logger#info] Initializing BDA Client[0m
+[13:02:22:992] [STDERR]: [38;2;93;173;226m[13:02:22] [INFO]: [Logger#info] Initialized 0 CLIENT side mod(s)[0m

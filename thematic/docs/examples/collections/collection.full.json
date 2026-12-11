@@ -1,0 +1,11 @@
+{
+  "_comment": "Every collection field. importance orders collections in lists and the suit bench (lower first; built-ins use 0..99, unset is 99). brand groups the collection's suits on the suit bench (DC, Marvel...; unset is Other). icon, author, version and description are informational.",
+  "id": "my_heroes",
+  "name": "My Heroes",
+  "description": "Street-level heroes from my server's lore.",
+  "importance": 50,
+  "brand": "DC",
+  "icon": "thematic:night_warden",
+  "author": "Your Name",
+  "version": 1
+}

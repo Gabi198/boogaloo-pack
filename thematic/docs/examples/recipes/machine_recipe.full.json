@@ -1,0 +1,12 @@
+{
+  "_comment": "data/<ns>/recipes/<id>.json: every field of a machine recipe. recipe_type: thematic:alloy_smelting (2 input slots, default time 200), thematic:centrifuging (3 slots, 200) or thematic:plate_press (1 slot, 55). inputs: one per slot, at most the machine's slot count, matched in any order; each is a vanilla ingredient (an item, a tag, or a list of either), an item stack {id, Count} when a count should show in the recipe viewer (the machine still takes one), or null for an empty slot. result: {item, count} or {id, Count}. experience defaults to 0; time is in ticks and defaults to the machine's. The older forms (type thematic:alloy_smelting with input1/input2/cookTime, thematic:centrifuging with input1-3/processTime, thematic:plate_pressing with ingredient) still load.",
+  "type": "thematic:machine_recipe",
+  "recipe_type": "thematic:alloy_smelting",
+  "inputs": [
+    { "id": "thematic:magnesium_ingot", "Count": 3 },
+    [{ "item": "thematic:hardened_steel" }, { "item": "thematic:steel_ingot" }]
+  ],
+  "result": { "item": "thematic:adamantium", "count": 1 },
+  "experience": 1.5,
+  "time": 300
+}

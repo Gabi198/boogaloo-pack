@@ -1,0 +1,13 @@
+name = "Ancient Dried Spawn Eggs"
+filename = "ancient_dried_spawn_eggs-1.0.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2e27e5dc288b1b0fb200c989647443aa430adde9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9341926
+project-id = 1545589

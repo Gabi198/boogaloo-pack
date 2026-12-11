@@ -1,0 +1,13 @@
+name = "Boogaloo Core"
+filename = "boogaloo_core-1.3.4-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "af547bbcc5898d8a739aea9631c8ee92de2dd6ff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10194907
+project-id = 1746930

@@ -1,0 +1,18 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/forge.json. A two-input smelter that burns furnace fuel (lit while it burns; ship blockstate variants for lit), opens the screen the engine bound to mypack:forge, and keeps reading the save keys of the Java machine it replaced. Hoppers feed it from above (inputs) and the sides (fuel) and empty it from below.",
+  "type": "thematic:processor",
+  "copy": "minecraft:blast_furnace",
+  "luminance": { "lit": { "true": 13 } },
+  "processor": {
+    "recipe_type": "mypack:forging",
+    "input_slots": 2,
+    "fuel": true,
+    "output_slots": 1,
+    "interaction": "screen",
+    "time": 200,
+    "screen": "mypack:forge",
+    "title": "container.mypack.forge",
+    "nbt_keys": { "progress": "CookTime", "total": "CookTimeTotal", "burn": "BurnTime" }
+  },
+  "block_entity": "mypack:forge"
+}

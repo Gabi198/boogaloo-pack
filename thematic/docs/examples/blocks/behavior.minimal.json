@@ -1,0 +1,10 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A bell pad: using it rings a bell and gives a short redstone pulse. A behaviour block is a furniture block (a whole block here, with no facing) with hooks: on_use runs its actions on the server when a player right-clicks it.",
+  "type": "thematic:behavior",
+  "copy": "minecraft:stone",
+  "facing": "none",
+  "redstone": { "emit_on": ["on_use"], "ticks": 10 },
+  "on_use": [
+    { "type": "thematic:sound", "sound": "minecraft:block.bell.use" }
+  ]
+}

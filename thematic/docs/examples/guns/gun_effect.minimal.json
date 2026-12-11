@@ -1,0 +1,5 @@
+{
+  "_comment": "data/<ns>/gun_effects/<name>.json. type and texture are required; the name is the file name (don't reuse a built-in effect name such as muzzle_flash).",
+  "type": "MUZZLE_FLASH",
+  "texture": "thematic:textures/effect/muzzle_yellow.png"
+}

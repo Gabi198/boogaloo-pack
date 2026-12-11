@@ -1,0 +1,3061 @@
+{
+  "thematic:ace_in_the_hole": {
+    "description": "Alias of `thematic:ace_in_the_hole`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ace_in_the_hole",
+    "builtin_ids": []
+  },
+  "thematic:acrobatics": {
+    "description": "Alias of `thematic:acrobatics`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:acrobatics",
+    "builtin_ids": []
+  },
+  "thematic:alfred_equip": {
+    "description": "Alias of `thematic:alfred_equip`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:alfred_equip",
+    "builtin_ids": []
+  },
+  "thematic:all_status_effect_immunity": {
+    "description": "Retired: no ability ever named it: its two users, unstoppable and cant_stop, are scripts now",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:alpha": {
+    "description": "Alias of `thematic:alpha`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:alpha",
+    "builtin_ids": []
+  },
+  "thematic:animal_whisperer": {
+    "description": "Alias of `thematic:animal_whisperer`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:animal_whisperer",
+    "builtin_ids": []
+  },
+  "thematic:anvil_drop": {
+    "description": "Alias of `thematic:anvil_drop`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:anvil_drop",
+    "builtin_ids": []
+  },
+  "thematic:aquatic_army": {
+    "description": "Alias of `thematic:aquatic_army`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:aquatic_army",
+    "builtin_ids": []
+  },
+  "thematic:arm_wrap": {
+    "description": "Wrap your arms around your closest target, locking them in your grasp. Turning will drag anyone attached alongside your view.",
+    "fields": [],
+    "builtin_ids": []
+  },
+  "thematic:arrow_blitz": {
+    "description": "Alias of `thematic:arrow_blitz`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:arrow_blitz",
+    "builtin_ids": []
+  },
+  "thematic:arrow_rain": {
+    "description": "Alias of `thematic:arrow_rain`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:arrow_rain",
+    "builtin_ids": []
+  },
+  "thematic:assassins_strike": {
+    "description": "Alias of `thematic:assassins_strike`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:assassins_strike",
+    "builtin_ids": []
+  },
+  "thematic:atomic_bomb": {
+    "description": "Alias of `thematic:atomic_bomb`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:atomic_bomb",
+    "builtin_ids": []
+  },
+  "thematic:atomic_explosion": {
+    "description": "Alias of `thematic:atomic_explosion`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:atomic_explosion",
+    "builtin_ids": []
+  },
+  "thematic:aura": {
+    "description": "Alias of `thematic:aura`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:aura",
+    "builtin_ids": []
+  },
+  "thematic:backpack": {
+    "description": "Alias of `thematic:backpack`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:backpack",
+    "builtin_ids": []
+  },
+  "thematic:balanced_landing": {
+    "description": "Alias of `thematic:balanced_landing`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:balanced_landing",
+    "builtin_ids": []
+  },
+  "thematic:banner_hulk_transform": {
+    "description": "Alias of `thematic:banner_transform`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:banner_transform",
+    "builtin_ids": []
+  },
+  "thematic:bat_slam": {
+    "description": "Alias of `thematic:bat_slam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bat_slam",
+    "builtin_ids": []
+  },
+  "thematic:bat_vehicles": {
+    "description": "Alias of `thematic:bat_vehicles`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bat_vehicles",
+    "builtin_ids": []
+  },
+  "thematic:batswarm": {
+    "description": "Alias of `thematic:bat_swarm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bat_swarm",
+    "builtin_ids": []
+  },
+  "thematic:battle_charge": {
+    "description": "Alias of `thematic:battle_charge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:battle_charge",
+    "builtin_ids": []
+  },
+  "thematic:bedrock_stance": {
+    "description": "Alias of `thematic:bedrock_stance`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bedrock_stance",
+    "builtin_ids": []
+  },
+  "thematic:berserker": {
+    "description": "Alias of `thematic:berserker`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:berserker",
+    "builtin_ids": []
+  },
+  "thematic:berserker_rage": {
+    "description": "Alias of `thematic:berserker_rage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:berserker_rage",
+    "builtin_ids": []
+  },
+  "thematic:billy_attack_switcher": {
+    "description": "Alias of `thematic:billy_attack_switcher`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:billy_attack_switcher",
+    "builtin_ids": []
+  },
+  "thematic:billy_club_grapple": {
+    "description": "Alias of `thematic:billy_club_swing`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:billy_club_swing",
+    "builtin_ids": []
+  },
+  "thematic:billy_switcher": {
+    "description": "Alias of `thematic:billy_club_switcher`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:billy_club_switcher",
+    "builtin_ids": []
+  },
+  "thematic:bite": {
+    "description": "Alias of `thematic:bite`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bite",
+    "builtin_ids": []
+  },
+  "thematic:blink": {
+    "description": "Alias of `thematic:blink`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:blink",
+    "builtin_ids": []
+  },
+  "thematic:blink_ward": {
+    "description": "Alias of `thematic:blink_ward`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:blink_ward",
+    "builtin_ids": []
+  },
+  "thematic:blood_of_el": {
+    "description": "Alias of `thematic:blood_of_el`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:blood_of_el",
+    "builtin_ids": []
+  },
+  "thematic:blood_transform": {
+    "description": "Alias of `thematic:blood_transform`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:blood_transform",
+    "builtin_ids": []
+  },
+  "thematic:bloodhound": {
+    "description": "Alias of `thematic:bloodhound`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bloodhound",
+    "builtin_ids": []
+  },
+  "thematic:bounty": {
+    "description": "Alias of `thematic:bounty`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bounty",
+    "builtin_ids": []
+  },
+  "thematic:boxing_glove": {
+    "description": "Alias of `thematic:boxing_glove`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:boxing_glove",
+    "builtin_ids": []
+  },
+  "thematic:bracelet_bash": {
+    "description": "Alias of `thematic:bracelet_bash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bracelet_bash",
+    "builtin_ids": []
+  },
+  "thematic:bracelet_reflect": {
+    "description": "Alias of `thematic:bracelet_reflect`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:bracelet_reflect",
+    "builtin_ids": []
+  },
+  "thematic:brightest_day": {
+    "description": "Alias of `thematic:brightest_day`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:brightest_day",
+    "builtin_ids": []
+  },
+  "thematic:brimstone_parry": {
+    "description": "Alias of `thematic:brimstone_parry`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:brimstone_parry",
+    "builtin_ids": []
+  },
+  "thematic:built_to_last": {
+    "description": "Alias of `thematic:built_to_last`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:built_to_last",
+    "builtin_ids": []
+  },
+  "thematic:burning_hands": {
+    "description": "Alias of `thematic:burning_hands`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:burning_hands",
+    "builtin_ids": []
+  },
+  "thematic:butlers_pride": {
+    "description": "Alias of `thematic:butlers_pride`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:butlers_pride",
+    "builtin_ids": []
+  },
+  "thematic:buzzer_parry": {
+    "description": "Alias of `thematic:buzzer_parry`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:buzzer_parry",
+    "builtin_ids": []
+  },
+  "thematic:call_pack": {
+    "description": "Alias of `thematic:call_pack`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:call_pack",
+    "builtin_ids": []
+  },
+  "thematic:call_superman": {
+    "description": "Alias of `thematic:call_superman`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:call_superman",
+    "builtin_ids": []
+  },
+  "thematic:canary_cry": {
+    "description": "Alias of `thematic:canary_cry`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:canary_cry",
+    "builtin_ids": []
+  },
+  "thematic:cant_stop": {
+    "description": "Alias of `thematic:cant_stop`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cant_stop",
+    "builtin_ids": []
+  },
+  "thematic:card_blitz": {
+    "description": "Alias of `thematic:card_blitz`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:card_blitz",
+    "builtin_ids": []
+  },
+  "thematic:care_for_tea": {
+    "description": "Alias of `thematic:care_for_tea`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:care_for_tea",
+    "builtin_ids": []
+  },
+  "thematic:cartwheel": {
+    "description": "Alias of `thematic:cartwheel`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cartwheel",
+    "builtin_ids": []
+  },
+  "thematic:cave_in": {
+    "description": "Alias of `thematic:cave_in`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cave_in",
+    "builtin_ids": []
+  },
+  "thematic:charge": {
+    "description": "Alias of `thematic:charge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:charge",
+    "builtin_ids": []
+  },
+  "thematic:chattering_teeth": {
+    "description": "Alias of `thematic:chattering_teeth`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:chattering_teeth",
+    "builtin_ids": []
+  },
+  "thematic:chemical_burn": {
+    "description": "Alias of `thematic:chemical_burn`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:chemical_burn",
+    "builtin_ids": []
+  },
+  "thematic:chicken_jockey": {
+    "description": "Alias of `thematic:chicken_jockey`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:chicken_jockey",
+    "builtin_ids": []
+  },
+  "thematic:chloroform": {
+    "description": "Alias of `thematic:chloroform`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:chloroform",
+    "builtin_ids": []
+  },
+  "thematic:choke": {
+    "description": "Alias of `thematic:choke`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:choke",
+    "builtin_ids": []
+  },
+  "thematic:cigarette": {
+    "description": "Alias of `thematic:equip_ciggy`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_ciggy",
+    "builtin_ids": []
+  },
+  "thematic:claw_stab": {
+    "description": "Alias of `thematic:claw_stab`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:claw_stab",
+    "builtin_ids": []
+  },
+  "thematic:clawed_pounce": {
+    "description": "Alias of `thematic:clawed_pounce`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:clawed_pounce",
+    "builtin_ids": []
+  },
+  "thematic:clean_kill": {
+    "description": "Alias of `thematic:clean_kill`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:clean_kill",
+    "builtin_ids": []
+  },
+  "thematic:climbing": {
+    "description": "Alias of `thematic:climbing`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:climbing",
+    "builtin_ids": []
+  },
+  "thematic:climbing_b": {
+    "description": "Alias of `thematic:climbingb`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:climbingb",
+    "builtin_ids": []
+  },
+  "thematic:cloaking_device": {
+    "description": "Alias of `thematic:cloaking_device`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cloaking_device",
+    "builtin_ids": []
+  },
+  "thematic:combat_switch": {
+    "description": "Press: one key, two moves -- out_of_combat's out of a fight (or while the wearer is in a shape), in_combat's in one (dealt or took damage within combat_within seconds). Both stay on the suit with their own cooldowns; the key's press, client gate and HUD line are the chosen move's (Dracula: Bat Form / Bat Colony).",
+    "fields": [
+      {
+        "name": "out_of_combat",
+        "kind": "string",
+        "default": null,
+        "meaning": "the move the key is out of a fight, or while the wearer is in a shape"
+      },
+      {
+        "name": "in_combat",
+        "kind": "string",
+        "default": null,
+        "meaning": "the move the key is in a fight"
+      },
+      {
+        "name": "combat_within",
+        "kind": "number",
+        "default": "10",
+        "meaning": "seconds since the wearer last dealt or took damage that still count as a fight"
+      }
+    ],
+    "builtin_ids": []
+  },
+  "thematic:companion_wolf": {
+    "description": "Alias of `thematic:companion_wolf`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:companion_wolf",
+    "builtin_ids": []
+  },
+  "thematic:composed": {
+    "description": "An ability built from parts: a key (press, hold or toggle, or none for a passive), a cooldown, a gauge, phases that last, tick and answer events, a mob's use ... each run by the ability systems. What every ability script compiles to; see Ability components in docs/addon-format.md.",
+    "fields": [
+      {
+        "name": "parts",
+        "kind": "object",
+        "default": "none",
+        "meaning": "the component's parts, by name: {\"press\": {\"steps\": [...], \"then\": \"armed\"}, \"cooldown\": {}, ...}"
+      },
+      {
+        "name": "phases",
+        "kind": "object",
+        "default": "none",
+        "meaning": "{\"name\": {part: config ...}}: sets of parts the wearer is in for a while"
+      },
+      {
+        "name": "prefabs",
+        "kind": "list",
+        "default": "none",
+        "meaning": "the prefabs the file was built with; provenance only"
+      }
+    ],
+    "builtin_ids": [
+      "mending"
+    ]
+  },
+  "thematic:conflagration": {
+    "description": "Alias of `thematic:conflagration`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:conflagration",
+    "builtin_ids": []
+  },
+  "thematic:confuse": {
+    "description": "Alias of `thematic:confuse`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:confuse",
+    "builtin_ids": []
+  },
+  "thematic:construct_bat_swarm": {
+    "description": "Alias of `thematic:willpower_bat_swarm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_bat_swarm",
+    "builtin_ids": []
+  },
+  "thematic:construct_claw": {
+    "description": "Grabs multiple enemies with construct claws.",
+    "fields": [],
+    "builtin_ids": []
+  },
+  "thematic:construct_grab": {
+    "description": "Wrap a construct hand around your current target, locking them in your grasp. Turning will drag anyone attached alongside your view through the air.",
+    "fields": [],
+    "builtin_ids": []
+  },
+  "thematic:construct_gun_debuff": {
+    "description": "Alias of `thematic:construct_gun_debuff`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:construct_gun_debuff",
+    "builtin_ids": []
+  },
+  "thematic:construct_wheel": {
+    "description": "Alias of `thematic:construct_wheel`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:construct_wheel",
+    "builtin_ids": []
+  },
+  "thematic:containment_suit": {
+    "description": "Alias of `thematic:containment_suit`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:containment_suit",
+    "builtin_ids": []
+  },
+  "thematic:crafting_table": {
+    "description": "Alias of `thematic:crafting_table`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:crafting_table",
+    "builtin_ids": []
+  },
+  "thematic:creeper_repellent": {
+    "description": "Alias of `thematic:creeper_repellent`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:creeper_repellent",
+    "builtin_ids": []
+  },
+  "thematic:crimson_feast": {
+    "description": "Alias of `thematic:crimson_feast`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:crimson_feast",
+    "builtin_ids": []
+  },
+  "thematic:cripple": {
+    "description": "Alias of `thematic:cripple`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cripple",
+    "builtin_ids": []
+  },
+  "thematic:crippling_canary_cry": {
+    "description": "Alias of `thematic:crippling_canary_cry`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:crippling_canary_cry",
+    "builtin_ids": []
+  },
+  "thematic:crippling_kick": {
+    "description": "Alias of `thematic:crippling_kick`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:crippling_kick",
+    "builtin_ids": []
+  },
+  "thematic:crowbar_blitz": {
+    "description": "Alias of `thematic:crowbar_blitz`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:crowbar_blitz",
+    "builtin_ids": []
+  },
+  "thematic:crowd_control": {
+    "description": "Alias of `thematic:crowd_control`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:crowd_control",
+    "builtin_ids": []
+  },
+  "thematic:cucumber_sandwiches": {
+    "description": "Alias of `thematic:cucumber_sandwiches`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cucumber_sandwiches",
+    "builtin_ids": []
+  },
+  "thematic:curse_of_the_gods": {
+    "description": "Alias of `thematic:curse_of_the_gods`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:curse_of_the_gods",
+    "builtin_ids": []
+  },
+  "thematic:cycle": {
+    "description": "Press: uses the moves listed in turn, one a press, each as the wearer's own; a press while sneaking, or while the cycle or the move it is on is cooling, only steps to the next and names it. The moves need not be in the kit.",
+    "fields": [
+      {
+        "name": "trigger",
+        "kind": "trigger",
+        "default": "press",
+        "meaning": "how the key works: press (once per press), hold (while held), toggle (on/off), passive (always on)"
+      },
+      {
+        "name": "moves",
+        "kind": "list",
+        "default": "[]",
+        "meaning": "the ability ids used in turn, e.g. [\"sneezing_powder\", \"joker_card\"]"
+      }
+    ],
+    "builtin_ids": []
+  },
+  "thematic:cycle_weather": {
+    "description": "Alias of `thematic:cycle_weather`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:cycle_weather",
+    "builtin_ids": []
+  },
+  "thematic:darkest_knight": {
+    "description": "Alias of `thematic:darkest_knight`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:darkest_knight",
+    "builtin_ids": []
+  },
+  "thematic:deadly_aim": {
+    "description": "Alias of `thematic:deadly_aim`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:deadly_aim",
+    "builtin_ids": []
+  },
+  "thematic:death_run": {
+    "description": "Alias of `thematic:death_run`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:death_run",
+    "builtin_ids": []
+  },
+  "thematic:death_stare": {
+    "description": "Alias of `thematic:death_stare`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:death_stare",
+    "builtin_ids": []
+  },
+  "thematic:delta9_nerve_gas": {
+    "description": "Alias of `thematic:delta_9_nerve_gas`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:delta_9_nerve_gas",
+    "builtin_ids": []
+  },
+  "thematic:demolition": {
+    "description": "Alias of `thematic:demolition`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:demolition",
+    "builtin_ids": []
+  },
+  "thematic:demolition_expert": {
+    "description": "Alias of `thematic:demolition_expert`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:demolition_expert",
+    "builtin_ids": []
+  },
+  "thematic:demon_dash": {
+    "description": "Alias of `thematic:demon_dash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:demon_dash",
+    "builtin_ids": []
+  },
+  "thematic:deploy_camera": {
+    "description": "Alias of `thematic:deploy_camera`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:deploy_camera",
+    "builtin_ids": []
+  },
+  "thematic:deploy_taser": {
+    "description": "Alias of `thematic:deploy_taser`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:deploy_taser",
+    "builtin_ids": []
+  },
+  "thematic:detective_work": {
+    "description": "Alias of `thematic:detective_work`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:detective_work",
+    "builtin_ids": []
+  },
+  "thematic:devious_dilution": {
+    "description": "Alias of `thematic:devious_dilution`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:devious_dilution",
+    "builtin_ids": []
+  },
+  "thematic:diamond_timer": {
+    "description": "Retired: no definition ever named it; emerald_timer, the one timer in use, is a script",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:displace": {
+    "description": "Alias of `thematic:displace`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:displace",
+    "builtin_ids": []
+  },
+  "thematic:disruption": {
+    "description": "Alias of `thematic:disruption`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:disruption",
+    "builtin_ids": []
+  },
+  "thematic:divine_wrath": {
+    "description": "Alias of `thematic:divine_wrath`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:divine_wrath",
+    "builtin_ids": []
+  },
+  "thematic:dodge_ii": {
+    "description": "Alias of `thematic:dodge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:dodge",
+    "builtin_ids": []
+  },
+  "thematic:dont_tell_master_bruce": {
+    "description": "Alias of `thematic:dont_tell_master_bruce`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:dont_tell_master_bruce",
+    "builtin_ids": []
+  },
+  "thematic:double_arrow": {
+    "description": "Alias of `thematic:double_arrow`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:double_arrow",
+    "builtin_ids": []
+  },
+  "thematic:double_kick": {
+    "description": "Alias of `thematic:double_kick`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:double_kick",
+    "builtin_ids": []
+  },
+  "thematic:double_shot": {
+    "description": "Alias of `thematic:double_shot`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:double_shot",
+    "builtin_ids": []
+  },
+  "thematic:drone_swarm": {
+    "description": "Alias of `thematic:drone_swarm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:drone_swarm",
+    "builtin_ids": []
+  },
+  "thematic:dry_humor": {
+    "description": "Alias of `thematic:dry_humor`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:dry_humor",
+    "builtin_ids": []
+  },
+  "thematic:elastic_asphyxiation_i": {
+    "description": "Alias of `thematic:elastic_asphyxiation`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:elastic_asphyxiation",
+    "builtin_ids": []
+  },
+  "thematic:elastic_onslaught": {
+    "description": "Alias of `thematic:elastic_onslaught`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:elastic_onslaught",
+    "builtin_ids": []
+  },
+  "thematic:eldritch_blast": {
+    "description": "Alias of `thematic:eldritch_blast`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:eldritch_blast",
+    "builtin_ids": []
+  },
+  "thematic:electric": {
+    "description": "Alias of `thematic:electric`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:electric",
+    "builtin_ids": []
+  },
+  "thematic:emberproof": {
+    "description": "Alias of `thematic:emberproof`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:emberproof",
+    "builtin_ids": []
+  },
+  "thematic:embrace_fear": {
+    "description": "Alias of `thematic:embrace_fear`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:embrace_fear",
+    "builtin_ids": []
+  },
+  "thematic:emerald_timer": {
+    "description": "Alias of `thematic:emerald_timer`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:emerald_timer",
+    "builtin_ids": []
+  },
+  "thematic:enderchest": {
+    "description": "Alias of `thematic:enderchest`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:enderchest",
+    "builtin_ids": []
+  },
+  "thematic:enemy_mimic": {
+    "description": "Alias of `thematic:enemy_mimic`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:enemy_mimic",
+    "builtin_ids": []
+  },
+  "thematic:enhanced_reflexes": {
+    "description": "Alias of `thematic:speed_force`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:speed_force",
+    "builtin_ids": []
+  },
+  "thematic:enhanced_swimming": {
+    "description": "Alias of `thematic:enhanced_swimming`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:enhanced_swimming",
+    "builtin_ids": []
+  },
+  "thematic:entity_vision": {
+    "description": "Alias of `thematic:entity_vision`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:entity_vision",
+    "builtin_ids": []
+  },
+  "thematic:equip_gun_color": {
+    "description": "Alias of `thematic:equip_silenced_pistol`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_silenced_pistol",
+    "builtin_ids": []
+  },
+  "thematic:equip_item": {
+    "description": "Toggle: gives the wearer items, and takes them back when toggled off or the suit comes off. A suit's entry may give its own items, bones and offhand in its options (\"fields\"), which is how the built-in thematic:equip carries every suit's kit; \"label\" there is the lang key it is listed under.",
+    "fields": [
+      {
+        "name": "items",
+        "kind": "list",
+        "default": null,
+        "meaning": "what it hands out: \"ns:item;count\" strings, or {\"item\": id, \"count\": 1, \"enchantments\": {\"minecraft:sharpness\": 3}}"
+      },
+      {
+        "name": "bones",
+        "kind": "list",
+        "default": "[]",
+        "meaning": "suit model bones hidden while the items are out (e.g. an empty sheath)"
+      },
+      {
+        "name": "offhand",
+        "kind": "boolean",
+        "default": "false",
+        "meaning": "put the second item in the offhand"
+      },
+      {
+        "name": "brace",
+        "kind": "object",
+        "default": "none",
+        "meaning": "{item, window (the kit's tuned duration), recharge (5), animation, free_hands (false), except, raise_sound, deflect_sound}: using the kit's item commits the wearer to a brace for window seconds, turning away frontal projectiles (back along the look, made the wearer's) and zeroing other frontal hits, holding the animation clip meanwhile; then it cools down for recharge more. The brace holds only while the item is in a hand, unless free_hands is true: then the item may be put away, and the wearer's own attack or gun shot ends the brace"
+      }
+    ],
+    "builtin_ids": []
+  },
+  "thematic:excavator": {
+    "description": "Alias of `thematic:excavator_ability`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:excavator_ability",
+    "builtin_ids": []
+  },
+  "thematic:expert_tactician": {
+    "description": "Alias of `thematic:expert_tactician`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:expert_tactician",
+    "builtin_ids": []
+  },
+  "thematic:explosion_immunity": {
+    "description": "Alias of `thematic:immunity_explosion`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:immunity_explosion",
+    "builtin_ids": []
+  },
+  "thematic:fake_out": {
+    "description": "Alias of `thematic:fake_out`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fake_out",
+    "builtin_ids": []
+  },
+  "thematic:fall_immunity": {
+    "description": "Alias of `thematic:immunity_fall`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:immunity_fall",
+    "builtin_ids": []
+  },
+  "thematic:familial_protection": {
+    "description": "Alias of `thematic:familial_protection`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:familial_protection",
+    "builtin_ids": []
+  },
+  "thematic:fear_incarnate": {
+    "description": "Alias of `thematic:fear_incarnate`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fear_incarnate",
+    "builtin_ids": []
+  },
+  "thematic:feral_lunge": {
+    "description": "Alias of `thematic:feral_lunge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:feral_lunge",
+    "builtin_ids": []
+  },
+  "thematic:fillet": {
+    "description": "Alias of `thematic:fillet`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fillet",
+    "builtin_ids": []
+  },
+  "thematic:final_gambit": {
+    "description": "Mark a target by hitting them, as you summon a barrage of cards to fly around the target before hitting them.",
+    "fields": [],
+    "builtin_ids": []
+  },
+  "thematic:fire_breath": {
+    "description": "Alias of `thematic:fire_breath`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fire_breath",
+    "builtin_ids": []
+  },
+  "thematic:fire_immunity_ability": {
+    "description": "Alias of `thematic:immunity_fire`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:immunity_fire",
+    "builtin_ids": []
+  },
+  "thematic:fire_mission": {
+    "description": "Alias of `thematic:fire_mission`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fire_mission",
+    "builtin_ids": []
+  },
+  "thematic:fire_shield": {
+    "description": "Alias of `thematic:fire_shield`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fire_shield",
+    "builtin_ids": []
+  },
+  "thematic:fire_spray": {
+    "description": "Alias of `thematic:fire_spray`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fire_spray",
+    "builtin_ids": []
+  },
+  "thematic:fire_tornado": {
+    "description": "Alias of `thematic:fire_tornado`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fire_tornado",
+    "builtin_ids": []
+  },
+  "thematic:fire_weakness": {
+    "description": "Alias of `thematic:weakness_fire`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:weakness_fire",
+    "builtin_ids": []
+  },
+  "thematic:fireball": {
+    "description": "Alias of `thematic:fireball`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fireball",
+    "builtin_ids": []
+  },
+  "thematic:firestorm": {
+    "description": "Alias of `thematic:firestorm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:firestorm",
+    "builtin_ids": []
+  },
+  "thematic:fist_fury": {
+    "description": "Alias of `thematic:fist_fury`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fist_fury",
+    "builtin_ids": []
+  },
+  "thematic:fixed_quiver": {
+    "description": "Alias of `thematic:hunters_quiver`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hunters_quiver",
+    "builtin_ids": []
+  },
+  "thematic:flame_on": {
+    "description": "Alias of `thematic:flame_on`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flame_on",
+    "builtin_ids": []
+  },
+  "thematic:flame_strike": {
+    "description": "Alias of `thematic:flame_strike`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flame_strike",
+    "builtin_ids": []
+  },
+  "thematic:flamethrower": {
+    "description": "Alias of `thematic:flamethrower`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flamethrower",
+    "builtin_ids": []
+  },
+  "thematic:flashbang": {
+    "description": "Alias of `thematic:flashbang`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flashbang",
+    "builtin_ids": []
+  },
+  "thematic:fletchette": {
+    "description": "Alias of `thematic:fletchette`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fletchette",
+    "builtin_ids": []
+  },
+  "thematic:flight_ability": {
+    "description": "Alias of `thematic:flight`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flight",
+    "builtin_ids": []
+  },
+  "thematic:flint_and_steel": {
+    "description": "Alias of `thematic:flint_and_steel`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flint_and_steel",
+    "builtin_ids": []
+  },
+  "thematic:flower_spray": {
+    "description": "Alias of `thematic:flower_spray`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flower_spray",
+    "builtin_ids": []
+  },
+  "thematic:flying_clothesline": {
+    "description": "Alias of `thematic:flying_clothesline`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:flying_clothesline",
+    "builtin_ids": []
+  },
+  "thematic:flying_punch": {
+    "description": "Alias of `thematic:powerful_punch`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:powerful_punch",
+    "builtin_ids": []
+  },
+  "thematic:for_motherland": {
+    "description": "Alias of `thematic:for_motherland`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:for_motherland",
+    "builtin_ids": []
+  },
+  "thematic:forge_totem": {
+    "description": "Alias of `thematic:forge_totem`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:forge_totem",
+    "builtin_ids": []
+  },
+  "thematic:forified_rush": {
+    "description": "Alias of `thematic:fortified_rush`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:fortified_rush",
+    "builtin_ids": []
+  },
+  "thematic:frenzied_swipes": {
+    "description": "Alias of `thematic:frenzied_swipes`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:frenzied_swipes",
+    "builtin_ids": []
+  },
+  "thematic:from_the_deep": {
+    "description": "Alias of `thematic:from_the_deep`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:from_the_deep",
+    "builtin_ids": []
+  },
+  "thematic:gamma_exertion": {
+    "description": "Alias of `thematic:gamma_exertion`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:gamma_exertion",
+    "builtin_ids": []
+  },
+  "thematic:generic_vehicle": {
+    "description": "Calls the wearer's vehicle: the first press makes it in front of them and it drives or flies up and takes them aboard; while it is out a press calls it back, and toggling the move off sends it away. Only a wearer with this move may climb into its vehicle.",
+    "fields": [
+      {
+        "name": "trigger",
+        "kind": "trigger",
+        "default": "toggle",
+        "meaning": "how the key works: press (once per press), hold (while held), toggle (on/off), passive (always on)"
+      },
+      {
+        "name": "vehicle",
+        "kind": "string",
+        "default": null,
+        "meaning": "vehicle entity id, e.g. thematic:tank; the one a wearer may ride"
+      },
+      {
+        "name": "vehicle_airborne",
+        "kind": "string",
+        "default": "none",
+        "meaning": "a vehicle entity id summoned instead while the wearer is off the ground"
+      },
+      {
+        "name": "recall",
+        "kind": "string",
+        "default": "any",
+        "meaning": "what a press calls back: any (whatever vehicle is out) or same_type (only one this move summons; another is replaced)"
+      },
+      {
+        "name": "cooldown_on_summon",
+        "kind": "boolean",
+        "default": "false",
+        "meaning": "true: summoning a vehicle starts the cooldown at once"
+      }
+    ],
+    "builtin_ids": []
+  },
+  "thematic:get_over_here": {
+    "description": "Alias of `thematic:get_over_here`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:get_over_here",
+    "builtin_ids": []
+  },
+  "thematic:ghost": {
+    "description": "Alias of `thematic:equip_ghost`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_ghost",
+    "builtin_ids": []
+  },
+  "thematic:ghostly": {
+    "description": "Alias of `thematic:ghostly`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ghostly",
+    "builtin_ids": []
+  },
+  "thematic:gift_of_the_gods": {
+    "description": "Alias of `thematic:gift_of_the_gods`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:gift_of_the_gods",
+    "builtin_ids": []
+  },
+  "thematic:give_construct": {
+    "description": "Alias of `thematic:willpower_minigun`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_minigun",
+    "builtin_ids": []
+  },
+  "thematic:give_gun": {
+    "description": "Alias of `thematic:equip_redhulk`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_redhulk",
+    "builtin_ids": []
+  },
+  "thematic:give_item": {
+    "description": "Retired: its Java handed out nothing and no definition ever named it",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:give_item_permanently": {
+    "description": "Alias of `thematic:equip_kinetic_cards`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_kinetic_cards",
+    "builtin_ids": []
+  },
+  "thematic:gliding": {
+    "description": "Alias of `thematic:gliding`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:gliding",
+    "builtin_ids": []
+  },
+  "thematic:glow": {
+    "description": "Alias of `thematic:glow`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:glow",
+    "builtin_ids": []
+  },
+  "thematic:golem_bond": {
+    "description": "Alias of `thematic:golem_bond`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:golem_bond",
+    "builtin_ids": []
+  },
+  "thematic:gotcha": {
+    "description": "Alias of `thematic:gotcha`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:gotcha",
+    "builtin_ids": []
+  },
+  "thematic:grandfathers_training": {
+    "description": "Alias of `thematic:grandfathers_training`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:grandfathers_training",
+    "builtin_ids": []
+  },
+  "thematic:grapple": {
+    "description": "Alias of `thematic:grapple`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:grapple",
+    "builtin_ids": []
+  },
+  "thematic:green_thumb": {
+    "description": "Alias of `thematic:green_thumb`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:green_thumb",
+    "builtin_ids": []
+  },
+  "thematic:grenade": {
+    "description": "Alias of `thematic:grenade`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:grenade",
+    "builtin_ids": []
+  },
+  "thematic:ground_pound": {
+    "description": "Alias of `thematic:ground_pound`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ground_pound",
+    "builtin_ids": []
+  },
+  "thematic:ground_pound_no_jump": {
+    "description": "Alias of `thematic:ground_pound_no_jump`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ground_pound_no_jump",
+    "builtin_ids": []
+  },
+  "thematic:ground_pound_power_dive": {
+    "description": "Alias of `thematic:ground_pound_with_power_dive`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ground_pound_with_power_dive",
+    "builtin_ids": []
+  },
+  "thematic:group_disarm": {
+    "description": "Alias of `thematic:group_disarm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:group_disarm",
+    "builtin_ids": []
+  },
+  "thematic:hammer_aura": {
+    "description": "Alias of `thematic:hammer_aura`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hammer_aura",
+    "builtin_ids": []
+  },
+  "thematic:hammer_beam": {
+    "description": "Alias of `thematic:electrical_charge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:electrical_charge",
+    "builtin_ids": []
+  },
+  "thematic:hammer_equip": {
+    "description": "Alias of `thematic:equip_thor`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_thor",
+    "builtin_ids": []
+  },
+  "thematic:hammer_flight": {
+    "description": "Alias of `thematic:hammer_flight`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hammer_flight",
+    "builtin_ids": []
+  },
+  "thematic:hammer_slam": {
+    "description": "Alias of `thematic:hammer_slam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hammer_slam",
+    "builtin_ids": []
+  },
+  "thematic:hammer_twirl": {
+    "description": "Alias of `thematic:hammer_twirl`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hammer_twirl",
+    "builtin_ids": []
+  },
+  "thematic:hammerfall": {
+    "description": "Alias of `thematic:hammerfall`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hammerfall",
+    "builtin_ids": []
+  },
+  "thematic:hand_beam": {
+    "description": "Alias of `thematic:hand_beam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hand_beam",
+    "builtin_ids": []
+  },
+  "thematic:hardened": {
+    "description": "Alias of `thematic:brace`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:brace",
+    "builtin_ids": []
+  },
+  "thematic:harvest_hand": {
+    "description": "Alias of `thematic:harvest_hand`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:harvest_hand",
+    "builtin_ids": []
+  },
+  "thematic:harvester": {
+    "description": "Alias of `thematic:harvester`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:harvester",
+    "builtin_ids": []
+  },
+  "thematic:haunt": {
+    "description": "Alias of `thematic:haunt`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:haunt",
+    "builtin_ids": []
+  },
+  "thematic:healing_factor_ability": {
+    "description": "Alias of `thematic:healing_factor`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:healing_factor",
+    "builtin_ids": []
+  },
+  "thematic:heat_vision_ability": {
+    "description": "Alias of `thematic:heat_vision`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:heat_vision",
+    "builtin_ids": []
+  },
+  "thematic:hellfire": {
+    "description": "Alias of `thematic:hellfire`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hellfire",
+    "builtin_ids": []
+  },
+  "thematic:hellport": {
+    "description": "Alias of `thematic:hellport`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hellport",
+    "builtin_ids": []
+  },
+  "thematic:helmet_throw": {
+    "description": "Alias of `thematic:helmet_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:helmet_throw",
+    "builtin_ids": []
+  },
+  "thematic:hero_of_the_village": {
+    "description": "Alias of `thematic:hero_of_the_village`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hero_of_the_village",
+    "builtin_ids": []
+  },
+  "thematic:hold_the_line": {
+    "description": "Alias of `thematic:hold_the_line`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hold_the_line",
+    "builtin_ids": []
+  },
+  "thematic:holographic_projection": {
+    "description": "Alias of `thematic:holographic_projection`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:holographic_projection",
+    "builtin_ids": []
+  },
+  "thematic:howl": {
+    "description": "Alias of `thematic:howl`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:howl",
+    "builtin_ids": []
+  },
+  "thematic:hud": {
+    "description": "Alias of `thematic:toggle_hud`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:toggle_hud",
+    "builtin_ids": []
+  },
+  "thematic:hulk_smash": {
+    "description": "Alias of `thematic:hulk_smash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hulk_smash",
+    "builtin_ids": []
+  },
+  "thematic:hunter_vision": {
+    "description": "Alias of `thematic:hunter_vision`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hunter_vision",
+    "builtin_ids": []
+  },
+  "thematic:hunters_patience": {
+    "description": "Alias of `thematic:hunters_patience`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hunters_patience",
+    "builtin_ids": []
+  },
+  "thematic:hurricane_bow": {
+    "description": "Alias of `thematic:hurricane_bow`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:hurricane_bow",
+    "builtin_ids": []
+  },
+  "thematic:ice_ball": {
+    "description": "Alias of `thematic:ice_ball`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ice_ball",
+    "builtin_ids": []
+  },
+  "thematic:ice_vision": {
+    "description": "Alias of `thematic:ice_vision`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ice_vision",
+    "builtin_ids": []
+  },
+  "thematic:icicle_barrage": {
+    "description": "Alias of `thematic:icicle_barrage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:icicle_barrage",
+    "builtin_ids": []
+  },
+  "thematic:immunity": {
+    "description": "Passive: the strong tier (50%) against one element, and the conditions it carries do not take -- named status effects are stripped every tick, and with extinguish the wearer does not stay on fire.",
+    "fields": [
+      {
+        "name": "trigger",
+        "kind": "trigger",
+        "default": "passive",
+        "meaning": "how the key works: press (once per press), hold (while held), toggle (on/off), passive (always on)"
+      },
+      {
+        "name": "element",
+        "kind": "string",
+        "default": "none",
+        "meaning": "the element halved (the strong tier, 50%), one of the thematic:typed damage type tag's: fire, wither, ballistic, ...; left out, an immunity to no damage that only strips its effects"
+      },
+      {
+        "name": "effects",
+        "kind": "list",
+        "default": "[]",
+        "meaning": "status effect ids stripped from the wearer every tick, e.g. [\"minecraft:wither\", \"thematic:bleed\"]"
+      },
+      {
+        "name": "effects_option",
+        "kind": "string",
+        "default": "none",
+        "meaning": "a suit option holding a list of status effect ids that are stripped as well, so one ability serves suits with different lists"
+      },
+      {
+        "name": "extinguish",
+        "kind": "boolean",
+        "default": "false",
+        "meaning": "true: a burning wearer is put out every tick"
+      },
+      {
+        "name": "unless_has",
+        "kind": "string",
+        "default": "none",
+        "meaning": "an ability id: while the wearer's suit has it, the whole immunity is off (damage tier and all)"
+      },
+      {
+        "name": "full",
+        "kind": "boolean",
+        "default": "false",
+        "meaning": "true: a hit of the element lands for nothing at all, rather than for half (the strong tier)"
+      }
+    ],
+    "builtin_ids": [
+      "emberproof"
+    ]
+  },
+  "thematic:in_your_face": {
+    "description": "Alias of `thematic:in_your_face`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:in_your_face",
+    "builtin_ids": []
+  },
+  "thematic:incinerating_ice": {
+    "description": "Alias of `thematic:incinerating_ice`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:incinerating_ice",
+    "builtin_ids": []
+  },
+  "thematic:indomitable": {
+    "description": "Alias of `thematic:indomitable`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:indomitable",
+    "builtin_ids": []
+  },
+  "thematic:intangibility_ability": {
+    "description": "Alias of `thematic:intangibility`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:intangibility",
+    "builtin_ids": []
+  },
+  "thematic:inventory_select": {
+    "description": "Alias of `thematic:utility_belt`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:utility_belt",
+    "builtin_ids": []
+  },
+  "thematic:inventory_use": {
+    "description": "Alias of `thematic:utility_use`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:utility_use",
+    "builtin_ids": []
+  },
+  "thematic:invisibility_ability": {
+    "description": "Alias of `thematic:invisibility`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:invisibility",
+    "builtin_ids": []
+  },
+  "thematic:joker_card": {
+    "description": "Alias of `thematic:joker_card`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:joker_card",
+    "builtin_ids": []
+  },
+  "thematic:joker_utility": {
+    "description": "Alias of `thematic:joker_utility`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:joker_utility",
+    "builtin_ids": []
+  },
+  "thematic:journal": {
+    "description": "Alias of `thematic:journal`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:journal",
+    "builtin_ids": []
+  },
+  "thematic:kabal_buzzsaw": {
+    "description": "Alias of `thematic:saw_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:saw_throw",
+    "builtin_ids": []
+  },
+  "thematic:katana_blitz": {
+    "description": "Alias of `thematic:katana_blitz`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:katana_blitz",
+    "builtin_ids": []
+  },
+  "thematic:keen_nose": {
+    "description": "Alias of `thematic:keen_nose`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:keen_nose",
+    "builtin_ids": []
+  },
+  "thematic:killing_shot": {
+    "description": "Alias of `thematic:killing_shot`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:killing_shot",
+    "builtin_ids": []
+  },
+  "thematic:kitana_teleport": {
+    "description": "Alias of `thematic:kitana_teleport`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:kitana_teleport",
+    "builtin_ids": []
+  },
+  "thematic:kryptonite_immunity": {
+    "description": "Alias of `thematic:immunity_kryptonite`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:immunity_kryptonite",
+    "builtin_ids": []
+  },
+  "thematic:kryptonite_weakness": {
+    "description": "Alias of `thematic:weakness_kryptonite`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:weakness_kryptonite",
+    "builtin_ids": []
+  },
+  "thematic:landslide": {
+    "description": "Alias of `thematic:landslide`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:landslide",
+    "builtin_ids": []
+  },
+  "thematic:large_reflect": {
+    "description": "Alias of `thematic:large_reflect`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:large_reflect",
+    "builtin_ids": []
+  },
+  "thematic:lasso": {
+    "description": "Alias of `thematic:lasso_grab`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lasso_grab",
+    "builtin_ids": []
+  },
+  "thematic:lasso_wrap": {
+    "description": "Alias of `thematic:lasso_wrap`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lasso_wrap",
+    "builtin_ids": []
+  },
+  "thematic:last_stand": {
+    "description": "Alias of `thematic:unyielding`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:unyielding",
+    "builtin_ids": []
+  },
+  "thematic:latch": {
+    "description": "Alias of `thematic:latch`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:latch",
+    "builtin_ids": []
+  },
+  "thematic:laughing_gas": {
+    "description": "Alias of `thematic:laughing_gas`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:laughing_gas",
+    "builtin_ids": []
+  },
+  "thematic:leaping_ability": {
+    "description": "Alias of `thematic:leaping`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:leaping",
+    "builtin_ids": []
+  },
+  "thematic:let_the_devil_out": {
+    "description": "Alias of `thematic:devil_out`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:devil_out",
+    "builtin_ids": []
+  },
+  "thematic:lethal": {
+    "description": "Alias of `thematic:lethal`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lethal",
+    "builtin_ids": []
+  },
+  "thematic:light_footed": {
+    "description": "Alias of `thematic:light_footed`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:light_footed",
+    "builtin_ids": []
+  },
+  "thematic:lightning_barrage": {
+    "description": "Alias of `thematic:lightning_barrage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_barrage",
+    "builtin_ids": []
+  },
+  "thematic:lightning_boom": {
+    "description": "Alias of `thematic:lightning_boom`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_boom",
+    "builtin_ids": []
+  },
+  "thematic:lightning_clap": {
+    "description": "Alias of `thematic:lightning_clap`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_clap",
+    "builtin_ids": []
+  },
+  "thematic:lightning_shield": {
+    "description": "Alias of `thematic:lightning_shield`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_shield",
+    "builtin_ids": []
+  },
+  "thematic:lightning_slam": {
+    "description": "Alias of `thematic:lightning_slam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_slam",
+    "builtin_ids": []
+  },
+  "thematic:lightning_throw": {
+    "description": "Alias of `thematic:lightning_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_throw",
+    "builtin_ids": []
+  },
+  "thematic:lightning_throw_b": {
+    "description": "Alias of `thematic:lightning_throwb`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lightning_throwb",
+    "builtin_ids": []
+  },
+  "thematic:living_furnace": {
+    "description": "Alias of `thematic:living_furnace`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:living_furnace",
+    "builtin_ids": []
+  },
+  "thematic:lodestone": {
+    "description": "Alias of `thematic:lodestone`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lodestone",
+    "builtin_ids": []
+  },
+  "thematic:looting": {
+    "description": "Alias of `thematic:looting`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:looting",
+    "builtin_ids": []
+  },
+  "thematic:luck": {
+    "description": "Alias of `thematic:luck`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:luck",
+    "builtin_ids": []
+  },
+  "thematic:lunar_absorption": {
+    "description": "Alias of `thematic:lunar_absorption`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:lunar_absorption",
+    "builtin_ids": []
+  },
+  "thematic:mace_overcharge": {
+    "description": "Alias of `thematic:mace_overcharge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mace_overcharge",
+    "builtin_ids": []
+  },
+  "thematic:mace_twirl": {
+    "description": "Alias of `thematic:mace_twirl`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mace_twirl",
+    "builtin_ids": []
+  },
+  "thematic:magic_immunity": {
+    "description": "Alias of `thematic:immunity_magic`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:immunity_magic",
+    "builtin_ids": []
+  },
+  "thematic:magic_shield": {
+    "description": "Alias of `thematic:magic_shield`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:magic_shield",
+    "builtin_ids": []
+  },
+  "thematic:magnetic_personality": {
+    "description": "Alias of `thematic:magnetic_personality`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:magnetic_personality",
+    "builtin_ids": []
+  },
+  "thematic:malleability": {
+    "description": "Alias of `thematic:malleability`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:malleability",
+    "builtin_ids": []
+  },
+  "thematic:mangle": {
+    "description": "Alias of `thematic:mangle`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mangle",
+    "builtin_ids": []
+  },
+  "thematic:martial_arts": {
+    "description": "Alias of `thematic:martial_arts`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:martial_arts",
+    "builtin_ids": []
+  },
+  "thematic:martial_axe_kick": {
+    "description": "Alias of `thematic:martial_axe_kick`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:martial_axe_kick",
+    "builtin_ids": []
+  },
+  "thematic:martial_kick1": {
+    "description": "Alias of `thematic:martial_kick1`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:martial_kick1",
+    "builtin_ids": []
+  },
+  "thematic:martial_kick2": {
+    "description": "Alias of `thematic:martial_kick2`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:martial_kick2",
+    "builtin_ids": []
+  },
+  "thematic:martial_kick3": {
+    "description": "Alias of `thematic:martial_kick3`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:martial_kick3",
+    "builtin_ids": []
+  },
+  "thematic:martial_tornado_kick": {
+    "description": "Alias of `thematic:martial_tornado_kick`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:martial_tornado_kick",
+    "builtin_ids": []
+  },
+  "thematic:maximum_effort": {
+    "description": "Alias of `thematic:maximum_effort`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:maximum_effort",
+    "builtin_ids": []
+  },
+  "thematic:mending": {
+    "description": "Alias of `thematic:mending`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mending",
+    "builtin_ids": []
+  },
+  "thematic:mind_read": {
+    "description": "Alias of `thematic:mind_read`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mind_read",
+    "builtin_ids": []
+  },
+  "thematic:mine_mine_mine": {
+    "description": "Alias of `thematic:mine_mine_mine`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mine_mine_mine",
+    "builtin_ids": []
+  },
+  "thematic:miners_rhythm": {
+    "description": "Alias of `thematic:miners_rhythm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:miners_rhythm",
+    "builtin_ids": []
+  },
+  "thematic:minigun_mount": {
+    "description": "Alias of `thematic:minigun_mount`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:minigun_mount",
+    "builtin_ids": []
+  },
+  "thematic:mirage_bombard": {
+    "description": "Alias of `thematic:mirage_bombard`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mirage_bombard",
+    "builtin_ids": []
+  },
+  "thematic:mob_friendly": {
+    "description": "Alias of `thematic:mob_friendly`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mob_friendly",
+    "builtin_ids": []
+  },
+  "thematic:molotov": {
+    "description": "Alias of `thematic:molotov`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:molotov",
+    "builtin_ids": []
+  },
+  "thematic:morph": {
+    "description": "Press: takes the shape the definition names (a morph, data/<namespace>/morphs/<id>.json) for the tuned duration. In the shape a press fires the form's selected ability, sneak + press drops the shape early (and pays the cooldown), and the cosmetic key picks which of the form's abilities the press fires. visual draws while the shape is worn; on_enter runs as it is taken; out_of_combat holds the duration while the wearer is out of a fight.",
+    "fields": [
+      {
+        "name": "morph",
+        "kind": "string",
+        "default": null,
+        "meaning": "the shape it puts the wearer in: a morph id, data/<namespace>/morphs/<id>.json (\"thematic:bat\"; a bare id is thematic's)"
+      },
+      {
+        "name": "visual",
+        "kind": "string, object or list",
+        "default": "none",
+        "meaning": "client visuals drawn while the shape is worn, from the same shelf as a script's visual: a name, {\"id\": name, ...options} or a list of those (a bat's thematic:vision, a thematic:screen_overlay wash)"
+      },
+      {
+        "name": "on_enter",
+        "kind": "list",
+        "default": "none",
+        "meaning": "actions run on the wearer as they take the shape, with this ability's tuned numbers, e.g. [{\"type\": \"thematic:heal\", \"amount\": 5}]"
+      },
+      {
+        "name": "out_of_combat",
+        "kind": "boolean or object",
+        "default": "none",
+        "meaning": "true or {\"combat_within\": seconds (10; a number or {\"tuned\": key})}: while the wearer has not dealt or taken damage within combat_within seconds the duration stands still, so a shape taken to travel lasts the trip; in a fight it runs down from where it stood, and stops again once the fight is over (a pause, never a refill)"
+      },
+      {
+        "name": "escape",
+        "kind": "boolean",
+        "default": "false",
+        "meaning": "true: the way out -- pressed even while someone holds the wearer, and taking the shape breaks the hold and sheds stuns, immobility, prone and grounded (Dracula's mist)"
+      }
+    ],
+    "builtin_ids": []
+  },
+  "thematic:motherlode": {
+    "description": "Alias of `thematic:motherlode`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:motherlode",
+    "builtin_ids": []
+  },
+  "thematic:mothers_training": {
+    "description": "Alias of `thematic:mothers_training`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mothers_training",
+    "builtin_ids": []
+  },
+  "thematic:mounted_archery": {
+    "description": "Alias of `thematic:mounted_archery`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:mounted_archery",
+    "builtin_ids": []
+  },
+  "thematic:multi": {
+    "description": "Retired: no definition ever named it; a script presses other moves with use_move, which takes a delay",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:natural_mending": {
+    "description": "Alias of `thematic:natural_mending`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:natural_mending",
+    "builtin_ids": []
+  },
+  "thematic:night_vision": {
+    "description": "Alias of `thematic:night_vision`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:night_vision",
+    "builtin_ids": []
+  },
+  "thematic:nightfall_verdict": {
+    "description": "Retired: no suit, starter or pack named it",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:nomad_dash": {
+    "description": "Alias of `thematic:nomad_dash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:nomad_dash",
+    "builtin_ids": []
+  },
+  "thematic:nth_feather": {
+    "description": "Alias of `thematic:nth_feather`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:nth_feather",
+    "builtin_ids": []
+  },
+  "thematic:obsidian_walker": {
+    "description": "Alias of `thematic:obsidian_walker`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:obsidian_walker",
+    "builtin_ids": []
+  },
+  "thematic:optic_beam": {
+    "description": "Alias of `thematic:optic_beam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:optic_beam",
+    "builtin_ids": []
+  },
+  "thematic:orb_projection": {
+    "description": "Alias of `thematic:orb_projection`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:orb_projection",
+    "builtin_ids": []
+  },
+  "thematic:ore_fortune": {
+    "description": "Alias of `thematic:ore_fortune`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ore_fortune",
+    "builtin_ids": []
+  },
+  "thematic:ore_sense": {
+    "description": "Alias of `thematic:ore_sense`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:ore_sense",
+    "builtin_ids": []
+  },
+  "thematic:pack_tactics": {
+    "description": "Alias of `thematic:pack_tactics`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pack_tactics",
+    "builtin_ids": []
+  },
+  "thematic:pact_of_the_pyre": {
+    "description": "Alias of `thematic:pact_of_the_pyre`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pact_of_the_pyre",
+    "builtin_ids": []
+  },
+  "thematic:pact_of_the_void": {
+    "description": "Alias of `thematic:pact_of_the_void`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pact_of_the_void",
+    "builtin_ids": []
+  },
+  "thematic:particle_spray": {
+    "description": "Retired: no suit, starter or pack used it; Canary Cry, its one subclass, is a script",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:passive": {
+    "description": "Passive: always on and does nothing by itself; what it gives is asked for by its id ",
+    "fields": [],
+    "builtin_ids": []
+  },
+  "thematic:pearl_storm": {
+    "description": "Alias of `thematic:pearl_storm`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pearl_storm",
+    "builtin_ids": []
+  },
+  "thematic:perfect_counter": {
+    "description": "Alias of `thematic:riposte`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:riposte",
+    "builtin_ids": []
+  },
+  "thematic:phase_walk": {
+    "description": "Alias of `thematic:phase_walk`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:phase_walk",
+    "builtin_ids": []
+  },
+  "thematic:pick_pocket": {
+    "description": "Alias of `thematic:pick_pocket`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pick_pocket",
+    "builtin_ids": []
+  },
+  "thematic:pin_shot": {
+    "description": "Retired: dead code: no suit, starter or pack used it",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:platter_smash": {
+    "description": "Alias of `thematic:platter_smash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:platter_smash",
+    "builtin_ids": []
+  },
+  "thematic:poison_immunity": {
+    "description": "Alias of `thematic:immunity_poison`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:immunity_poison",
+    "builtin_ids": []
+  },
+  "thematic:poison_tipped": {
+    "description": "Alias of `thematic:poison_tipped`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:poison_tipped",
+    "builtin_ids": []
+  },
+  "thematic:polka_dot_beam": {
+    "description": "Alias of `thematic:polka_beam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:polka_beam",
+    "builtin_ids": []
+  },
+  "thematic:power_charge": {
+    "description": "Alias of `thematic:willpower_charge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_charge",
+    "builtin_ids": []
+  },
+  "thematic:power_i_beam": {
+    "description": "Alias of `thematic:willpower_beam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_beam",
+    "builtin_ids": []
+  },
+  "thematic:power_jet": {
+    "description": "Alias of `thematic:willpower_jet`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_jet",
+    "builtin_ids": []
+  },
+  "thematic:power_missile": {
+    "description": "Alias of `thematic:willpower_missile`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_missile",
+    "builtin_ids": []
+  },
+  "thematic:power_sandwiches": {
+    "description": "Alias of `thematic:willpower_sandwiches`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_sandwiches",
+    "builtin_ids": []
+  },
+  "thematic:power_shield": {
+    "description": "Alias of `thematic:willpower_shield`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_shield",
+    "builtin_ids": []
+  },
+  "thematic:power_spawn_entity": {
+    "description": "Alias of `thematic:willpower_spawn_entity_cave_spider`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_spawn_entity_cave_spider",
+    "builtin_ids": []
+  },
+  "thematic:power_spawn_hoard": {
+    "description": "Alias of `thematic:death_spawn_hoard_death`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:death_spawn_hoard_death",
+    "builtin_ids": []
+  },
+  "thematic:power_surge": {
+    "description": "Alias of `thematic:willpower_surge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_surge",
+    "builtin_ids": []
+  },
+  "thematic:power_throw": {
+    "description": "Alias of `thematic:willpower_large_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_large_throw",
+    "builtin_ids": []
+  },
+  "thematic:power_throw_construct": {
+    "description": "Alias of `thematic:death_throw_construct`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:death_throw_construct",
+    "builtin_ids": []
+  },
+  "thematic:power_train": {
+    "description": "Alias of `thematic:willpower_train`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_train",
+    "builtin_ids": []
+  },
+  "thematic:power_unleash": {
+    "description": "Alias of `thematic:willpower_unleash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_unleash",
+    "builtin_ids": []
+  },
+  "thematic:power_unleash_hold": {
+    "description": "Alias of `thematic:willpower_unleash_hold`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:willpower_unleash_hold",
+    "builtin_ids": []
+  },
+  "thematic:power_up": {
+    "description": "Alias of `thematic:power_up`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:power_up",
+    "builtin_ids": []
+  },
+  "thematic:power_wither_skull_barrage": {
+    "description": "Alias of `thematic:death_skull_barrage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:death_skull_barrage",
+    "builtin_ids": []
+  },
+  "thematic:pressure_points": {
+    "description": "Alias of `thematic:pressure_points`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pressure_points",
+    "builtin_ids": []
+  },
+  "thematic:projectile_reflect": {
+    "description": "Alias of `thematic:spectral_deflect`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:spectral_deflect",
+    "builtin_ids": []
+  },
+  "thematic:propelled_flight": {
+    "description": "Alias of `thematic:propelled_flight`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:propelled_flight",
+    "builtin_ids": []
+  },
+  "thematic:prospector": {
+    "description": "Alias of `thematic:prospector`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:prospector",
+    "builtin_ids": []
+  },
+  "thematic:protective_rage": {
+    "description": "Alias of `thematic:protective_rage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:protective_rage",
+    "builtin_ids": []
+  },
+  "thematic:psionic_push": {
+    "description": "Alias of `thematic:psionic_push`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:psionic_push",
+    "builtin_ids": []
+  },
+  "thematic:psychic_invasion": {
+    "description": "Alias of `thematic:psychic_invasion`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:psychic_invasion",
+    "builtin_ids": []
+  },
+  "thematic:pull": {
+    "description": "Alias of `thematic:pull`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:pull",
+    "builtin_ids": []
+  },
+  "thematic:punch": {
+    "description": "Alias of `thematic:punch`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:punch",
+    "builtin_ids": []
+  },
+  "thematic:quantum_tunneling": {
+    "description": "Alias of `thematic:quantum_tunneling`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:quantum_tunneling",
+    "builtin_ids": []
+  },
+  "thematic:quarry_mark": {
+    "description": "Alias of `thematic:quarry_mark`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:quarry_mark",
+    "builtin_ids": []
+  },
+  "thematic:quick_nock": {
+    "description": "Alias of `thematic:quick_nock`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:quick_nock",
+    "builtin_ids": []
+  },
+  "thematic:raiden_teleport": {
+    "description": "Alias of `thematic:raiden_teleport`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:raiden_teleport",
+    "builtin_ids": []
+  },
+  "thematic:rally": {
+    "description": "Alias of `thematic:rally`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:rally",
+    "builtin_ids": []
+  },
+  "thematic:rampage": {
+    "description": "Alias of `thematic:rampage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:rampage",
+    "builtin_ids": []
+  },
+  "thematic:rapid_onslaught": {
+    "description": "Alias of `thematic:rapid_onslaught`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:rapid_onslaught",
+    "builtin_ids": []
+  },
+  "thematic:recoil": {
+    "description": "Alias of `thematic:recoil`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:recoil",
+    "builtin_ids": []
+  },
+  "thematic:red_detective_work": {
+    "description": "Alias of `thematic:red_detective_work`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:red_detective_work",
+    "builtin_ids": []
+  },
+  "thematic:red_room_protocol": {
+    "description": "Alias of `thematic:red_room_protocol`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:red_room_protocol",
+    "builtin_ids": []
+  },
+  "thematic:reflect": {
+    "description": "Alias of `thematic:projectile_reflect`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:projectile_reflect",
+    "builtin_ids": []
+  },
+  "thematic:release": {
+    "description": "Alias of `thematic:release`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:release",
+    "builtin_ids": []
+  },
+  "thematic:reload": {
+    "description": "Alias of `thematic:reload`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:reload",
+    "builtin_ids": []
+  },
+  "thematic:resistance": {
+    "description": "Passive: takes less damage of one damage type.",
+    "fields": [
+      {
+        "name": "damage_type",
+        "kind": "string",
+        "default": null,
+        "meaning": "bleed, kryptonite, magic, psychic, sonic, ice, electric, fire, radiation, explosive or poison"
+      },
+      {
+        "name": "level",
+        "kind": "string",
+        "default": "one",
+        "meaning": "severity: one (16%), two (33%) or three (50%)"
+      }
+    ],
+    "builtin_ids": []
+  },
+  "thematic:retract_claws": {
+    "description": "Alias of `thematic:retract_claws`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:retract_claws",
+    "builtin_ids": []
+  },
+  "thematic:retrieve": {
+    "description": "Alias of `thematic:retrieve`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:retrieve",
+    "builtin_ids": []
+  },
+  "thematic:rich_vein": {
+    "description": "Alias of `thematic:rich_vein`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:rich_vein",
+    "builtin_ids": []
+  },
+  "thematic:righteous_cross": {
+    "description": "Alias of `thematic:righteous_cross`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:righteous_cross",
+    "builtin_ids": []
+  },
+  "thematic:roaring_seas": {
+    "description": "Alias of `thematic:roaring_seas`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:roaring_seas",
+    "builtin_ids": []
+  },
+  "thematic:roaring_skies": {
+    "description": "Alias of `thematic:roaring_skies`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:roaring_skies",
+    "builtin_ids": []
+  },
+  "thematic:royal_protection": {
+    "description": "Alias of `thematic:royal_protection`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:royal_protection",
+    "builtin_ids": []
+  },
+  "thematic:rubble_throw": {
+    "description": "Alias of `thematic:rubble_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:rubble_throw",
+    "builtin_ids": []
+  },
+  "thematic:scorched_earth": {
+    "description": "Alias of `thematic:scorched_earth`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:scorched_earth",
+    "builtin_ids": []
+  },
+  "thematic:scorching_ray": {
+    "description": "Alias of `thematic:scorching_ray`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:scorching_ray",
+    "builtin_ids": []
+  },
+  "thematic:second_wind": {
+    "description": "Alias of `thematic:second_wind`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:second_wind",
+    "builtin_ids": []
+  },
+  "thematic:seeing_red": {
+    "description": "Alias of `thematic:seeing_red`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:seeing_red",
+    "builtin_ids": []
+  },
+  "thematic:sentinel": {
+    "description": "Alias of `thematic:sentinel`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sentinel",
+    "builtin_ids": []
+  },
+  "thematic:shadow_veil": {
+    "description": "Alias of `thematic:shadow_veil`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shadow_veil",
+    "builtin_ids": []
+  },
+  "thematic:shape_shift": {
+    "description": "Alias of `thematic:shapeshift`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shapeshift",
+    "builtin_ids": []
+  },
+  "thematic:shazam_transform": {
+    "description": "Alias of `thematic:shazam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shazam",
+    "builtin_ids": []
+  },
+  "thematic:shield_bash": {
+    "description": "Alias of `thematic:shield_bash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shield_bash",
+    "builtin_ids": []
+  },
+  "thematic:shield_blitz": {
+    "description": "Alias of `thematic:shield_blitz`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shield_blitz",
+    "builtin_ids": []
+  },
+  "thematic:shield_throw": {
+    "description": "Alias of `thematic:throw_shield`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:throw_shield",
+    "builtin_ids": []
+  },
+  "thematic:shoot_missile": {
+    "description": "Alias of `thematic:homing_missile`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:homing_missile",
+    "builtin_ids": []
+  },
+  "thematic:shoulder_charge": {
+    "description": "Alias of `thematic:shoulder_charge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shoulder_charge",
+    "builtin_ids": []
+  },
+  "thematic:sic": {
+    "description": "Alias of `thematic:sic`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sic",
+    "builtin_ids": []
+  },
+  "thematic:silver_fish_pellets": {
+    "description": "Alias of `thematic:snake_pellets`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:snake_pellets",
+    "builtin_ids": []
+  },
+  "thematic:size_change": {
+    "description": "Alias of `thematic:shrink`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:shrink",
+    "builtin_ids": []
+  },
+  "thematic:skateboard": {
+    "description": "Alias of `thematic:skateboard`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:skateboard",
+    "builtin_ids": []
+  },
+  "thematic:smokescreen": {
+    "description": "Alias of `thematic:smokescreen`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:smokescreen",
+    "builtin_ids": []
+  },
+  "thematic:sneezing_powder": {
+    "description": "Alias of `thematic:sneezing_powder`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sneezing_powder",
+    "builtin_ids": []
+  },
+  "thematic:sniffers_nose": {
+    "description": "Alias of `thematic:sniffers_nose`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sniffers_nose",
+    "builtin_ids": []
+  },
+  "thematic:snow_immunity": {
+    "description": "Alias of `thematic:snow_immunity`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:snow_immunity",
+    "builtin_ids": []
+  },
+  "thematic:snow_speed": {
+    "description": "Alias of `thematic:snow_speed`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:snow_speed",
+    "builtin_ids": []
+  },
+  "thematic:solar_absorption": {
+    "description": "Alias of `thematic:solar_absorption`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:solar_absorption",
+    "builtin_ids": []
+  },
+  "thematic:solar_impact": {
+    "description": "Alias of `thematic:solar_impact`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:solar_impact",
+    "builtin_ids": []
+  },
+  "thematic:sonic_lift": {
+    "description": "Alias of `thematic:sonic_lift`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sonic_lift",
+    "builtin_ids": []
+  },
+  "thematic:sonic_punch": {
+    "description": "Alias of `thematic:sonic_punch`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sonic_punch",
+    "builtin_ids": []
+  },
+  "thematic:sonic_strikes": {
+    "description": "Alias of `thematic:sonic_strikes`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sonic_strikes",
+    "builtin_ids": []
+  },
+  "thematic:sonic_vortex": {
+    "description": "Alias of `thematic:sonic_vortex`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:sonic_vortex",
+    "builtin_ids": []
+  },
+  "thematic:spectral_deflect": {
+    "description": "Alias of `thematic:spectral_deflect`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:spectral_deflect",
+    "builtin_ids": []
+  },
+  "thematic:speed_drain": {
+    "description": "Alias of `thematic:speed_drain`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:speed_drain",
+    "builtin_ids": []
+  },
+  "thematic:speed_mirages": {
+    "description": "Alias of `thematic:speed_mirages`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:speed_mirages",
+    "builtin_ids": []
+  },
+  "thematic:spreading_flame": {
+    "description": "Alias of `thematic:spreading_flame`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:spreading_flame",
+    "builtin_ids": []
+  },
+  "thematic:st_dumas": {
+    "description": "Alias of `thematic:st_dumas`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:st_dumas",
+    "builtin_ids": []
+  },
+  "thematic:stack_merger": {
+    "description": "Alias of `thematic:stack_merger`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stack_merger",
+    "builtin_ids": []
+  },
+  "thematic:staff_fury": {
+    "description": "Alias of `thematic:staff_fury`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:staff_fury",
+    "builtin_ids": []
+  },
+  "thematic:staff_rush": {
+    "description": "Alias of `thematic:staff_rush`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:staff_rush",
+    "builtin_ids": []
+  },
+  "thematic:stalk": {
+    "description": "Alias of `thematic:stalk`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stalk",
+    "builtin_ids": []
+  },
+  "thematic:starbolt_barrage": {
+    "description": "Alias of `thematic:starbolt_barrage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:starbolt_barrage",
+    "builtin_ids": []
+  },
+  "thematic:starbolt_spiral": {
+    "description": "Alias of `thematic:starbolt_spiral`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:starbolt_spiral",
+    "builtin_ids": []
+  },
+  "thematic:starbolt_swerve": {
+    "description": "Alias of `thematic:starbolt_swerve`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:starbolt_swerve",
+    "builtin_ids": []
+  },
+  "thematic:stars_and_garters": {
+    "description": "Alias of `thematic:stars_and_garters`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stars_and_garters",
+    "builtin_ids": []
+  },
+  "thematic:start_blastin": {
+    "description": "Alias of `thematic:start_blastin`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:start_blastin",
+    "builtin_ids": []
+  },
+  "thematic:status_effect_filter": {
+    "description": "Alias of `thematic:effect_filter`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:effect_filter",
+    "builtin_ids": []
+  },
+  "thematic:status_effect_ultimate_i": {
+    "description": "Retired: no ability ever named it: an empty timed window whose stats came from options.appliedStats",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:stealth": {
+    "description": "Alias of `thematic:stealth`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stealth",
+    "builtin_ids": []
+  },
+  "thematic:stinking_cloud": {
+    "description": "Alias of `thematic:stinking_cloud`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stinking_cloud",
+    "builtin_ids": []
+  },
+  "thematic:stock_bash": {
+    "description": "Alias of `thematic:stock_bash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stock_bash",
+    "builtin_ids": []
+  },
+  "thematic:summon_dolphin": {
+    "description": "Alias of `thematic:summon_dolphin`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:summon_dolphin",
+    "builtin_ids": []
+  },
+  "thematic:summon_entity": {
+    "description": "Alias of `thematic:summon_dolphin`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:summon_dolphin",
+    "builtin_ids": []
+  },
+  "thematic:summon_golem": {
+    "description": "Alias of `thematic:summon_golem`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:summon_golem",
+    "builtin_ids": [
+      "iron_muster"
+    ]
+  },
+  "thematic:summon_horse": {
+    "description": "Alias of `thematic:summon_horse`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:summon_horse",
+    "builtin_ids": []
+  },
+  "thematic:summon_whirlpool": {
+    "description": "Alias of `thematic:summon_whirlpool`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:summon_whirlpool",
+    "builtin_ids": []
+  },
+  "thematic:super_sonic_punch": {
+    "description": "Alias of `thematic:super_sonic_punch`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:super_sonic_punch",
+    "builtin_ids": []
+  },
+  "thematic:super_speed_ability": {
+    "description": "Alias of `thematic:speed_mirage`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:speed_mirage",
+    "builtin_ids": []
+  },
+  "thematic:supercharged": {
+    "description": "Alias of `thematic:supercharged`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:supercharged",
+    "builtin_ids": []
+  },
+  "thematic:supernova": {
+    "description": "Alias of `thematic:supernova`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:supernova",
+    "builtin_ids": []
+  },
+  "thematic:survivalist": {
+    "description": "Alias of `thematic:survivalist`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:survivalist",
+    "builtin_ids": []
+  },
+  "thematic:sword_blitz": {
+    "description": "Alias of `thematic:heavy_swing`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:heavy_swing",
+    "builtin_ids": []
+  },
+  "thematic:tackle": {
+    "description": "Alias of `thematic:tackle`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:tackle",
+    "builtin_ids": []
+  },
+  "thematic:tail_sweep": {
+    "description": "Alias of `thematic:tail_sweep`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:tail_sweep",
+    "builtin_ids": []
+  },
+  "thematic:talon_dive": {
+    "description": "Alias of `thematic:talon_dive`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:talon_dive",
+    "builtin_ids": []
+  },
+  "thematic:taunt": {
+    "description": "Alias of `thematic:taunt_target`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:taunt_target",
+    "builtin_ids": []
+  },
+  "thematic:taunt_no_target": {
+    "description": "Alias of `thematic:taunt_no_target`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:taunt_no_target",
+    "builtin_ids": []
+  },
+  "thematic:teleport_capture": {
+    "description": "Alias of `thematic:teleport_capture`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:teleport_capture",
+    "builtin_ids": []
+  },
+  "thematic:tenacity": {
+    "description": "Alias of `thematic:stubborn`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:stubborn",
+    "builtin_ids": []
+  },
+  "thematic:tentacle_throw": {
+    "description": "Alias of `thematic:tentacle_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:tentacle_throw",
+    "builtin_ids": []
+  },
+  "thematic:terror_blink": {
+    "description": "Alias of `thematic:terror_blink`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:terror_blink",
+    "builtin_ids": []
+  },
+  "thematic:the_answer": {
+    "description": "Alias of `thematic:the_answer`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:the_answer",
+    "builtin_ids": []
+  },
+  "thematic:the_names_bond": {
+    "description": "Alias of `thematic:the_names_bond`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:the_names_bond",
+    "builtin_ids": []
+  },
+  "thematic:thick_fur": {
+    "description": "Alias of `thematic:thick_fur`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:thick_fur",
+    "builtin_ids": []
+  },
+  "thematic:thoratic_invasion": {
+    "description": "Alias of `thematic:thoratic_invasion`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:thoratic_invasion",
+    "builtin_ids": []
+  },
+  "thematic:thorns": {
+    "description": "Alias of `thematic:thorns`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:thorns",
+    "builtin_ids": []
+  },
+  "thematic:throw": {
+    "description": "Alias of `thematic:throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:throw",
+    "builtin_ids": []
+  },
+  "thematic:throw_potion": {
+    "description": "Alias of `thematic:vile_concoction`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:vile_concoction",
+    "builtin_ids": []
+  },
+  "thematic:throwing_knife": {
+    "description": "Alias of `thematic:throwing_knife`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:throwing_knife",
+    "builtin_ids": []
+  },
+  "thematic:thunder_clap": {
+    "description": "Alias of `thematic:thunder_clap`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:thunder_clap",
+    "builtin_ids": []
+  },
+  "thematic:tiered_equip_item": {
+    "description": "Alias of `thematic:equip_toby`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:equip_toby",
+    "builtin_ids": []
+  },
+  "thematic:tnt": {
+    "description": "Alias of `thematic:primed_charge`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:primed_charge",
+    "builtin_ids": []
+  },
+  "thematic:toggle_bone": {
+    "description": "Retired: a file applies the thematic:toggle_bone prefab with its own show and hide ",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:toggle_claw": {
+    "description": "Alias of `thematic:toggle_claw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:toggle_claw",
+    "builtin_ids": []
+  },
+  "thematic:toggle_hood": {
+    "description": "Alias of `thematic:toggle_hood`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:toggle_hood",
+    "builtin_ids": []
+  },
+  "thematic:toggle_move": {
+    "description": "An ability that acts as a switch for multiple sub-abilities.",
+    "fields": [],
+    "builtin_ids": []
+  },
+  "thematic:toggle_trident": {
+    "description": "Alias of `thematic:toggle_trident`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:toggle_trident",
+    "builtin_ids": []
+  },
+  "thematic:toolkit": {
+    "description": "Passive: the inventory's summoning menu with a roster of bound items - free, each on its own cooldown, more of them as the wearer climbs a ladder.",
+    "fields": [
+      {
+        "name": "roster",
+        "kind": "list",
+        "default": null,
+        "meaning": "the entries, in menu order: {id, kind: \"tool\" (stays out, one copy) | \"supply\" (one at a time), name?: lang key, cooldown: seconds, tiers: [{rung, item, count?, enchantments?: {id: level}}]}; the highest tier the wearer's rung reaches is the one handed out"
+      }
+    ],
+    "builtin_ids": [
+      "toolkit"
+    ]
+  },
+  "thematic:trackers_nose": {
+    "description": "Alias of `thematic:trackers_nose`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:trackers_nose",
+    "builtin_ids": []
+  },
+  "thematic:trench_call": {
+    "description": "Alias of `thematic:trench_call`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:trench_call",
+    "builtin_ids": []
+  },
+  "thematic:trickshot": {
+    "description": "Alias of `thematic:trickshot`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:trickshot",
+    "builtin_ids": []
+  },
+  "thematic:trident_rush": {
+    "description": "Alias of `thematic:trident_rush`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:trident_rush",
+    "builtin_ids": []
+  },
+  "thematic:triple_card": {
+    "description": "Alias of `thematic:triple_throw`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:triple_throw",
+    "builtin_ids": []
+  },
+  "thematic:tunneler": {
+    "description": "Alias of `thematic:tunneler`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:tunneler",
+    "builtin_ids": []
+  },
+  "thematic:unravel": {
+    "description": "Alias of `thematic:unravel`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:unravel",
+    "builtin_ids": []
+  },
+  "thematic:unstoppable": {
+    "description": "Alias of `thematic:unstoppable`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:unstoppable",
+    "builtin_ids": []
+  },
+  "thematic:upgraded_smoke_bomb": {
+    "description": "Alias of `thematic:upgraded_smoke_bomb`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:upgraded_smoke_bomb",
+    "builtin_ids": []
+  },
+  "thematic:veinminer": {
+    "description": "Alias of `thematic:veinminer`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:veinminer",
+    "builtin_ids": []
+  },
+  "thematic:villager_whisperer": {
+    "description": "Alias of `thematic:villager_whisperer`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:villager_whisperer",
+    "builtin_ids": []
+  },
+  "thematic:visor_off": {
+    "description": "Alias of `thematic:visor_off`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:visor_off",
+    "builtin_ids": []
+  },
+  "thematic:wall_of_fire": {
+    "description": "Alias of `thematic:wall_of_fire`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wall_of_fire",
+    "builtin_ids": []
+  },
+  "thematic:wall_run": {
+    "description": "Alias of `thematic:wall_run`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wall_run",
+    "builtin_ids": []
+  },
+  "thematic:water_beam": {
+    "description": "Alias of `thematic:water_beam`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:water_beam",
+    "builtin_ids": []
+  },
+  "thematic:water_breathing_ability": {
+    "description": "Alias of `thematic:water_breathing`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:water_breathing",
+    "builtin_ids": []
+  },
+  "thematic:water_runner": {
+    "description": "Alias of `thematic:water_runner`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:water_runner",
+    "builtin_ids": []
+  },
+  "thematic:water_shield": {
+    "description": "Alias of `thematic:water_shield`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:water_shield",
+    "builtin_ids": []
+  },
+  "thematic:water_vision": {
+    "description": "Alias of `thematic:water_vision`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:water_vision",
+    "builtin_ids": []
+  },
+  "thematic:weakness": {
+    "description": "Passive: takes extra damage of one damage type.",
+    "fields": [
+      {
+        "name": "damage_type",
+        "kind": "string",
+        "default": null,
+        "meaning": "bleed, kryptonite, magic, psychic, sonic, ice, electric, fire, radiation, explosive or poison"
+      },
+      {
+        "name": "level",
+        "kind": "string",
+        "default": "one",
+        "meaning": "severity: one (16%), two (33%) or three (50%)"
+      }
+    ],
+    "builtin_ids": [
+      "weakness_magic",
+      "weakness_poison"
+    ]
+  },
+  "thematic:web_spin": {
+    "description": "Alias of `thematic:web_spin`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:web_spin",
+    "builtin_ids": []
+  },
+  "thematic:web_swing": {
+    "description": "Retired: the legacy id of web_sling; no data, script or pack names it, and web_sling is pack-owned now",
+    "fields": [],
+    "retired": true,
+    "builtin_ids": []
+  },
+  "thematic:whirlwind": {
+    "description": "Alias of `thematic:whirlwind`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:whirlwind",
+    "builtin_ids": []
+  },
+  "thematic:whirlwind_ambush": {
+    "description": "Alias of `thematic:whirlwind_ambush`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:whirlwind_ambush",
+    "builtin_ids": []
+  },
+  "thematic:widow_grapple": {
+    "description": "Alias of `thematic:widow_grapple`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:widow_grapple",
+    "builtin_ids": []
+  },
+  "thematic:widows_bite": {
+    "description": "Alias of `thematic:widows_bite`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:widows_bite",
+    "builtin_ids": []
+  },
+  "thematic:widows_mark": {
+    "description": "Alias of `thematic:widows_mark`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:widows_mark",
+    "builtin_ids": []
+  },
+  "thematic:wildfire": {
+    "description": "Alias of `thematic:wildfire`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wildfire",
+    "builtin_ids": []
+  },
+  "thematic:wind_step": {
+    "description": "Alias of `thematic:wind_step`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wind_step",
+    "builtin_ids": []
+  },
+  "thematic:wing_evade": {
+    "description": "Alias of `thematic:wing_evade`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wing_evade",
+    "builtin_ids": []
+  },
+  "thematic:wing_flap": {
+    "description": "Alias of `thematic:wing_flap`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wing_flap",
+    "builtin_ids": []
+  },
+  "thematic:winged_gust": {
+    "description": "Alias of `thematic:winged_gust`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:winged_gust",
+    "builtin_ids": []
+  },
+  "thematic:wizards_champion": {
+    "description": "Alias of `thematic:wizards_champion`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wizards_champion",
+    "builtin_ids": []
+  },
+  "thematic:wolf_healer": {
+    "description": "Alias of `thematic:wolf_healer`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wolf_healer",
+    "builtin_ids": []
+  },
+  "thematic:wraith_form": {
+    "description": "Alias of `thematic:wraith_form`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wraith_form",
+    "builtin_ids": []
+  },
+  "thematic:wrath_of_odin": {
+    "description": "Alias of `thematic:wrath_of_odin`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wrath_of_odin",
+    "builtin_ids": []
+  },
+  "thematic:wrecking_ball": {
+    "description": "Alias of `thematic:wrecking_ball`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:wrecking_ball",
+    "builtin_ids": []
+  },
+  "thematic:x_slash": {
+    "description": "Alias of `thematic:x_slash`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:x_slash",
+    "builtin_ids": []
+  },
+  "thematic:yearn_for_the_mines": {
+    "description": "Alias of `thematic:yearn_for_the_mines`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:yearn_for_the_mines",
+    "builtin_ids": []
+  },
+  "thematic:yellow_detective_work": {
+    "description": "Alias of `thematic:canary_work`: a definition naming this type loads as a copy of that ability under its own id, with its `options` merged.",
+    "fields": [],
+    "alias_of": "thematic:canary_work",
+    "builtin_ids": []
+  }
+}

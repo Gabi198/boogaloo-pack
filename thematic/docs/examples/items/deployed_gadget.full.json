@@ -1,0 +1,29 @@
+{
+  "_comment": "A one-shot gadget a move hands out (a taser): its hooks read the deploying move's tuning (tuning_from; stats when the holder lacks the move). Used once, it jolts the nearest body in reach and marks itself spent; on_inventory_tick, which runs in any slot, wears it out a second after it was spent, wherever it sits, and its on_break plays as it goes. It tells both sides what happened: the user by default, the victim with who: target, names filled in by args.",
+  "type": "thematic:melee",
+  "durability": 1,
+  "tuning_from": "deploy_taser",
+  "stats": { "damage": 0, "radius": 0, "duration": 0, "amplifier": 0 },
+  "on_use": {
+    "if": { "not": { "stack_flag": "spent" } },
+    "do": [
+      { "type": "thematic:sound", "sound": "minecraft:block.respawn_anchor.charge", "volume": 1.0, "pitch": 1.5 },
+      { "type": "thematic:targets", "select": "around", "pick": "nearest", "do": [
+        { "type": "thematic:damage", "source": "player_attack" },
+        { "type": "thematic:effect", "effect": "thematic:shock" },
+        { "type": "thematic:notify", "message": "item.thematic.construct.tooltip.hair_cut", "who": "target", "args": ["owner_name"], "color": "dark_red" }
+      ] },
+      { "type": "thematic:stack_state", "key": "spent", "op": "set_flag" },
+      { "type": "thematic:stack_state", "key": "going", "op": "start_timer", "seconds": 1 }
+    ]
+  },
+  "on_inventory_tick": {
+    "if": { "stack_flag": "spent", "not": { "stack_timer": "going" } },
+    "do": [
+      { "type": "thematic:wear", "amount": 1000 }
+    ]
+  },
+  "on_break": [
+    { "type": "thematic:sound", "sound": "minecraft:entity.item.break", "volume": 0.8, "pitch": 1.2 }
+  ]
+}

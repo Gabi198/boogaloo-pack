@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. An after-image: summon it (or lay it from a trail) and it holds its owner's pose from that moment, fades out over a second and goes after five, drawn in its owner's suit.",
+  "type": "thematic:owner_copy",
+  "size": [0.6, 1.8],
+  "copy": "frozen_pose"
+}

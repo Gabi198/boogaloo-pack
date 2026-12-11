@@ -1,0 +1,17 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/tool_cabinet.json. A cabinet of two rows with iron-door sounds: the open state property is true while anyone looks in (ship blockstate variants for open=true/false), players a land claim keeps out cannot open it, and its items are saved under mypack:cabinet, which the pack's other cabinets share.",
+  "type": "thematic:container",
+  "copy": "minecraft:iron_block",
+  "waterloggable": true,
+  "shape": [[1, 0, 2, 15, 12, 16]],
+  "container": {
+    "rows": 2,
+    "title": "container.mypack.tool_cabinet",
+    "sound_open": "minecraft:block.iron_door.open",
+    "sound_close": "minecraft:block.iron_door.close",
+    "open_property": "open",
+    "respect_claims": true
+  },
+  "block_entity": "mypack:cabinet",
+  "item": { "creative_order": 10 }
+}

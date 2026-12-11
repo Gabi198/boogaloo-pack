@@ -1,0 +1,17 @@
+{
+  "_comment": "An alt that changes its kit. Abilities merge with the parent's: an entry with the same identifier replaces it, \"remove\": true drops it, a new one is added. Stats replace per identifier, tags and attributes are added, other fields override. Alt recipes are named alt_<alt id> by convention.",
+  "parent": "thematic:night_warden",
+  "wip": false,
+  "suit-recipe": "thematic:alt_night_warden_stealth",
+  "abilities": [
+    { "identifier": "heat_vision", "remove": true },
+    { "identifier": "invisibility", "keybind": "key.thematic.ability_2" },
+    { "identifier": "utility_belt", "keybind": "key.thematic.ability_3", "options": { "fields": { "level": "6" } } }
+  ],
+  "stats": [
+    { "identifier": "thematic:base_utility", "minimum": 40, "maximum": 50 }
+  ],
+  "attributes": [
+    { "identifier": "pehkui:base", "effect": 0.98 }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_comment": "A screen flash: a texture drawn over the whole screen of a player with the effect, solid until its last 2.5 seconds and then fading out (Thematic's thematic:flashed). order puts one flash above another when two are on screen at once (lowest first).",
+  "category": "harmful",
+  "color": "#FFFFFF",
+  "overlay": {
+    "texture": "thematic:textures/gui/flash_bang.png",
+    "fade": 2.5,
+    "order": 0
+  }
+}

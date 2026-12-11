@@ -1,0 +1,9 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A door of one of Thematic's woods: block_set picks its sounds and whether a hand opens it (iron's does not). The same field serves trapdoors, buttons and pressure plates; fence gates take wood_type. Its item goes in vanilla's building blocks tab instead of Thematic's.",
+  "type": "thematic:door",
+  "copy": "minecraft:oak_door",
+  "block_set": "thematic:willow",
+  "render_layer": "cutout",
+  "flammable": [5, 20],
+  "item": { "creative_tab": "minecraft:building_blocks" }
+}

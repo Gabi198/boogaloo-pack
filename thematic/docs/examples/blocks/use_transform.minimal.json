@@ -1,0 +1,11 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A seat that breaks into a book when it is used while standing on a lodestone: on_use's transform turns the block into replace_with (air by default) and leaves drop where it stood, instead of the hook's actions or the seat; anywhere else the click sits the player down.",
+  "type": "thematic:behavior",
+  "copy": "minecraft:cobbled_deepslate",
+  "shape": [[2, 0, 1, 14, 11, 15], [0, 0, 15, 16, 32, 16]],
+  "seat": { "tooltip": "block.thematic.chair.tooltip" },
+  "on_use": {
+    "transform": { "requires_below": "minecraft:lodestone", "drop": "minecraft:book" },
+    "do": []
+  }
+}

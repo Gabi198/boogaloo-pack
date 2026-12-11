@@ -1,0 +1,4 @@
+{
+  "_comment": "data/thematic/armors/<collection>/alt/<alt id>.json. An alt is a skin variant of another suit: it inherits every field it doesn't set, so this is enough. Ship its own textures/armor/<alt id>.png (and a .geo.json if the model differs), models/item/<alt id>.json and a lang name. Don't put 'alt' in a main suit's id: ids containing it are treated as alts.",
+  "parent": "thematic:night_warden"
+}

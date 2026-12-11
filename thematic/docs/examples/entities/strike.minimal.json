@@ -1,0 +1,5 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A lightning strike: summon it, which hands it its owner; it flashes one to three times and each flash hits, for 2, whoever its owner may hit in the column round it, holding them a second and a half.",
+  "type": "thematic:strike",
+  "size": [2.0, 2.0]
+}

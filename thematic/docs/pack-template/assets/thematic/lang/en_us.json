@@ -1,0 +1,12 @@
+{
+  "item.thematic.example_suit": "Example Suit",
+  "thematic.armor_collection.my_pack": "My Pack",
+  "my_pack_example_ability": "Example Leap",
+  "ability.thematic.my_pack_example_ability": "Example Leap",
+  "my_pack_shockwave": "Shockwave",
+  "ability.thematic.my_pack_shockwave": "Shockwave",
+  "my_pack_kick_drop": "Kick Drop",
+  "ability.thematic.my_pack_kick_drop": "Kick Drop",
+  "my_pack_static_field": "Static Field",
+  "ability.thematic.my_pack_static_field": "Static Field"
+}

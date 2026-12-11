@@ -1,0 +1,11 @@
+{
+  "_comment": "Goes in data/<ns>/throwables/<id>.json. A saw that rolls half-buried through the ground instead of flying (hug_ground: true is 0.3 under the terrain's top, gone 32 blocks out), cutting everyone within a block of it every third tick.",
+  "model": "mypack:saw",
+  "velocity": 1.5,
+  "hug_ground": true,
+  "radius": 1,
+  "tick_interval": 3,
+  "on_tick": [
+    { "type": "thematic:targets", "select": "around", "at": "source", "do": [ { "type": "thematic:damage" } ] }
+  ]
+}

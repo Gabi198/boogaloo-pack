@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/suspicious_mud.json. A suspicious block: a brush uncovers the loot its block entity holds (a structure sets it, as vanilla's suspicious sand), it falls like sand, and once brushed clean it is plain mud.",
+  "type": "thematic:brushable",
+  "copy": "minecraft:suspicious_sand",
+  "base_block": "minecraft:mud"
+}

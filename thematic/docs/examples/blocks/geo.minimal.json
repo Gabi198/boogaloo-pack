@@ -1,0 +1,5 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A block drawn by a geo model: assets/<ns>/geo/block/<id>.geo.json with assets/<ns>/textures/block/<id>.png, turned with the way it faces. Ship a blockstate and a block model (only its particle texture is used), a loot table and a name like any block's; for the item, an item model with \"parent\": \"builtin/entity\" and its display transforms, and the item is drawn with the same geo model.",
+  "type": "thematic:geo",
+  "copy": "minecraft:iron_block"
+}

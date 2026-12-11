@@ -1,0 +1,19 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A folding bench that stands on the floor or hangs on a wall (the face state property says which), holds water, reaches into the block above it, and is sat on a little above its floor. Its wall state has its own outline; collision_shape leaves the back rest out of what players bump into. Pick-block gives the pack's bench kit item instead of the block.",
+  "type": "thematic:furniture",
+  "copy": "minecraft:spruce_planks",
+  "hardness": 2,
+  "render_layer": "cutout",
+  "flammable": [5, 20],
+  "facing": "horizontal",
+  "flip": false,
+  "attach": "wall_or_floor",
+  "waterloggable": true,
+  "shape": [[0, 0, 1, 16, 9, 15], [0, 9, 13, 16, 20, 15]],
+  "collision_shape": [[0, 0, 1, 16, 9, 15]],
+  "shapes_by_state": { "face=wall": [[0, 6, 9, 16, 9, 16]] },
+  "footprint": [[0, 1, 0]],
+  "pick_item": "mypack:bench_kit",
+  "seat": { "offset_y": 0.1, "tooltip": "block.mypack.folding_bench.tooltip" },
+  "item": { "creative_tab": "thematic:blocks", "creative_order": 20 }
+}

@@ -1,0 +1,50 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A flying brute that leads its own fight: it wears a boss suit and opens with one of its abilities, adding a second below half health; it slams what is close, beams what is mid-range, lobs fireballs at what is far, and takes to the air after a target it cannot reach; badly hurt it roars. It raises its guard against archers (halving what reaches it and shrugging off arrows), shrugs off most gunfire, throws what it punches upward, growls every thirty seconds, and wears one of two looks (the humanoid render kind draws them). It shows a boss bar, never despawns and never runs. The clips named in animations and clips come from its animation files.",
+  "type": "thematic:mob",
+  "size": [1.2, 3.0],
+  "spawn_group": "monster",
+  "track_range": 8,
+  "boss": true,
+  "attributes": {
+    "minecraft:generic.max_health": 300.0,
+    "minecraft:generic.armor": 20.0,
+    "minecraft:generic.attack_damage": 12.0,
+    "minecraft:generic.follow_range": 64.0
+  },
+  "spawn_egg": { "colors": ["#2A3A5A", "#E0C040"] },
+  "render": { "kind": "humanoid", "model": "mypack:brute", "scale": 1.2 },
+  "looks": [
+    {},
+    { "name": "Scarred Brute", "model": "mypack:brute_scarred" }
+  ],
+  "eye_height": 2.6,
+  "suit": { "id": "mypack:brute_suit", "iv": 3 },
+  "phases": [
+    { "health_below": 1.0, "unlock": ["mypack:ground_pound"] },
+    { "health_below": 0.5, "unlock": "mypack:energy_wave" }
+  ],
+  "boss_bar": { "color": "purple", "darken_sky": false },
+  "persistent": true,
+  "morale": { "break_chance": 0 },
+  "clips": { "walk": "brute.walk", "run": "move.run", "idle": "misc.idle", "jump": "move.walk", "swing": "attack.slam", "die": "misc.die" },
+  "animations": { "slam": "attack.slam", "beam": "attack.cast", "shoot": "attack.shoot", "fly": "move.fly", "guard": "attack.block", "roar": "roar" },
+  "damage_taken": [
+    { "while": "blocking", "multiplier": 0.5, "sound": { "id": "minecraft:item.shield.block", "pitch": 0.8 }, "only": true },
+    { "attacker_holding": "gun", "multiplier": 0.25 }
+  ],
+  "stances": { "blocking": { "projectiles": false, "pushable": false } },
+  "sounds": { "spawn": "minecraft:entity.ravager.roar", "every": { "ticks": 600, "sound": "minecraft:entity.ravager.ambient" } },
+  "melee": { "lift": 0.3 },
+  "brain": {
+    "core": [
+      { "id": "thematic:hover_flight", "after_age": 40, "hover_height": 5, "take_off_animation": "fly" },
+      { "id": "thematic:roar", "cooldown": 400, "has_target": true, "not_while": "blocking", "animation": "roar" }
+    ],
+    "fight": [
+      { "id": "thematic:block_stance", "hold": 40, "cooldown": 200, "animation": "guard" },
+      { "id": "thematic:target_missile_attack", "missile": "minecraft:small_fireball", "min_range": 20, "cooldown": 200, "animation": "shoot" },
+      { "id": "thematic:shoot_attack", "min_range": 5, "max_range": 20, "range": 20, "pulse_damage": 2, "cooldown": 300, "animation": "beam" },
+      { "id": "thematic:slam_attack", "max_range": 5, "on_ground": true, "damage": 10, "radius": 4, "cooldown": 140, "animation": "slam" }
+    ]
+  }
+}

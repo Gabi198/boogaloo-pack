@@ -1,0 +1,13 @@
+name = "Devourer of Gods"
+filename = "dog-1.2.0-1.21.1-neoforge-hotfix2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b3a93773b5bde132664d17e3c949f24e46a79db"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9517708
+project-id = 1630975

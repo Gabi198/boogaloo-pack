@@ -1,0 +1,50 @@
+{
+  "_comment": "Every field thematic:thrown_weapon reads, as the heroes pack's trident uses them. Fields starting with _ are ignored. throw names a throwables id (\"throwable\") or an entity type id (\"entity\"); velocity_per_tick adds speed for every tick drawn back past charge.min_ticks. With riptide and a Riptide level on the stack (or force_level), a release launches the holder instead. Hooks: on_use, on_hit, while_held, on_release, on_throw (hit = the thrown entity), on_riptide.",
+  "type": "thematic:thrown_weapon",
+  "creative_tab": "thematic:equipment",
+  "creative_order": 1910,
+  "traits": ["trident"],
+  "attack_damage": 10.0,
+  "attack_speed": -1.0,
+  "render_as": "minecraft:trident",
+  "animations": ["trident"],
+  "charge": { "min_ticks": 10 },
+  "riptide": { "enabled": true, "force_level": 0, "keep_horizontal": true, "cooldown": 2 },
+  "throw": {
+    "entity": "thematic:aquamantrident",
+    "velocity": 2.5,
+    "velocity_per_tick": 0.0,
+    "divergence": 1.0,
+    "consume": true,
+    "sound": "minecraft:item.trident.throw"
+  },
+  "while_held": [
+    {
+      "type": "thematic:if",
+      "if": { "active": "roaring_seas" },
+      "do": [
+        { "type": "thematic:enchant_held", "enchantments": { "minecraft:sharpness": 8, "minecraft:knockback": 3 } }
+      ],
+      "else": [
+        {
+          "type": "thematic:enchant_held",
+          "when": { "flag": "riptide" },
+          "enchantments": { "minecraft:riptide": 3 },
+          "otherwise": { "minecraft:channeling": 1 }
+        }
+      ]
+    }
+  ],
+  "on_throw": [
+    {
+      "type": "thematic:if",
+      "if": { "flag": "whirlpool_ready" },
+      "do": [
+        { "type": "thematic:set_flag", "key": "whirlpool_ready", "value": false }
+      ]
+    }
+  ],
+  "on_riptide": [
+    { "type": "thematic:sound", "sound": "minecraft:item.trident.riptide_3" }
+  ]
+}

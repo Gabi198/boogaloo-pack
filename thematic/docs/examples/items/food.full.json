@@ -1,0 +1,22 @@
+{
+  "_comment": "duration is in ticks (20 = 1 second); chance is 0.0-1.0.",
+  "type": "thematic:food",
+  "max_count": 16,
+  "food": {
+    "hunger": 6,
+    "saturation": 0.6,
+    "meat": false,
+    "always_edible": true,
+    "snack": false,
+    "effects": [
+      {
+        "effect": "minecraft:regeneration",
+        "duration": 100,
+        "amplifier": 0,
+        "chance": 0.5
+      }
+    ]
+  },
+  "creative_tab": "thematic:ingredients",
+  "creative_order": 7500
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "A thrown trident with GAP6's thrown-weapon options spelled out. Where it comes to rest -- stuck in a block more than stuck_ticks, or striking a body -- on_land leaves a zone there (an entity by id, owned by the thrower), hands the trident back and ends the thrower's whirlpool move; until then it flies as a pull return would bring it home. Units: *_ticks = ticks (20/s); lasts = seconds; speed = blocks/tick.",
+  "model": "mypack:trident",
+  "velocity": 2.5,
+  "damage": 8,
+  "discard_on_entity_hit": false,
+  "item_source": "using",
+  "thrown_item": { "pickup": "owner" },
+  "render": { "clips": { "flying": "throwing", "returning": "idle" } },
+  "return": {
+    "mode": "pull",
+    "after_hit": true,
+    "after_ground_ticks": 4,
+    "max_distance": 0,
+    "on_block": false,
+    "noclip": true,
+    "speed": 0.25,
+    "rise": 0.075,
+    "drop_after": 100
+  },
+  "_return": "after_hit and after_ground_ticks are on_entity_hit's and stuck_ticks' other names. max_distance: blocks from where it left beyond which it turns (0: none). noclip: home through blocks (pull: true). drop_after: ticks it waits by a thrower whose inventory is full before it drops what it carries there (NthMaceEntity's 100; 0: at once).",
+  "on_block": "stick",
+  "_bounce": "left out here: a pull return's own after_hit already glances the trident off a struck body (the return block above), so a bounce.on_hit here would apply that glance twice. bounce.on_hit is for a body-hit glance on a throw that has no after_hit return; see the per-axis note on a plain throwable that keeps flying (a hammer's straight-back rebound is [-1.01, -1.1, -1.01]).",
+  "on_land": { "zone": "mypack:whirlpool", "lasts": 7, "end_move": "mypack:summon_whirlpool", "stuck_ticks": 4, "on_entity_hit": true },
+  "_on_land": "zone: an entity type id (a zone body); lasts: seconds (left out: the zone's own); end_move: the thrower's ability put inactive on its cooldown now and again as the zone goes. A throw that should not leave one (the whirlpool not readied) is another throwable definition.",
+  "on_refused_hit": "discard",
+  "_on_refused_hit": "return (needs a return) | discard | pass: what a body its thrower may not hit does to it; left out, it is struck as any other.",
+  "recall": { "beyond": 32, "after_ticks": 55, "on_lost": [ { "type": "thematic:sound", "sound": "minecraft:item.trident.return" } ] },
+  "_recall": "out more than after_ticks and more than beyond blocks from its living thrower, it is lost: gone, with on_lost run aimed at the thrower (a thrown hammer re-arming its equip move). true is these numbers.",
+  "catch": { "pickup": true, "on_catch": [ { "type": "thematic:sound", "sound": "minecraft:item.trident.return" } ] },
+  "_catch": "on_catch runs aimed at the thrower when a return brings it into their hands and, with pickup, when they pick it up themselves (a hammer's catch spin). on_return still runs where it is caught.",
+  "on_entity_hit": [ { "type": "thematic:projectile_damage" } ]
+}

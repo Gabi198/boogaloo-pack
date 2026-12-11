@@ -1,0 +1,18 @@
+{
+  "type": "thematic:fluid_container",
+  "max_count": 1,
+  "filled": true,
+  "block": "thematic:ooze",
+  "swap_to": "thematic:ooze_canister",
+  "model": "ooze",
+  "grief_checks": true,
+  "stats": {
+    "radius": 2
+  },
+  "on_empty": {
+    "cooldown": 1,
+    "do": []
+  },
+  "creative_tab": "thematic:ingredients",
+  "creative_order": 8501
+}

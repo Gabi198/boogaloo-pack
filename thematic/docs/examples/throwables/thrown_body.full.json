@@ -1,0 +1,37 @@
+{
+  "_comment": "Every thrown-body option spelled out, with its defaults (a definition takes only one of chain, stick.into_entities, orbit with target hit, and pierce: each says what happens after it strikes a body). Units: *_ticks and lifetime = ticks (20/s); speed, min_speed, max_speed = blocks/tick; orbit speed = radians/tick; spin = degrees/tick.",
+  "model": "mypack:buzzsaw",
+  "velocity": 1.5,
+  "damage": 5,
+  "discard_on_entity_hit": false,
+  "chain": {
+    "targets": 3,
+    "range": 15,
+    "per_hop_damage": 1.0,
+    "players_first": true,
+    "line_of_sight": true,
+    "recoil_ticks": 3,
+    "speed": 1.6,
+    "steer": 0.25,
+    "min_speed": 1.2,
+    "max_speed": 2.5,
+    "from_blocks": false,
+    "end_on_player": false
+  },
+  "_chain": "\"chain\": true is these values, a number is the targets. When the chain ends its return brings it home, else it is gone. The billy club: \"from_blocks\": true with \"on_block\": \"bounce\", \"bounce\": 0.7",
+  "stick": { "into_blocks": true, "into_entities": false, "lifetime": 1200 },
+  "_stick": "into_entities: true lodges it in the body it strikes (a knife in a mob), riding along until lifetime runs out or they are gone; lifetime -1 is the body's own 10 s",
+  "_orbit": "\"orbit\": { \"target\": \"owner\", \"radius\": 2, \"height\": 0, \"speed\": 0.3, \"turns\": 1, \"then\": \"return\" } circles the thrower (or \"hit\": the first body it strikes) through blocks, striking each body once; then return | release | discard. Not with chain",
+  "item_source": { "slot": "head", "consume": true, "restore": true },
+  "_item_source": "slot using (the item being drawn back, else the main hand) | mainhand | offhand | head | chest | legs | feet; consume takes it for good (not from a creative player), restore puts it back in that slot when it is caught, broken or gone",
+  "_pierce": "\"pierce\": true passes through every body, a number through that many; not with chain",
+  "homing": { "strength": 0.1, "range": 16, "retarget": "nearest" },
+  "_homing": "retarget nearest (default: the nearest every tick) | true / on_loss (keep to one, then another) | false / never (keep to one, then straight)",
+  "render": {
+    "spin": { "speed": 36, "axis": "y", "landed": false },
+    "clips": { "flying": "animation.buzzsaw.spin", "returning": "animation.buzzsaw.spin", "landed": "animation.buzzsaw.idle" }
+  },
+  "_render": "spin: 36 is { speed: 36, axis: y }; clips: a name is the flying clip; clips come from animations/entity/<model>.animation.json",
+  "return": true,
+  "on_entity_hit": [ { "type": "thematic:projectile_damage" } ]
+}

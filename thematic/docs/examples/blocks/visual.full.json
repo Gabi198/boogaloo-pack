@@ -1,0 +1,22 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/signal_light.json. A searchlight: a gold beam 100 blocks long, tilted 67.5 degrees towards the way it faces from 1.2 above its floor, with the pack's symbol across its far end, shown only while the 3x3 of blocks under it is netherite (checked every tick on the server, saved with the block). Above it floats the way it faces, always turned to the viewer.",
+  "type": "thematic:visual",
+  "copy": "minecraft:iron_block",
+  "facing": "horizontal",
+  "shape": [[2, 0, 2, 14, 12, 14]],
+  "light_beam": {
+    "texture": "minecraft:textures/entity/beacon_beam.png",
+    "color": [1.0, 0.84, 0.0],
+    "length": 100,
+    "radius": 0.45,
+    "glow_radius": 0.5,
+    "tilt": 67.5,
+    "origin": [0.5, 1.2, 0.5],
+    "end_texture": "mypack:textures/entity/signal_symbol.png",
+    "end_size": 4,
+    "end_alpha": 0.6,
+    "active_when": { "base_block": "minecraft:netherite_block", "pattern": "3x3_below" }
+  },
+  "text_readout": { "source": "state:facing", "color": "#FFD700", "offset": [0.5, 1.5, 0.5], "scale": 0.25, "shadow": true, "glow": true, "billboard": true },
+  "block_entity": "mypack:signal_light"
+}

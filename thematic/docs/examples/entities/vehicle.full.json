@@ -1,0 +1,53 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. Every vehicle option at once: a slow armoured walker with a turret that follows its rider's look, a cannon two keys tilt and a third fires, twin guns a fourth fires while held, a fifth key to bail out, and a ram that hits whatever it touches. Real vehicles: data/thematic/entities/tank.json, batmobile.json, batwing.json and skateboard.json in the engine jar.",
+  "type": "thematic:vehicle",
+  "size": [4, 2],
+  "resizable": true,
+  "spawn_group": "misc",
+  "render": { "model": "mypack:walker", "scale": 1.25 },
+  "movement": "ground",
+  "max_speed": 1.5,
+  "acceleration": 0.01,
+  "deceleration": 0.08,
+  "braking": 0.1,
+  "turn_rate": 3,
+  "auto_turn_rate": 5,
+  "protection": 0.05,
+  "max_fuel": 200,
+  "fuel_use": 0.05,
+  "mount_distance": 6,
+  "navigation_interval": 5,
+  "spawn_distance": 10,
+  "spawn_distance_variation": 4,
+  "collision_damage": 3,
+  "collision_knockback": 1.5,
+  "flight": { "vertical_sensitivity": 0.008, "hover_descent": 0.015, "max_pitch_angle": 60, "pitch_control_speed": 3, "air_resistance": 0.995, "vertical_drag": 0.98, "max_pitch_effect": 0.04, "thrust_buildup": 0.02, "banking": 0.2 },
+  "seat_offset": 0.5,
+  "camera_distance": 3,
+  "ride_animation": "ride_walker",
+  "rider_stands": false,
+  "animation": { "speed": "ground", "scale": 0.2, "doors": true },
+  "glow": false,
+  "turret": {
+    "pitch": [-45, 20],
+    "look_pitch": [-30, 60],
+    "yaw_limit": 120,
+    "follow": 0.2,
+    "bones": { "yaw": "head", "pitch": "cannon", "look": ["gun_mount_left", "gun_mount_right"] }
+  },
+  "anchors": {
+    "muzzle": { "up": 2, "forward": 2.5, "frame": "barrel" },
+    "left_gun": { "up": 2.5, "forward": 1, "side": -0.7, "frame": "turret" },
+    "right_gun": { "up": 2.5, "forward": 1, "side": 0.7, "frame": "turret" }
+  },
+  "controls": [
+    { "key": "mypack.walker.cannon", "kind": "fire", "throwable": "thematic:tank_grenade", "from": "muzzle", "aim": "pitch", "speed": 4, "cooldown": 80,
+      "sound": { "id": "minecraft:entity.generic.explode", "volume": 1, "pitch": 0.8, "pitch_spread": 0.2 } },
+    { "key": "mypack.walker.guns", "kind": "hold_fire", "round": "thematic:bullet", "damage": 2, "from": ["left_gun", "right_gun"], "aim": "look_pitch",
+      "speed": 4.5, "every": 3, "sound": "thematic:m134minigun" },
+    { "key": "mypack.walker.aim_up", "kind": "aim", "pitch": -2 },
+    { "key": "mypack.walker.aim_down", "kind": "aim", "pitch": 2 },
+    { "key": "mypack.walker.eject", "kind": "eject", "delay": 2, "cooldown": 10 },
+    { "key": "mypack.walker.ram", "passive": "ram", "damage": 10, "radius": 1, "push": 3, "lift": 0.5 }
+  ]
+}

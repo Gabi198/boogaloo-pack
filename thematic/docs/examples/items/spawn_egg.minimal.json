@@ -1,0 +1,6 @@
+{
+  "type": "thematic:spawn_egg",
+  "entity": "thematic:sentinel",
+  "primary": "#470a22",
+  "secondary": "#261242"
+}

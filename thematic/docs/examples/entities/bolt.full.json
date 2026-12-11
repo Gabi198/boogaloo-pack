@@ -1,0 +1,19 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A shot Java code fires by entity id -- a criminal's or a vehicle's round, a flier's gun (owned_summon attack.ranged.shot / strafe_fire.shot) -- flying as projectile says, with the damage its shooter gives it. projectile takes the thematic:projectile fields a bolt reads as it flies; effects are the ones it carries unless the shooter hands it its own. max_alive: at most this many alive in one world, the oldest taken away first.",
+  "type": "thematic:bolt",
+  "size": [0.5, 0.5],
+  "spawn_group": "misc",
+  "fire_immune": true,
+  "max_alive": 1200,
+  "projectile": {
+    "size": 0.5,
+    "max_age": 3,
+    "max_distance": 0,
+    "direct_hit": "none",
+    "effects": ["thematic:generic"],
+    "hittable_only": true,
+    "hit_sound": "none",
+    "trail": { "particle": "minecraft:crit", "count": 1, "y_offset": 0.15 },
+    "look": { "style": "particles", "particle": "minecraft:crit", "count": 2 }
+  }
+}

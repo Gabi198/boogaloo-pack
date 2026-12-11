@@ -1,0 +1,5 @@
+{
+  "_comment": "amount is the note's value in the wallet.",
+  "type": "thematic:currency",
+  "amount": 25
+}

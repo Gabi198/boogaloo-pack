@@ -1,0 +1,13 @@
+name = "FTB Chunks Claims for Xaero's Maps"
+filename = "ftbchunks-xaero-claims-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c5520bee5d81ca46f0e3a753719bdeeddc013e09"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9841223
+project-id = 1834328

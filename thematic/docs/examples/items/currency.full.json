@@ -1,0 +1,8 @@
+{
+  "type": "thematic:currency",
+  "amount": 25,
+  "max_count": 64,
+  "rarity": "common",
+  "creative_tab": "thematic:ingredients",
+  "creative_order": 9050
+}

@@ -1,0 +1,13 @@
+name = "Control Freak"
+filename = "control_freak-neoforge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "049039bcce2d07a76212431becc274f7d52c4f29"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10174051
+project-id = 1847599

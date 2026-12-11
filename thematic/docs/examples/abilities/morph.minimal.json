@@ -1,0 +1,5 @@
+{
+  "_comment": "A morph ability: press to take the shape a morphs/<id>.json file defines (here Dracula's bat), for the stats entry's duration. The type has one field; how long and how often come from ability_stats.",
+  "type": "thematic:morph",
+  "morph": "thematic:bat"
+}

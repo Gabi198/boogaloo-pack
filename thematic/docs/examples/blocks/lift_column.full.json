@@ -1,0 +1,11 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/air_shaft.json. A lift column two fans drive: mypack:shaft_fan_up lifts whoever stands in it, mypack:shaft_fan_down lowers them (each fan is a thematic:behavior block with \"lift_column\": { \"column_block\": \"mypack:air_shaft\", \"delay\": 20 }). It fills the mypack:shaft_rail blocks stacked above a fan, puffs white smoke at its top, picks and drops as a rail, and has no item.",
+  "type": "thematic:lift_column",
+  "copy": "minecraft:iron_block",
+  "via": "mypack:shaft_rail",
+  "source_up": ["mypack:shaft_fan_up"],
+  "source_down": ["mypack:shaft_fan_down"],
+  "particle": "minecraft:white_smoke",
+  "drops": "mypack:shaft_rail",
+  "item": false
+}

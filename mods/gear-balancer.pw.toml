@@ -1,0 +1,13 @@
+name = "Gear Balancer | Tier List & Attribute Editor"
+filename = "gear_balancer-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d89aa6c49f965ff484c0be04763f9512987fe3e9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9917523
+project-id = 1831392

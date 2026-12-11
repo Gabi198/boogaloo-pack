@@ -1,0 +1,19 @@
+{
+  "_comment": "Goes to assets/<namespace>/tablet/apps/<any name>.json (direct children only). id is ns:name and becomes the app's tile id and the notification app id. name and icon (an item id) show on the tile. color is #rrggbb; sort orders the home screen, lowest first. screen is drawn by the tablet with no server (blocks as in docs/tablet-protocol.md, actions go to Serv's app id and are ignored). request, if set, names a Serv app: the tile shows only when Serv offers it, the screen is asked for on open, and screen (if given) is the placeholder until the reply. Set request to null for a pack-only app. A file missing id, or with neither screen nor request, is logged and skipped. Keys starting with _ are ignored.",
+  "id": "my_pack:field_notes",
+  "name": "Field Notes",
+  "icon": "minecraft:writable_book",
+  "color": "#2f6fe0",
+  "sort": 50,
+  "request": null,
+  "screen": {
+    "title": "Field Notes",
+    "subtitle": "What you have logged",
+    "blocks": [
+      {"type": "text", "text": "Notes can use **bold**, [links](thematic:getting_started) and {#e23b3b}colour{/}."},
+      {"type": "stats", "rows": [{"label": "Pages", "value": "3", "icon": "minecraft:paper"}]},
+      {"type": "list", "title": "Entries", "items": [{"icon": "minecraft:paper", "title": "First contact", "subtitle": "Gotham, day 1"}]},
+      {"type": "warning", "text": "Do not trust the Sentinels."}
+    ]
+  }
+}

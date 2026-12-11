@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. An entity type of its own for thematic:bolts. Moves fire thematic:bolt already, so a bare one like this is for keeping an old entity id loading: one read back from a save has no flight and goes.",
+  "type": "thematic:bolt",
+  "size": [0.3, 0.3],
+  "spawn_group": "misc"
+}

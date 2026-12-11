@@ -1,0 +1,5 @@
+{
+  "_comment": "Smallest working held tool. Ship assets/<ns>/geo/item/<id>.geo.json, textures/item/<id>.png and models/item/<id>.json (parent builtin/entity) in the pack.",
+  "type": "thematic:melee",
+  "durability": 250
+}

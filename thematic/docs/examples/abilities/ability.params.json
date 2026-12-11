@@ -1,0 +1,7 @@
+{
+  "_comment": "A type with fields (see its section in docs/ability-types.md). Registry ids in full (\"minecraft:wither\"). This one halves wither damage and strips Wither and Bleed every tick; \"unless_has\": \"<ability id>\" would switch it off while the suit has that move. Changing a type's fields needs a restart.",
+  "type": "thematic:immunity",
+  "element": "wither",
+  "effects": ["minecraft:wither", "thematic:bleed"],
+  "extinguish": false
+}

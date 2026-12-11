@@ -1,0 +1,5 @@
+{
+  "_comment": "Smallest working tether launcher: fires one projectile of this entity type, and fires no other until that one is cut (using the launcher again cuts it).",
+  "type": "thematic:tether_launcher",
+  "projectile": "thematic:grapple_hook_entity"
+}

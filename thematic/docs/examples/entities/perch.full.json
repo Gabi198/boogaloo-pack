@@ -1,0 +1,27 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A spectral bow hung high over its owner's left shoulder, bobbing, that looses explosive arrows at their quarry within 24 blocks every second (a summon's lasts, damage and options range / shots / interval override the numbers here), with a flash along each shot and a twang; drawn as a bow over a cyan halo, kicked back hard after each shot.",
+  "type": "thematic:perch",
+  "size": [0.5, 0.5],
+  "track_range": 4,
+  "update_rate": 1,
+  "perch": { "up": 1.6, "right": -0.8, "back": 0.2, "bob": 0.1, "ease": 0.25 },
+  "lifetime": 200,
+  "interval": 20,
+  "range": 24,
+  "damage": 6,
+  "arrow": "thematic:arrow_explosive",
+  "speed": 3.0,
+  "spread": 0.2,
+  "lead_ticks": 4,
+  "aim_height": 0.5,
+  "shot_vfx": "thematic:hunt_sentinel_shot",
+  "shot_sound": { "sound": "minecraft:entity.arrow.shoot", "volume": 1.0, "pitch": 1.1 },
+  "look": {
+    "item": "minecraft:bow",
+    "halo": "#4DE1FF",
+    "scale": 1.0,
+    "recoil_ticks": 8,
+    "recoil_distance": 0.4,
+    "arrive_ticks": 10
+  }
+}

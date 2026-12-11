@@ -1,0 +1,13 @@
+name = "Integrated Inventory Pets"
+filename = "integrated_inventory_pets-neoforge-1.21.1-1.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3a6c4d201ea5ab47c5fe1c970cc14433087ea16"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10168321
+project-id = 1504954

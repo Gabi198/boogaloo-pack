@@ -1,0 +1,13 @@
+name = "Reliable Replacer"
+filename = "reliable_replacer-1.9.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "274aa3e074d435db20396be1e865236db220e551"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9803431
+project-id = 1450759

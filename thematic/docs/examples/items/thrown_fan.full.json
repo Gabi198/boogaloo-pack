@@ -1,0 +1,14 @@
+{
+  "_comment": "Kinetic cards: every option throw_held's fan takes. count throws as many as the stack holds up to max (a number throws that many), spread is how far the outermost turn off the look (the rest even between: three at -10, 0 and 10 degrees, two at -10 and 10), and clip plays the thrower's clip for the arm the stack is in (right for a stack in the right hand, left for the left; one text for either). consume takes what was thrown outside creative; sound plays once; do runs aimed at each card. A quarter second of item cooldown keeps it from being spammed. The item_clip with stop shows how a looping item clip is ended.",
+  "type": "thematic:weapon",
+  "max_count": 16,
+  "on_use": { "cooldown": 0.25, "do": [
+    { "type": "thematic:throw_held", "entity": "minecraft:snowball", "velocity": 2.5, "divergence": 1.0,
+      "count": { "from_stack": true, "max": 3 }, "spread": 10,
+      "clip": { "right": "throwing_card_right", "left": "throwing_card_left" },
+      "consume": true, "sound": "minecraft:item.trident.throw",
+      "do": [ { "type": "thematic:particles", "particle": "minecraft:enchanted_hit", "count": 3 } ] },
+    { "type": "thematic:item_cooldown", "seconds": 0.25 },
+    { "type": "thematic:item_clip", "controller": "Hammer", "clip": "twirl", "stop": true }
+  ] }
+}

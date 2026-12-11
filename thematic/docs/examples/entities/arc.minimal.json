@@ -1,0 +1,5 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A crackle of lightning that runs out along the ground for three-quarters of a second in its owner's suit colour. Summon a ring of them with a velocity pointing outward; it hurts nobody.",
+  "type": "thematic:arc",
+  "size": [0.5, 0.5]
+}

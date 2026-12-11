@@ -1,0 +1,41 @@
+[13:00:15] [INIT] KubeJS 2101.7.2-build.381; MC 2101 NeoForge
+[13:00:15] [INIT] Loaded plugins:
+[13:00:15] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[13:00:15] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[13:00:15] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[13:00:15] [INIT] - com.almostreliable.morejs.Plugin
+[13:00:15] [INIT] - com.buuz135.replication.integration.kubejs.ReplicationKubeJSPlugin
+[13:00:15] [INIT] - com.almostreliable.kubeoritech.KubePlugin
+[13:00:16] [INFO] Loaded script client_scripts:bda_jei_hide.js in 0.043 s
+[13:00:16] [INFO] Loaded script client_scripts:cybernetics_jei_hide.js in 0.011 s
+[13:00:16] [INFO] Loaded script client_scripts:cybernetics_tooltips.js in 0.001 s
+[13:00:16] [INFO] Loaded script client_scripts:dimdoors_jei_hide.js in 0.003 s
+[13:00:16] [INFO] Loaded script client_scripts:integrated_inventory_pets_jei_hide.js in 0.001 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_big_bertha.js in 0.006 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_boogaloo.js in 0.033 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_cybernetics.js in 0.004 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_cybernetics_implants.js in 0.004 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_dimdoors.js in 0.005 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_dragons.js in 0.003 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_heroes.js in 0.004 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_opposing_force.js in 0.003 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_pastel.js in 0.021 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_timevortex.js in 0.003 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_viltrumite.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_weather2.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:jei_info_witchery.js in 0.002 s
+[13:00:16] [INFO] client_scripts:main.js#1: Hello, World! (Loaded client example script)
+[13:00:16] [INFO] Loaded script client_scripts:main.js in 0.003 s
+[13:00:16] [INFO] Loaded script client_scripts:marvel.js in 0.004 s
+[13:00:16] [INFO] Loaded script client_scripts:mffs_jei_hide.js in 0.0 s
+[13:00:16] [INFO] Loaded script client_scripts:opposing_force_jei_hide.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:opposing_force_tooltips.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:oritechLang.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:pastel_jei_hide.js in 0.001 s
+[13:00:16] [INFO] Loaded script client_scripts:refurbished_furniture.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:scguns.js in 0.002 s
+[13:00:16] [INFO] Loaded script client_scripts:securitycraft.js in 0.0 s
+[13:00:16] [INFO] Loaded script client_scripts:thematic_jei_hide.js in 0.009 s
+[13:00:16] [INFO] Loaded script client_scripts:witchery_tooltips.js in 0.0 s
+[13:00:16] [INFO] Loaded 30/30 KubeJS client scripts in 1.266 s with 0 errors and 0 warnings
+[13:02:10] [INFO] Client resource reload complete!

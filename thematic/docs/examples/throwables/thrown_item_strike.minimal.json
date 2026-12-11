@@ -1,0 +1,8 @@
+{
+  "_comment": "A thrown weapon that strikes with what it carries: whoever throws it (a projectile that carries a stack, a mob's throw_item) hands it the item, and the first body it meets is hit by that item -- its own hit, then its attack damage.",
+  "look": "item",
+  "thrown_item": { "pickup": "none" },
+  "on_entity_hit": [
+    { "type": "thematic:stack_strike" }
+  ]
+}

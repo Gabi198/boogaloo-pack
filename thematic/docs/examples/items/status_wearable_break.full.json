@@ -1,0 +1,18 @@
+{
+  "_comment": "A lasso its owner ties on: it stuns, stays under a suit, and when its wearer swings it apart, on_break frees them with a flourish -- a sound, a burst of rope bits, a line to the one freed, and a short burst of speed. on_break runs once, on the server, the tick a player's copy wears out (worn, held or carried), with whoever it broke on as owner and one lasso with the broken one's tag (its owner's UUID) as the stack. A mob's gear is not watched.",
+  "type": "thematic:status_wearable",
+  "max_damage": 8,
+  "stun": true,
+  "curses": true,
+  "owner_nbt": "uuid",
+  "model": "thematic:gold_lasso",
+  "while_worn": { "every": 20, "do": [
+    { "type": "thematic:particles", "particle": "minecraft:crit", "count": 2, "spread": 0.3 }
+  ] },
+  "on_break": [
+    { "type": "thematic:sound", "sound": "minecraft:entity.leash_knot.break", "volume": 1.0, "pitch": 0.9 },
+    { "type": "thematic:particles", "particle": "minecraft:crit", "count": 12, "spread": 0.5, "y_offset": 1.0 },
+    { "type": "thematic:notify", "message": "You broke free!", "color": "gold" },
+    { "type": "thematic:self_effect", "effect": "minecraft:speed", "duration": 2, "amplifier": 1 }
+  ]
+}

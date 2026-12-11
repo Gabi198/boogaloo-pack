@@ -1,0 +1,11 @@
+{
+  "_comment": "data/thematic/recipes/<suit id>.json: how the suit is made at the suit bench. The suit's \"suit-recipe\" names this file's id (thematic:<suit id>). At most 10 kinds of ingredient; item ids in full.",
+  "type": "thematic:suit_bench",
+  "id": "thematic:night_warden",
+  "ingredients": [
+    { "id": "thematic:black_fabric", "Count": 15 },
+    { "id": "thematic:tin_plate", "Count": 10 },
+    { "id": "minecraft:ender_pearl", "Count": 2 }
+  ],
+  "result": { "id": "thematic:night_warden", "Count": 1 }
+}

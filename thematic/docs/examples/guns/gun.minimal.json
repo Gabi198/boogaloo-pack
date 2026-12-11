@@ -1,0 +1,12 @@
+{
+  "_comment": "data/<ns>/guns/<id>.json, e.g. data/thematic/guns/night_revolver.json registers thematic:night_revolver. \"model\" draws it with the revolver's geo, animations and texture, so the pack only adds assets/thematic/models/item/night_revolver.json (copy the revolver's) and a lang name item.thematic.night_revolver. maxAmmoCapacity is the one required field. Times are milliseconds, damage is health points. Restart after any gun change.",
+  "model": "revolver",
+  "maxAmmoCapacity": 6,
+  "fireModes": ["SINGLE"],
+  "damage": 8.0,
+  "rpm": 300,
+  "fireSound": "m1911a1",
+  "reloadAnimation": "animation.model.reload",
+  "reloadCooldownTime": 1500,
+  "effects": [{ "phase": "HIT_SCAN_ACQUIRED", "name": "tracer" }]
+}

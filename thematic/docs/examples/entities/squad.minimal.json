@@ -1,0 +1,15 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. The least a squad flier needs: it joins its owner's squad (summon it with thematic:summon, options { slot: n }), keeps a ring 5 blocks round the owner's target and fights only what the owner hurt or what hurt them. Without a formation entry it surrounds. You supply: the model (assets/<ns>/geo/entity/<name>.geo.json and its texture; thematic:drone borrows Thematic's), the summon move that brings it in, and a restart to register the id.",
+  "type": "thematic:owned_summon",
+  "base": "squad",
+  "size": [
+    0.5,
+    1.0
+  ],
+  "render": {
+    "model": "thematic:drone"
+  },
+  "squad": {
+    "engage": "owner_targets"
+  }
+}

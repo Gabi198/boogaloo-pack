@@ -1,0 +1,6 @@
+{
+  "_comment": "An old bespoke type id still loads: thematic:thor_hammer is an alias of thematic:thrown_weapon with the hammer's fields as its preset, so this file gets that behaviour under its own id. Fields written here override the preset. New files name the generic type.",
+  "type": "thematic:thor_hammer",
+  "model": "thor_hammer",
+  "creative_tab": "thematic:equipment"
+}

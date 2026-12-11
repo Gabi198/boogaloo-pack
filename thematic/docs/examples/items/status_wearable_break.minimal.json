@@ -1,0 +1,9 @@
+{
+  "_comment": "A bola that stuns until its wearer swings it apart: on_break runs once, on the server, as it wears out on a player (the item_break hook point). Its stack is one bola with the broken one's tag.",
+  "type": "thematic:status_wearable",
+  "max_damage": 5,
+  "stun": true,
+  "on_break": [
+    { "type": "thematic:sound", "sound": "minecraft:entity.item.break", "volume": 1.0, "pitch": 1.0 }
+  ]
+}

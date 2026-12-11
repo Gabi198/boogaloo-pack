@@ -1,0 +1,11 @@
+{
+  "_comment": "Every field thematic:shield reads. auto_offhand moves it from the inventory into an empty off hand; the throwable_shield trait lets Throw Shield throw it (the old thematic:ww_shield type is both).",
+  "type": "thematic:shield",
+  "auto_offhand": true,
+  "traits": ["throwable_shield"],
+  "max_count": 1,
+  "rarity": "uncommon",
+  "fireproof": false,
+  "creative_tab": "thematic:equipment",
+  "creative_order": 5500
+}

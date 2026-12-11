@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. An entity type of its own for a throwable: every entity of it flies as data/<ns>/throwables/<id> (the same id; name another with \"throwable\"). Throws spawn thematic:thrown already, so this is for keeping an old entity id loading, or telling a pack's throws apart.",
+  "type": "thematic:thrown",
+  "size": [0.5, 0.5],
+  "spawn_group": "misc"
+}

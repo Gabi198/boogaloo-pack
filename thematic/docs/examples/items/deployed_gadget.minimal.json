@@ -1,0 +1,10 @@
+{
+  "_comment": "A gadget a move hands out that reads the move's tuning: tuning_from names the move, and every hook's tuned numbers (damage, radius, duration, amplifier) are that move's in the holder's kit; stats is the fallback when the holder has no such move. Used, it strikes the nearest body within the tuned radius for the tuned damage.",
+  "type": "thematic:melee",
+  "tuning_from": "deploy_taser",
+  "on_use": [
+    { "type": "thematic:targets", "select": "around", "pick": "nearest", "do": [
+      { "type": "thematic:damage", "source": "player_attack" }
+    ] }
+  ]
+}

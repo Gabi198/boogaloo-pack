@@ -1,0 +1,7 @@
+{
+  "_comment": "Fires a burst while the wearer's corps power charge lasts.",
+  "type": "thematic:lantern_ring",
+  "model": "greenlanternring",
+  "max_count": 1,
+  "rarity": "rare"
+}

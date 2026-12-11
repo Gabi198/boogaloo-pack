@@ -1,0 +1,4 @@
+{
+  "_comment": "Goes in data/<ns>/damage_elements/<id>.json; the file name is the element's word. The least that is useful: an element with a damage type of its own (a vanilla damage_type JSON at data/<ns>/damage_type/<id>.json). A hit of that type counts as the element, and so does any type in the tag <ns>:is_<id>. Shown gray.",
+  "damage_type": "thematic:sonic"
+}

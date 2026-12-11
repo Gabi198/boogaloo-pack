@@ -1,0 +1,10 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A zone that hangs where it is put for five seconds, puffing smoke once a second, and slows whoever stands in it. Spawn it with summon (or any verb that places an entity by id).",
+  "type": "thematic:zone",
+  "size": [1.0, 1.0],
+  "lifetime": 100,
+  "particles": { "particle": "minecraft:campfire_cosy_smoke", "every": 20 },
+  "on_contact": [
+    { "type": "thematic:effect", "effect": "minecraft:slowness", "duration": 1, "amplifier": 1, "suppress": true }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "_comment": "Every field a drawn preset takes. A beam 20 blocks long along its direction (up when it has none), half a block thick, ember-gold at 90% opacity, for 6 ticks. A vfx action with to: \"target\" points it at the body hit and makes it as long as the gap; radius and height there replace the ones here. lifecycle hold keeps it until the action's session is stopped. For one of the particle systems instead, see particle_system.full.json.",
+  "type": "thematic:beam",
+  "lifecycle": "once",
+  "radius": 0.5,
+  "height": 20,
+  "density": 12,
+  "duration": 6,
+  "color": "#E6FFD27A",
+  "texture": "minecraft:textures/entity/beacon_beam.png",
+  "direction": [0, 1, 0]
+}

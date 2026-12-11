@@ -1,0 +1,57 @@
+{
+  "_comment": "Your suit. Rename this file (and example_suit everywhere else) to your hero's id, lower_snake_case. The folder my_pack is the collection. Fields: DOCS/addon-format.md section Suits; more examples in DOCS/examples/suits/.",
+  "wip": false,
+  "tier": 3,
+  "abilities": [
+    {
+      "identifier": "flight",
+      "keybind": "key.thematic.passive"
+    },
+    {
+      "identifier": "punch",
+      "keybind": "key.thematic.ability_1"
+    },
+    {
+      "identifier": "my_pack_example_ability",
+      "keybind": "key.thematic.ability_2"
+    },
+    {
+      "identifier": "my_pack_shockwave",
+      "keybind": "key.thematic.ability_3"
+    },
+    {
+      "identifier": "my_pack_kick_drop",
+      "keybind": "key.thematic.ability_4"
+    },
+    {
+      "identifier": "my_pack_static_field",
+      "keybind": "key.thematic.ability_5"
+    }
+  ],
+  "stats": [
+    {
+      "identifier": "thematic:base_generic_attack",
+      "minimum": 25,
+      "maximum": 35
+    },
+    {
+      "identifier": "thematic:base_generic_speed",
+      "minimum": 25,
+      "maximum": 35
+    },
+    {
+      "identifier": "thematic:base_defense",
+      "minimum": 25,
+      "maximum": 35
+    },
+    {
+      "identifier": "thematic:base_utility",
+      "minimum": 30,
+      "maximum": 40
+    }
+  ],
+  "fighting_type": [
+    "BRAWLER"
+  ],
+  "flight_profile": "thematic:example_flight"
+}

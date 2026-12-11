@@ -1,0 +1,13 @@
+name = "Fight Club"
+filename = "fight_club-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c3059c25902601b30f4e75f08a383bdb2a1456b7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9935885
+project-id = 1676445

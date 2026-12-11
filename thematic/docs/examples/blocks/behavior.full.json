@@ -1,0 +1,49 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json (or write it as blocks/<id>.js with block(\"thematic:behavior\", def => { def.set({...}); def.onUse({ state: { mode: \"idle\" } }, use => ...) })). A reactor core: a furniture block (faces its placer, holds water, its own outline) with two state properties of its own. Using it charges it (up to 3, once a second, a cooldown shared by every block in the mypack:reactors group); its charge is its light and its redstone signal; a player's arrow sets it venting, which hurts whoever is near and, 60 ticks later (a scheduled tick, saved with the chunk), empties it; standing in it burns and slows; it crackles while venting and hums now and then; breaking it pops. Hooks run on the server, and the hooks, stats, contact and ambient_particles take effect on /reload. Its blockstate needs a variant per facing, waterlogged, charge and mode.",
+  "type": "thematic:behavior",
+  "copy": "minecraft:iron_block",
+  "hardness": 3,
+  "luminance": { "charge": { "1": 5, "2": 10, "3": 15 } },
+  "facing": "horizontal",
+  "waterloggable": true,
+  "shape": [[2, 0, 2, 14, 14, 14]],
+  "properties": {
+    "charge": { "min": 0, "max": 3 },
+    "mode": ["idle", "venting"]
+  },
+  "stats": { "damage": 4, "radius": 3 },
+  "redstone": { "from_property": "charge", "scale": 5 },
+  "contact": { "on": "inside", "damage": { "amount": 1, "type": "minecraft:hot_floor" }, "slow": [0.8, 1, 0.8] },
+  "ambient_particles": [
+    { "particle": "minecraft:electric_spark", "count": 2, "chance": 0.5, "at": [0.2, 0.9, 0.2], "spread": [0.6, 0.2, 0.6], "when": { "mode": "venting" } },
+    { "sound": "minecraft:block.beacon.ambient", "chance": 0.05, "volume": 0.5 }
+  ],
+  "on_use": {
+    "hand": "main",
+    "state": { "mode": "idle" },
+    "set_state": { "charge": "+1" },
+    "cooldown": 1,
+    "cooldown_group": "mypack:reactors",
+    "do": [
+      { "type": "thematic:sound", "sound": "minecraft:block.respawn_anchor.charge" }
+    ]
+  },
+  "on_projectile_hit": {
+    "players_only": true,
+    "state": { "mode": "idle" },
+    "set_state": { "mode": "venting" },
+    "schedule": 60,
+    "do": [
+      { "type": "thematic:area_damage", "radius": 2 }
+    ]
+  },
+  "on_scheduled_tick": {
+    "state": { "mode": "venting" },
+    "set_state": { "mode": "idle", "charge": "0" },
+    "do": []
+  },
+  "on_break": [
+    { "type": "thematic:explode", "power": 1 }
+  ],
+  "item": { "creative_order": 10, "tooltip": "block.mypack.reactor_core.tooltip", "rarity": "rare" }
+}

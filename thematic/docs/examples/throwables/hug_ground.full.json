@@ -1,0 +1,25 @@
+{
+  "_comment": "Goes in data/<ns>/throwables/<id>.json. hug_ground in full: each tick it is set depth blocks under the top of the terrain beneath it (the first solid block from two over it to four under it, else the column's highest block), passes through blocks and bodies, and runs level at the speed it was thrown at, whichever way it was aimed; max_distance blocks from its start it is gone (0: never). It can't also return, tether, chain, orbit, stick or home. What it does to those it passes is its on_tick's: here everyone within 1.5 blocks, allies too, is cut and bleeds, every third tick. Thrown with projectile({ body: \"thrown\", throwable: \"mypack:ground_saw\", byDefinition: true, from: \"feet\", speed: 1.5 }), it carries the move's tuned damage.",
+  "model": "mypack:ground_saw",
+  "render": { "scale": 4.0, "clips": "animation.spin" },
+  "size": [1.5, 2.5],
+  "velocity": 1.5,
+  "collide_with_entities": false,
+  "hug_ground": { "depth": 0.5, "max_distance": 24 },
+  "radius": 1.5,
+  "duration": 5,
+  "amplifier": 1,
+  "tick_interval": 3,
+  "on_tick": [
+    {
+      "type": "thematic:targets",
+      "select": "around",
+      "at": "source",
+      "hittable": false,
+      "do": [
+        { "type": "thematic:damage", "damage_type": "minecraft:generic" },
+        { "type": "thematic:effect", "effect": "thematic:bleed" }
+      ]
+    }
+  ]
+}

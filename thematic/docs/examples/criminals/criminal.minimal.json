@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/criminals/<id>.json. The least that works: a brawler drawn with geo/entity/<model>.geo.json and textures/entity/<model>.png, with a spawn egg (<id>_spawn_egg). A new id needs a restart.",
+  "look": { "model": "night_warden_goon" },
+  "stats": { "health": 50, "armor": 10 },
+  "spawn": { "egg": { "primary": "#2b2b2b", "secondary": "#8b0000" } }
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A hostile humanoid on the criminal brain: it picks a fight with players its faction may fight, chases them and swings at them. Drawn with its own geo model (geo/entity/thug.geo.json and textures/entity/thug.png in the pack's assets).",
+  "type": "thematic:mob",
+  "size": [0.6, 1.95],
+  "spawn_group": "monster",
+  "attributes": { "minecraft:generic.max_health": 60.0 },
+  "spawn_egg": { "colors": ["#303030", "#C02020"] },
+  "render": { "model": "mypack:thug" }
+}

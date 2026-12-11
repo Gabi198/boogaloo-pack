@@ -1,0 +1,14 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/fletching_bench.json. A three-block-wide bench for the user's quiver: it grows the quiver to 36 slots, stays shut under a solid block, and turns away (with an action-bar line) a user whose suit fills its quiver itself.",
+  "type": "thematic:player_inventory",
+  "copy": "minecraft:oak_planks",
+  "shape": [[-16, 0, 3, 32, 13, 16]],
+  "footprint": [[-1, 0, 0], [1, 0, 0]],
+  "player_inventory": {
+    "inventory": "quiver",
+    "size": 36,
+    "requires_clear_above": true,
+    "refuse_if": { "check": "fixed_roster", "message": "message.thematic.quiver_fixed" },
+    "title": "container.mypack.fletching_bench"
+  }
+}

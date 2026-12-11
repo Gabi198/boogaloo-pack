@@ -1,0 +1,23 @@
+{
+  "_comment": "Every field. A pocket that rebuilds a stone corridor on each entry and has a villager waiting 32 blocks down it, 30 ticks after the wearer arrives. The walk back out is scaled by the dimension type's coordinate_scale.",
+  "dimension": "mypack:pocket",
+  "spawn": [0, 64, 0],
+  "stay": {
+    "min": 600,
+    "max": 1200
+  },
+  "corridor": {
+    "length": 128,
+    "radius": 4,
+    "floor": "minecraft:smooth_stone",
+    "wall": "minecraft:stone_bricks"
+  },
+  "resident": {
+    "entity": "minecraft:villager",
+    "name": "The Keeper",
+    "distance": 32,
+    "delay": 30,
+    "floor": "minecraft:smooth_stone",
+    "marker": "minecraft:glowstone"
+  }
+}

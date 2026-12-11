@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A bench that opens the user's own gadget loadout (the screen the engine binds to the gadgets inventory), as Thematic's gadget bench does. It keeps nothing itself.",
+  "type": "thematic:player_inventory",
+  "copy": "minecraft:crafting_table",
+  "player_inventory": { "inventory": "gadgets" }
+}

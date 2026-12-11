@@ -1,0 +1,4 @@
+{
+  "_comment": "data/thematic/ability/<id>.json, e.g. data/thematic/ability/cold_shoulder.json makes the ability id cold_shoulder. The type names an existing ability to copy: thematic:dry_humor is an alias of the dry_humor script (docs/ability-types.md lists every type and alias), so this file is a copy of Dry Humor under a new id; an \"options\" object here would be merged over the script's. Put it on a suit as {\"identifier\": \"cold_shoulder\", \"keybind\": \"key.thematic.ability_1\"} and name it in lang: \"cold_shoulder\" and \"ability.thematic.cold_shoulder\". To change what it does, write a .js ability instead (ability.full.json and the .js examples beside this file).",
+  "type": "thematic:dry_humor"
+}

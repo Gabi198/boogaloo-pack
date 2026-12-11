@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A grapple line: fired from a tether_launcher (its projectile names this id), the head takes hold of the first block or body it strikes and hauls its owner in, letting go 1.5 blocks short.",
+  "type": "thematic:tether",
+  "size": [0.5, 0.5],
+  "mode": "pull_owner"
+}

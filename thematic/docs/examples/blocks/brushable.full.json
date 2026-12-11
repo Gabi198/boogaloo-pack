@@ -1,0 +1,10 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/suspicious_ash.json. A suspicious block with gravel's brushing sounds that becomes soul soil once brushed clean; its block entity is saved under mypack:suspicious_ash_site, which other suspicious blocks of the pack may share.",
+  "type": "thematic:brushable",
+  "copy": "minecraft:suspicious_gravel",
+  "base_block": "minecraft:soul_soil",
+  "brush_sound": "minecraft:item.brush.brushing.gravel",
+  "brushed_sound": "minecraft:item.brush.brushing.gravel.complete",
+  "block_entity": "mypack:suspicious_ash_site",
+  "item": { "creative_order": 20 }
+}

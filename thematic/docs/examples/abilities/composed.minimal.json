@@ -1,0 +1,19 @@
+{
+  "_comment": "The smallest useful component: a press key whose running order is one moment, one action, and a cooldown. Everything about how hard it hits, how far it reaches and how long it cools comes from this id's row in ability_stats/*.json.",
+  "type": "thematic:composed",
+  "parts": {
+    "press": {
+      "steps": [
+        {
+          "at": 0,
+          "do": [
+            {
+              "type": "thematic:area_damage"
+            }
+          ]
+        }
+      ]
+    },
+    "cooldown": {}
+  }
+}

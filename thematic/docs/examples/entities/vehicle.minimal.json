@@ -1,0 +1,7 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A car: it drives on the ground with the default handling and is drawn with the geo model geo/entity/<model>.geo.json (with textures/entity/<model>.png and animations/entity/<model>.animation.json). A move of type thematic:generic_vehicle whose vehicle is this id calls it to its wearer, and only that wearer may climb in.",
+  "type": "thematic:vehicle",
+  "size": [3, 1.5],
+  "resizable": true,
+  "render": { "model": "mypack:car" }
+}

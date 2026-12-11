@@ -1,0 +1,28 @@
+{
+  "_comment": "Every corps field, as the Green Lantern Corps ships it (the heroes pack's corps/willpower.json). prefix names the meter parts (<prefix>_ringCharge ...), bar the boss-bar style, tint and text_color the construct and chat colours, particle the trail, battery_block and ring the charging block and the ring item, flash the status effect a flash applies, shield_effects the actions a shield hit runs.",
+  "prefix": "willpower",
+  "color": "green",
+  "name": "Green Lantern Corps",
+  "bar": "willpower_green",
+  "tint": "#00CC33",
+  "text_color": "green",
+  "particle": {
+    "type": "minecraft:dust",
+    "color": [
+      0.0,
+      0.8,
+      0.2
+    ],
+    "scale": 1.0
+  },
+  "battery_block": "thematic:willpower_battery",
+  "ring": "thematic:greenlanternring",
+  "flash": "thematic:green_flashed",
+  "shield_effects": [
+    {
+      "type": "thematic:damage",
+      "damage": 2.0,
+      "damage_type": "minecraft:magic"
+    }
+  ]
+}

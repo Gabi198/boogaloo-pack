@@ -1,0 +1,45 @@
+{
+  "_comment": "An ability whose behaviour is this file, rather than a name standing for a Java class: \"type\": \"thematic:composed\", a component built from parts. \"press\" is its key: its steps happen in order, \"at\" is seconds after the key press. \"cooldown\" gives it the tuned cooldown. The actions are the same list throwables use -- see Actions in DOCS/addon-format.md. Leave damage/radius/duration/amplifier out of an action and they come from this id's row in ability_stats/my_pack.json; write one in and it is pinned there forever. The suit carries it as {\"identifier\": \"my_pack_shockwave\", \"keybind\": \"key.thematic.ability_3\"}, and the lang file names it with both keys. A script builds the same thing: see example_suit/.",
+  "type": "thematic:composed",
+  "parts": {
+    "press": {
+      "steps": [
+        {
+          "at": 0,
+          "do": [
+            {
+              "type": "thematic:animation",
+              "animation": "ground_pound"
+            },
+            {
+              "type": "thematic:sound",
+              "sound": "minecraft:entity.generic.explode",
+              "volume": 0.6,
+              "pitch": 1.4
+            }
+          ]
+        },
+        {
+          "at": 0.3,
+          "do": [
+            {
+              "type": "thematic:area_damage"
+            },
+            {
+              "type": "thematic:area_launch",
+              "strength": 0.8,
+              "lift": 0.4
+            },
+            {
+              "type": "thematic:particles",
+              "particle": "minecraft:cloud",
+              "count": 24,
+              "spread": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    "cooldown": {}
+  }
+}

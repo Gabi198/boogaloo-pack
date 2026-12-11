@@ -1,0 +1,4 @@
+{
+  "_comment": "A flat crafting material. Needs assets/<ns>/models/item/<id>.json + texture.",
+  "type": "thematic:ingredient"
+}

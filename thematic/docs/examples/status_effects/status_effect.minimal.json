@@ -1,0 +1,6 @@
+{
+  "_comment": "A status effect as data: data/<ns>/status_effects/<id>.json registers <ns>:<id> (a restart registers a new one). This one only changes the damage its holder takes: 15% more until it wears off.",
+  "category": "harmful",
+  "color": "#C9A227",
+  "damage_taken_multiplier": 1.15
+}

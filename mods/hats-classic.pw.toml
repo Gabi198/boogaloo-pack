@@ -1,0 +1,13 @@
+name = "Hats (Classic)"
+filename = "hats-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5be2cc0560d595c39d5324b5a50a73c8c5f819c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9379262
+project-id = 1418069

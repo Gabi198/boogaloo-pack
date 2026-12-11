@@ -1,0 +1,29 @@
+# basura / backups
+*.bak
+**/*.bak
+**/.config_generation
+config/.infinity-temp.json
+
+# carpetas locales que no son parte del pack
+logs/
+local/
+downloads/
+dynamic-resource-pack-cache/
+vista_ffmpeg_bin/
+vista_ffmpeg_sources.json
+crash-reports/
+screenshots/
+saves/
+
+# ajustes personales de cada jugador
+options.txt
+modlist.html
+
+# el propio ignore
+.packwizignore.txt
+
+
+
+.gitattributes
+.nojekyll
+.git/

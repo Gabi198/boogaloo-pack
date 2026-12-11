@@ -1,0 +1,19 @@
+{
+  "_comment": "Saved as data/thematic/ability/ruby_gaze.json (id ruby_gaze). Everything an ability file takes: the type, its fields (trigger: press, hold, toggle or passive; leave it out for the type's default), options (the same \"fields\" a suit entry takes; \"name\" is a lang key or plain text shown in the suit tooltip instead of the id) and assets (texture = the HUD icon, which the pack ships; beam colours; also sound, model, anim, particle). options and assets re-apply on /reload; the type and its fields need a restart. Cooldown, duration, damage and range come from data/thematic/ability_stats/ability_stats by id.",
+  "type": "thematic:heat_vision_ability",
+  "trigger": "hold",
+  "options": {
+    "fields": {
+      "name": "ruby_gaze"
+    }
+  },
+  "assets": {
+    "texture": "thematic:textures/gui/ruby_gaze.png",
+    "beam": {
+      "startColor": "#FFFFFF",
+      "endColor": "#E0115F",
+      "size": 0.03,
+      "glowSize": 0.3
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name = "Immersive Vehicles (MTS)"
+filename = "Immersive-Vehicles-1.21.1-25.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b8c9a4a497731ee9a3127993cec9ca79dfc0d17b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10155461
+project-id = 286703

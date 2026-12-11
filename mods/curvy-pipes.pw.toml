@@ -1,0 +1,13 @@
+name = "Curvy Pipes"
+filename = "curvy_pipes-1.21.1-1.15.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c73395eaaf47eeb79a7cc9f30559c9f0a451b596"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8884193
+project-id = 1151126

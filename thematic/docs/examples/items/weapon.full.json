@@ -1,0 +1,48 @@
+{
+  "_comment": "Every field thematic:weapon reads. Fields starting with _ are ignored. Hooks are action lists (the ability verbs), or { \"if\": {guard}, \"cooldown\": s, \"every\": ticks, \"do\": [...] }.",
+  "type": "thematic:weapon",
+  "model": "riddler_cane",
+  "look": "geo",
+  "attack_damage": 6.0,
+  "attack_speed": -2.4,
+  "dual_wield": false,
+  "max_count": 1,
+  "max_damage": 0,
+  "rarity": "rare",
+  "fireproof": true,
+  "creative_tab": "thematic:equipment",
+  "creative_order": 4500,
+  "traits": ["staff_block"],
+  "stats": { "damage": 6 },
+  "use": {
+    "action": "block",
+    "max_ticks": 72000,
+    "front_only": true,
+    "immobilize": true,
+    "lock_keys": true,
+    "sound": "minecraft:item.shield.block"
+  },
+  "reach": 1.5,
+  "owns_flight_pose_while_using": true,
+  "companion_offhand": { "item": "thematic:ww_shield", "unless_cooldown": "throw_shield", "copy_nbt": true },
+  "on_use": {
+    "if": { "sneaking": true },
+    "do": [
+      { "type": "thematic:item_cooldown", "seconds": 2.0 },
+      {
+        "type": "thematic:targets",
+        "select": "around",
+        "radius": 3.5,
+        "do": [
+          { "type": "thematic:damage", "source": "player_attack" },
+          { "type": "thematic:knockback", "strength": 1.0, "direction": "away" }
+        ]
+      }
+    ]
+  },
+  "on_hit": [
+    { "type": "thematic:effect", "effect": "thematic:bleed", "duration": 2.0, "amplifier": 3, "chance": 0.1 }
+  ],
+  "while_held": { "every": 20, "do": [] },
+  "on_release": []
+}

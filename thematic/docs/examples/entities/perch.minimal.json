@@ -1,0 +1,5 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A crossbow over its owner's right shoulder: summon it from a move (summon(\"<ns>:<id>\", { lasts: 12 })) and it looses a hunter arrow at its owner's quarry every 1.5 seconds.",
+  "type": "thematic:perch",
+  "size": [0.5, 0.5]
+}

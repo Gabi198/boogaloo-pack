@@ -1,0 +1,9 @@
+{
+  "type": "thematic:spawn_egg",
+  "entity": "thematic:manhunter",
+  "primary": 4131079,
+  "secondary": "#525262",
+  "max_count": 64,
+  "rarity": "uncommon",
+  "creative_tab": "minecraft:spawn_eggs"
+}

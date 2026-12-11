@@ -1,0 +1,69 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json (or blocks/<id>.js). A machine chair that wears out: while it is not ready (block_state asks the block the hook runs at) an iron ingot in hand repairs one stage (cycle_block_property backwards; take_held takes the ingot, outside creative). Ready, it only runs under open sky (sky_above), while no other player has Speed or is in a pocket dimension (any_other_player asks its guard about everyone else on the server), and while its item is not cooling down for the user (item_cooling_down). A run cools its item down, seats the user sunk into it (sit, whose do runs once they sit), and two and three seconds later wears it one stage further, which stands them up. It can not be broken while it is worn (hardness_by_state). Its blockstate needs a variant per facing and wear.",
+  "type": "thematic:behavior",
+  "copy": "minecraft:iron_block",
+  "shape": [[2, 0, 1, 14, 8, 14], [2, 8, 12, 14, 20, 14]],
+  "properties": { "wear": ["ready", "worn", "broken"] },
+  "hardness_by_state": [
+    { "when": { "wear": "worn" }, "hardness": 100000 },
+    { "when": { "wear": "broken" }, "hardness": -1 }
+  ],
+  "render_layer": "cutout",
+  "on_use": [
+    {
+      "type": "thematic:if",
+      "if": { "not": { "block_state": { "wear": "ready" } } },
+      "do": [
+        {
+          "type": "thematic:if",
+          "if": { "held_item": "minecraft:iron_ingot" },
+          "do": [
+            { "type": "thematic:cycle_block_property", "mode": "value", "property": "wear", "reverse": true, "feedback": false, "sound": false },
+            { "type": "thematic:take_held", "count": 1 },
+            { "type": "thematic:sound", "sound": "minecraft:block.anvil.use", "world": true }
+          ],
+          "else": [{ "type": "thematic:notify", "message": "message.mypack.machine.needs_repair" }]
+        }
+      ],
+      "else": [
+        {
+          "type": "thematic:if",
+          "if": { "sky_above": false },
+          "do": [{ "type": "thematic:notify", "message": "message.mypack.machine.needs_sky" }],
+          "else": [
+            {
+              "type": "thematic:if",
+              "if": { "any_other_player": { "any": [{ "has_effect": "minecraft:speed" }, { "in_pocket_dimension": true }] } },
+              "do": [{ "type": "thematic:notify", "message": "message.mypack.machine.busy" }],
+              "else": [
+                {
+                  "type": "thematic:if",
+                  "if": { "item_cooling_down": "mypack:machine" },
+                  "do": [{ "type": "thematic:notify", "message": "message.mypack.machine.refreshing" }],
+                  "else": [
+                    { "type": "thematic:item_cooldown", "item": "mypack:machine", "seconds": 10 },
+                    {
+                      "type": "thematic:sit",
+                      "offset_y": -0.2,
+                      "do": [{ "type": "thematic:self_effect", "effect": "minecraft:mining_fatigue", "duration": 5, "amplifier": 20 }]
+                    },
+                    {
+                      "type": "thematic:after",
+                      "seconds": 2,
+                      "do": [{ "type": "thematic:cycle_block_property", "mode": "value", "property": "wear", "feedback": false }]
+                    },
+                    {
+                      "type": "thematic:after",
+                      "seconds": 3,
+                      "do": [{ "type": "thematic:cycle_block_property", "mode": "value", "property": "wear", "feedback": false }]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

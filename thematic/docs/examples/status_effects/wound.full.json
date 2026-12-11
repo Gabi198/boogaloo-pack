@@ -1,0 +1,50 @@
+{
+  "_comment": "Several behaviour fields in one effect (overlay is in flash.minimal.json, damage_taken_multiplier in status_effect.minimal.json; item_cooldown, damage_taken_per_level, cooldown_moves, player_animation and the on_hit hook only in docs/content-types.md). A wound that bleeds faster as it deepens (20, 10, 5, then every 2 ticks: tick_interval_halves with a tick_interval_min floor), each drop stepping around the invulnerability window and crediting whoever last hit the body, plus the amplifier as in-wall damage; a spark ping every 10 ticks of the body's age; no melee while it lasts; each hit the holder lands heals it the lifeStealModifier game rule's value scaled by level; a red glow that brightens over the last 10 seconds; and a burst when it ends. docs/content-types.md lists every status effect field.",
+  "category": "harmful",
+  "color": "#8B0000",
+  "tick_interval": 20,
+  "tick_interval_halves": true,
+  "tick_interval_min": 2,
+  "tick_damage": [
+    {
+      "damage_type": "thematic:bleed",
+      "amount": 1,
+      "credit_last_attacker": true,
+      "ignore_hit_cooldown": true,
+      "keep_velocity": true
+    },
+    {
+      "damage_type": "minecraft:in_wall",
+      "per_level": 1
+    }
+  ],
+  "ping": {
+    "particle": "minecraft:electric_spark",
+    "every": 10,
+    "count": 2,
+    "height": 0.85,
+    "spread": 0.15
+  },
+  "block_melee": true,
+  "heal_on_hit": {
+    "amount": 0.15,
+    "game_rule": "lifeStealModifier",
+    "levels_to_full": 50
+  },
+  "tint": {
+    "color": [1.0, 0.1, 0.1],
+    "min": 0.4,
+    "max": 1.0,
+    "ramp_ticks": 200,
+    "pulse": 0.1,
+    "pulse_speed": 0.1
+  },
+  "on_expire": [
+    {
+      "type": "thematic:thematic_explosion",
+      "damage": 2,
+      "radius": 4,
+      "shockwave": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "_comment": "data/thematic/collections/<collection>.json, named like the armors/<collection>/ folder its suits sit in. id and name are required (the file is skipped without them). The name players see comes from lang: \"thematic.armor_collection.<collection>\".",
+  "id": "my_heroes",
+  "name": "My Heroes"
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/updraft.json. A lift column: stack mypack:lift_pole blocks on a mypack:updraft_fan (a thematic:behavior block with \"lift_column\": \"mypack:updraft\") and, a second later, the poles become this column, which lifts whoever stands in it; take the fan away and they turn back into poles. It has no item: it only ever comes from its fan.",
+  "type": "thematic:lift_column",
+  "copy": "minecraft:iron_block",
+  "via": "mypack:lift_pole",
+  "source_up": ["mypack:updraft_fan"],
+  "drops": "mypack:lift_pole",
+  "item": false
+}

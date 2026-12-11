@@ -1,0 +1,6 @@
+{
+  "_comment": "The collection card for the suits in data/thematic/armors/my_pack/. Its display name is the lang key thematic.armor_collection.my_pack.",
+  "id": "my_pack",
+  "name": "My Pack",
+  "importance": 50
+}

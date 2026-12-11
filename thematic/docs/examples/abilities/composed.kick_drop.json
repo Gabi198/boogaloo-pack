@@ -1,0 +1,47 @@
+{
+  "_comment": "Thematic's own kick_drop, as a component instead of KickDropAbility.java: a press key and a cooldown. Plant the player so the kick lands where they aimed, play the clip, crack a quarter of a second in, then hit and throw everyone in range at the contact frame. Note what ISN'T here: no damage, no radius. Leaving them out is what keeps them coming from ability_stats/*.json, which is where how-strong lives; writing a number into a step pins it and takes it out of the stats file's hands.",
+  "type": "thematic:composed",
+  "parts": {
+    "press": {
+      "steps": [
+        {
+          "at": 0,
+          "do": [
+            {
+              "type": "thematic:self_effect",
+              "effect": "minecraft:slowness",
+              "duration": 0.3,
+              "amplifier": 100
+            },
+            {
+              "type": "thematic:animation",
+              "animation": "kick_drop"
+            }
+          ]
+        },
+        {
+          "at": 0.25,
+          "do": [
+            {
+              "type": "thematic:sound",
+              "sound": "minecraft:entity.player.attack.crit"
+            }
+          ]
+        },
+        {
+          "at": 0.25,
+          "do": [
+            {
+              "type": "thematic:area_damage"
+            },
+            {
+              "type": "thematic:area_launch",
+              "strength": 2.0
+            }
+          ]
+        }
+      ]
+    },
+    "cooldown": {}
+  }
+}

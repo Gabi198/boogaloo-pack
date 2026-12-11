@@ -1,0 +1,8 @@
+{
+  "type": "thematic:spyglass",
+  "max_count": 1,
+  "model": "thematic:batnoculars",
+  "overlay": "thematic:textures/gui/batnoculars_scope.png",
+  "max_use_time": 1200,
+  "creative_tab": "thematic:equipment"
+}

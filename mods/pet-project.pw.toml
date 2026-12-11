@@ -1,0 +1,13 @@
+name = "Pet Project"
+filename = "pet_project-neoforge-1.21.1-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "740d74ce5b2aeca171f9ef95a38ac28dee69def5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9960180
+project-id = 1845684

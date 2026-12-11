@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "noEmit": true,
+    "target": "ES2015",
+    "lib": [
+      "ES2016"
+    ],
+    "types": []
+  },
+  "include": [
+    "data/*/ability/**/*.js",
+    "data/*/ability_prefabs/**/*.js",
+    "data/*/guns/**/*.js",
+    "data/*/gun_effects/**/*.js",
+    "data/*/huds/**/*.js",
+    "../../docs/thematic.d.ts"
+  ]
+}

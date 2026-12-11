@@ -1,0 +1,11 @@
+{
+  "_comment": "A bat that knocks an arrow away a quarter of the time: on_incoming_projectile answers the projectile about to hit its holder, its if may ask projectile_type and from_player, and cancel_event lets the projectile pass through them. It is asked each tick the projectile stays in reach, so the cooldown keeps it to one roll.",
+  "type": "thematic:melee",
+  "durability": 120,
+  "on_incoming_projectile": { "if": { "projectile_type": "#minecraft:arrows" }, "cooldown": 1, "do": [
+    { "type": "thematic:if", "if": { "chance": 0.25 }, "do": [
+      { "type": "thematic:cancel_event" },
+      { "type": "thematic:sound", "sound": "minecraft:block.wood.hit", "volume": 1.0, "pitch": 1.4 }
+    ] }
+  ] }
+}

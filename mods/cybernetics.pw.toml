@@ -1,0 +1,13 @@
+name = "Cybernetics"
+filename = "createcybernetics-0.5.3-neoforge-1.21.1-HOTFIX.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d688c1fd221faf755c4562bb07882fedb141ed41"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9701739
+project-id = 1430192

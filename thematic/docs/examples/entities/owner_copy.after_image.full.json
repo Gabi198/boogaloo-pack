@@ -1,0 +1,22 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. An after-image: bring it in with thematic:summon at the end of a dash. It stays frozen in the pose its owner was in (copy frozen_pose), fading out over a second, and goes if its owner dies or logs out (die_with_owner). animate_as_owner false keeps it in that stored pose rather than replaying the owner's current moves (an after-image of a flyer stands still); shown_to_owner true draws it in the owner's first-person view too (false hides it, as one at his back should be); alpha thins the suit, tint colours it. You supply: the move that summons it (thematic:summon with this entity's id) and a restart to register the id; its look is its owner's suit.",
+  "type": "thematic:owner_copy",
+  "size": [
+    0.6,
+    1.8
+  ],
+  "copy": "frozen_pose",
+  "lifespan": 30,
+  "die_with_owner": true,
+  "animate_as_owner": false,
+  "shown_to_owner": true,
+  "suit": true,
+  "tint": "#66ccff",
+  "alpha": 0.6,
+  "fade_by_age": {
+    "ticks": 20,
+    "suit_start": 0.8,
+    "suit_step": 0.15,
+    "suit_until": 7
+  }
+}

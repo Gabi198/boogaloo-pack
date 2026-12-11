@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A storage block of three rows that opens with the chest screen, faces whoever places it, drops its items when broken and plays the barrel's sounds. Its items are saved under its own block-entity id.",
+  "type": "thematic:container",
+  "copy": "minecraft:barrel",
+  "container": true
+}

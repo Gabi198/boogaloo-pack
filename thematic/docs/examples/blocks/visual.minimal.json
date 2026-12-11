@@ -1,0 +1,6 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. A lamp with its ordinary block model that shines a white beacon-style beam 64 blocks straight up, always. Ship its blockstate, model, loot table and name like any block's.",
+  "type": "thematic:visual",
+  "copy": "minecraft:sea_lantern",
+  "light_beam": {}
+}

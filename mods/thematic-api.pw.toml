@@ -1,0 +1,13 @@
+name = "Thematic Core"
+filename = "thematic-neoforge-1.21.1-1.7.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "86674f60ee6056848453917285f0bbea3d1cfc44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9619018
+project-id = 1416960

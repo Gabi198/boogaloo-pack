@@ -1,0 +1,3309 @@
+{
+  "schemaVersion": 2,
+  "timestamp": 1797008330001,
+  "modsCount": 178,
+  "status": "CLOSED_WITHOUT_CRASH_AFTER_TITLE_SCREEN",
+  "mods": [
+    {
+      "jarName": "neoforge-21.1.267 (modloader)",
+      "modId": "neoforge",
+      "name": "neoforge",
+      "version": "neoforge-21.1.267",
+      "mixinConfigs": [],
+      "jarJarMods": []
+    },
+    {
+      "jarName": "2.4.3-neoforge-1.21.1-bluelib-2.4.3.jar",
+      "modId": "bluelib",
+      "name": "BlueLib",
+      "version": "2.4.3",
+      "mixinConfigs": [
+        "bluelib.neoforge.mixins.json",
+        "bluelib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2448173358,
+      "modrinthHash": "37ff396587b92481644decaaf64b851cc16fc7e6"
+    },
+    {
+      "jarName": "[1.21.1] SecurityCraft v1.10.2.1.jar",
+      "modId": "securitycraft",
+      "name": "SecurityCraft",
+      "version": "1.10.2.1",
+      "mixinConfigs": [
+        "securitycraft.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1249644552,
+      "modrinthHash": "8760079e80039f982f1a92d3ee9d60a2bcab3251"
+    },
+    {
+      "jarName": "abyssal_decor_1.21.1_0.11.0_Neoforge.jar",
+      "modId": "abyssal_decor",
+      "name": "Abyssal Decor",
+      "version": "0.11.0",
+      "isMCreator": true,
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2856970585,
+      "modrinthHash": "8033176da762df7e9455f6c8584b20b7461c707f"
+    },
+    {
+      "jarName": "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
+      "modId": "aci",
+      "name": "AdvancedCoreInfo",
+      "version": "1.6.0",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 408709542,
+      "modrinthHash": "cef33f3d62e5c8a7b0522b3f5ed0b93164c3f905"
+    },
+    {
+      "jarName": "AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
+      "modId": "ali",
+      "name": "AdvancedLootInfo",
+      "version": "2.6.0",
+      "mixinConfigs": [
+        "ali.mixins.json",
+        "ali.lootjs.mixins.json",
+        "ali.neoforge.mixins.json",
+        "ali.emi.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1990543873,
+      "modrinthHash": "d378bfb3264970841ae1691fea81724773a38954"
+    },
+    {
+      "jarName": "alexscaves-2.0.4.jar",
+      "modId": "alexscaves",
+      "name": "Alex\u0027s Caves",
+      "version": "2.0.4",
+      "mixinConfigs": [
+        "alexscaves.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4053871250,
+      "modrinthHash": "dc05367863e98c877ffbe6c3253c4115c0c0ef7f"
+    },
+    {
+      "jarName": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+      "modId": "alltheleaks",
+      "name": "All The Leaks",
+      "version": "1.1.16+1.21.1-neoforge",
+      "mixinConfigs": [
+        "alltheleaks.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2468504565,
+      "modrinthHash": "216772b6278e0d99208517a9207721318903f1e5"
+    },
+    {
+      "jarName": "ancient_dried_spawn_eggs-1.0.2-neoforge-1.21.1.jar",
+      "modId": "ancient_dried_spawn_eggs",
+      "name": "Ancient Dried Spawn Eggs",
+      "version": "1.0.2",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1959586038,
+      "modrinthHash": "2e27e5dc288b1b0fb200c989647443aa430adde9"
+    },
+    {
+      "jarName": "antarchy-2.5.2-1.21.1-neoforge.jar",
+      "modId": "antarchy",
+      "name": "Antarchy",
+      "version": "2.5.2+1.21.1-neoforge",
+      "mixinConfigs": [
+        "antarchy-compat.mixins.json",
+        "antarchy-common.mixins.json",
+        "antarchy-neoforge-compat.mixins.json",
+        "antarchy-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1899623279,
+      "modrinthHash": "68f0ab4a3e8c8d51a8f0454bc671309a4684b0fd"
+    },
+    {
+      "jarName": "anthology-1.0.10-1.21.1-neoforge.jar",
+      "modId": "anthology",
+      "name": "Anthology",
+      "version": "1.0.10+1.21.1-neoforge",
+      "mixinConfigs": [
+        "anthology-common.mixins.json",
+        "anthology-sodium.mixins.json",
+        "anthology-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3859577060,
+      "modrinthHash": "20ba29f4b29a7ef081c40fa8e627ebf42db2dd25"
+    },
+    {
+      "jarName": "antos-neoforge-1.21.1-1.7.1.jar",
+      "modId": "antos",
+      "name": "AntOS",
+      "version": "1.7.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 152663338,
+      "modrinthHash": "e0588d9296e7a096f20ead826c2ab286b89e022a"
+    },
+    {
+      "jarName": "ApothicAttributes-1.21.1-2.11.0.jar",
+      "modId": "apothic_attributes",
+      "name": "Apothic Attributes",
+      "version": "2.11.0",
+      "mixinConfigs": [
+        "apothic_attributes.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1999915051,
+      "modrinthHash": "7ff0e452e10cb582c188626a413037e63db9ca04"
+    },
+    {
+      "jarName": "appleskin-neoforge-mc1.21-3.0.9.jar",
+      "modId": "appleskin",
+      "name": "AppleSkin",
+      "version": "3.0.9+mc1.21",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3551532297,
+      "modrinthHash": "81cf0e668f991f83ac8820c386fbd6c9c3602246"
+    },
+    {
+      "jarName": "architectury-13.0.12-neoforge.jar",
+      "modId": "architectury",
+      "name": "Architectury",
+      "version": "13.0.12",
+      "mixinConfigs": [
+        "architectury.mixins.json",
+        "architectury-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 447962542,
+      "modrinthHash": "646dace27624ac08ad8d229fe15f6601a8b7fbb2"
+    },
+    {
+      "jarName": "athena-neoforge-1.21.1-4.0.6.jar",
+      "modId": "athena",
+      "name": "Athena",
+      "version": "4.0.6",
+      "mixinConfigs": [
+        "athena.mixins.json",
+        "athena-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 669268138,
+      "modrinthHash": "4bcbdf388bd5e387beca7c627224aac33584b55b"
+    },
+    {
+      "jarName": "ATi Structures V1.4.7.jar",
+      "modId": "mr_ati_structuresfabricforge",
+      "name": "ATi Structures",
+      "version": "1.4.5",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1320364850,
+      "modrinthHash": "9ee67dd3438b00c7b646d49e53c7cbcbbc31a044"
+    },
+    {
+      "jarName": "azurelib-neo-1.21.1-3.2.0.jar",
+      "modId": "azurelib",
+      "name": "AzureLib",
+      "version": "3.2.0",
+      "mixinConfigs": [
+        "azurelib.neo2.mixins.json",
+        "azurelib.neo.mixins.json",
+        "azurelib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1489902964,
+      "modrinthHash": "0ab27f90604949ca85f2ef6afbd79bf5c2ba61f6"
+    },
+    {
+      "jarName": "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "modId": "badoptimizations",
+      "name": "BadOptimizations",
+      "version": "3.0.1",
+      "mixinConfigs": [
+        "badoptimizations-fabric.mixins.json",
+        "badoptimizations-forge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1383953985,
+      "modrinthHash": "80bcb46057b0f7b8c0e4995f5408d894af994257"
+    },
+    {
+      "jarName": "balm-neoforge-1.21.1-21.0.68.jar",
+      "modId": "balm",
+      "name": "Balm",
+      "version": "21.0.68",
+      "mixinConfigs": [
+        "balm.mixins.json",
+        "balm.neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "kuma-api-neoforge-21.0.8+1.21.jar",
+          "modId": "kuma_api",
+          "name": "KumaAPI",
+          "version": "21.0.8",
+          "mixinConfigs": [
+            "kuma_api.neoforge.mixins.json",
+            "kuma_api.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 2915932843,
+      "modrinthHash": "be8a1146d9d551edb115096c3045711360775fb0"
+    },
+    {
+      "jarName": "Berk\u0027s Dragon Academy V0.5 BETA.jar",
+      "modId": "bda",
+      "name": "Berk Dragon Academy",
+      "version": "0.5.0",
+      "mixinConfigs": [
+        "bda.neoforge.mixins.json",
+        "bda.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "bda-lib-0.5.0-neoforge-library.jar",
+          "mixinConfigs": [
+            "lib.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 2450157260,
+      "modrinthHash": "9803bacf9db4a9652ab69828b78992972cabd4ff"
+    },
+    {
+      "jarName": "better-clouds-1.13.11+1.21.1-neoforge.jar",
+      "modId": "betterclouds",
+      "name": "Better Clouds",
+      "version": "1.13.11+1.21.1-neoforge",
+      "mixinConfigs": [
+        "betterclouds.optional.mixins.json",
+        "betterclouds.runtime.mixins.json",
+        "betterclouds.required.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "api-5.0.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2087667388,
+      "modrinthHash": "949fa76046ac2303c05f9fdcda782eb22e4d3683"
+    },
+    {
+      "jarName": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+      "modId": "bettercombat",
+      "name": "Better Combat",
+      "version": "2.4.0+1.21.1",
+      "mixinConfigs": [
+        "bettercombat.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "tiny-config-3.1.0-neoforge.jar",
+          "modId": "tiny_config",
+          "name": "Tiny Config",
+          "version": "3.1.0",
+          "mixinConfigs": [
+            "tiny_config.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 77274129,
+      "modrinthHash": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
+    },
+    {
+      "jarName": "BetterF3-11.0.3-NeoForge-1.21.1.jar",
+      "modId": "betterf3",
+      "name": "BetterF3",
+      "version": "11.0.3",
+      "mixinConfigs": [
+        "betterf3.mixins.json",
+        "betterf3.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2574672049,
+      "modrinthHash": "8fa17df26d3650416bc124be7a264bc1566a3b26"
+    },
+    {
+      "jarName": "betterfog-neoforge-1.21.1-2.6.0.jar",
+      "modId": "betterfog",
+      "name": "Better Fog",
+      "version": "2.6.0",
+      "mixinConfigs": [
+        "betterfog.voxy.mixins.json",
+        "betterfog.mixins.json",
+        "betterfog.simpleclouds.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4169456242,
+      "modrinthHash": "9a66220520c06195234f7cc69f44f4d989327a08"
+    },
+    {
+      "jarName": "BHMenu-NeoForge-1.21-2.4.4.jar",
+      "modId": "bhmenu",
+      "name": "BHMenu",
+      "version": "2.4.4",
+      "mixinConfigs": [
+        "bhmenu.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 192081154,
+      "modrinthHash": "5edcf2d9007e99c5030b6a525cd701ddfa62f10d"
+    },
+    {
+      "jarName": "boogaloo_core-1.3.4-1.21.1-neoforge.jar",
+      "modId": "boogaloo_core",
+      "name": "Boogaloo Core",
+      "version": "1.3.4+1.21.1-neoforge",
+      "mixinConfigs": [
+        "boogaloo_core-common.mixins.json",
+        "boogaloo_core-neoforge.mixins.json",
+        "boogaloo_core-cyberspace.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3422657654,
+      "modrinthHash": "af547bbcc5898d8a739aea9631c8ee92de2dd6ff"
+    },
+    {
+      "jarName": "bookofdragons-1.4.2-1.21.1.jar",
+      "modId": "bookofdragons",
+      "name": "Book of Dragons",
+      "version": "1.4.2-1.21.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1657934109,
+      "modrinthHash": "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096"
+    },
+    {
+      "jarName": "buildinggadgets2-21.1.1.jar",
+      "modId": "buildinggadgets2",
+      "name": "Building Gadgets 2",
+      "version": "21.1.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 942889387,
+      "modrinthHash": "85512ea14d1b7cfd9709649568cda158f5bcdac8"
+    },
+    {
+      "jarName": "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+      "modId": "c2me",
+      "name": "Concurrent Chunk Management Engine",
+      "version": "0.4.0-alpha.0.124+1.21.1",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "asyncutil-0.1.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-base-mc1.21.1-0.4.0-alpha.0.124-all.jar",
+          "modId": "c2me_base",
+          "name": "Concurrent Chunk Management Engine (Base)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-base.mixins.json",
+            "c2me.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-client-uncapvd-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_client_uncapvd",
+          "name": "Concurrent Chunk Management Engine (Client/Uncap View Distance)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-client-uncapvd.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-fixes-chunkio-threading-issues-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_fixes_chunkio_threading_issues",
+          "name": "Concurrent Chunk Management Engine (Fixes/Chunk IO/Threading Issues)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-fixes-chunkio-threading-issues.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-fixes-general-threading-issues-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_fixes_general_threading_issues",
+          "name": "Concurrent Chunk Management Engine (Fixes/General/Threading Issues)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-fixes-general-threading-issues.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-fixes-worldgen-threading-issues-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_fixes_worldgen_threading_issues",
+          "name": "Concurrent Chunk Management Engine (Fixes/WorldGen/Threading Issues)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-fixes-worldgen-threading-issues.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-fixes-worldgen-vanilla-bugs-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_fixes_worldgen_vanilla_bugs",
+          "name": "Concurrent Chunk Management Engine (Fixes/WorldGen/Vanilla Bugs)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-fixes-worldgen-vanilla-bugs.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-notickvd-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_notickvd",
+          "name": "Concurrent Chunk Management Engine (No Tick View Distance)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-notickvd.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-allocs-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_allocs",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Memory Allocations)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-allocs.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-chunkio-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_chunkio",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Chunk IO)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-chunkio.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-dfc-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_dfc",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Density Function Compiler)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-dfc.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-math-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_math",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Math)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-math.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-natives-math-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_natives_math",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Natives Math)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-natives-math.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-scheduling-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_scheduling",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Scheduling)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-scheduling.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-worldgen-general-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_worldgen_general",
+          "name": "Concurrent Chunk Management Engine (Optimizations/General WorldGen)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-worldgen-general.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-opts-worldgen-vanilla-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_opts_worldgen_vanilla",
+          "name": "Concurrent Chunk Management Engine (Optimizations/Vanilla WorldGen)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-opts-worldgen-vanilla.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-rewrites-chunk-system-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_rewrites_chunk_system",
+          "name": "Concurrent Chunk Management Engine (Rewrites/Chunk System)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-rewrites-chunk-system.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-rewrites-chunkio-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_rewrites_chunkio",
+          "name": "Concurrent Chunk Management Engine (Rewrites/Chunk IO)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-rewrites-chunkio.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-server-utils-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_server_utils",
+          "name": "Concurrent Chunk Management Engine (Server Utils)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-server-utils.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "c2me-neoforge-threading-lighting-mc1.21.1-0.4.0-alpha.0.124.jar",
+          "modId": "c2me_threading_lighting",
+          "name": "Concurrent Chunk Management Engine (Threading/Lighting)",
+          "version": "0.4.0-alpha.0.124+1.21.1",
+          "mixinConfigs": [
+            "c2me-threading-lighting.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "caffeine-3.2.1.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "exp4j-0.4.8.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "jctools-core-4.0.5.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "reactive-streams-1.0.4.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "rxjava-3.1.12.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3584938386,
+      "modrinthHash": "469497c209e77742a85020845a361851f14d99e2"
+    },
+    {
+      "jarName": "cartographers_quills-1.0.0+1.21.1-neoforge.jar",
+      "modId": "cartographers_quills",
+      "name": "Cartographer\u0027s Quills",
+      "version": "1.0.0+1.21.1-neoforge",
+      "mixinConfigs": [
+        "cartographers_quills-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1864418620,
+      "modrinthHash": "e147dd75b4e04382d7d407848fb4e0af9970f684"
+    },
+    {
+      "jarName": "celestisynth-1.21.1-1.3.9.jar",
+      "modId": "celestisynth",
+      "name": "Celestisynth",
+      "version": "1.21.1-1.3.9",
+      "mixinConfigs": [
+        "celestisynth.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2781213424,
+      "modrinthHash": "f34c317e9394314446813f9c9d46f16e9c0ba745"
+    },
+    {
+      "jarName": "Chunky-NeoForge-1.4.23.jar",
+      "modId": "chunky",
+      "name": "Chunky",
+      "version": "1.4.23",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 233801764,
+      "modrinthHash": "ab0c74743a653020fe2dfc4986b43e893947f3e9"
+    },
+    {
+      "jarName": "citadel-2.7.1-1.21.1.jar",
+      "modId": "citadel",
+      "name": "Citadel",
+      "version": "2.7.1",
+      "mixinConfigs": [
+        "citadel.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1734622369,
+      "modrinthHash": "9d7873f74b418f4f83adf2ae41af75d2e8217cd6"
+    },
+    {
+      "jarName": "cloth-config-15.0.140-neoforge.jar",
+      "modId": "cloth_config",
+      "name": "Cloth Config v15 API",
+      "version": "15.0.140",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1440957232,
+      "modrinthHash": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+    },
+    {
+      "jarName": "control_freak-neoforge-1.21.1-1.2.1.jar",
+      "modId": "control_freak",
+      "name": "Control Freak",
+      "version": "1.2.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2078215929,
+      "modrinthHash": "049039bcce2d07a76212431becc274f7d52c4f29"
+    },
+    {
+      "jarName": "coroutil-neoforge-1.21.0-1.3.9.jar",
+      "modId": "coroutil",
+      "name": "CoroUtil",
+      "version": "1.21.0-1.3.9",
+      "mixinConfigs": [
+        "coroutil.mixins.json",
+        "coroutil_fabric.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2308153348,
+      "modrinthHash": "0f5a6309ce8394721b97740e6f3e45665f13b8de"
+    },
+    {
+      "jarName": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar",
+      "modId": "cosmeticarmorreworked",
+      "name": "CosmeticArmorReworked",
+      "version": "1.21.1-v1-neoforge",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 499008780,
+      "modrinthHash": "5f1e699cd0888b857ec63f01adaeb3571848bfea"
+    },
+    {
+      "jarName": "CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.jar",
+      "modId": "crash_assistant",
+      "name": "Crash Assistant",
+      "version": "1.11.12",
+      "mixinConfigs": [
+        "crash_assistant.mixins.json",
+        "crash_assistant.neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "app.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "crash_assistant-neoforge.jar",
+          "modId": "crash_assistant",
+          "name": "Crash Assistant",
+          "version": "1.11.12",
+          "mixinConfigs": [
+            "crash_assistant.mixins.json",
+            "crash_assistant.neoforge.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 815653576,
+      "modrinthHash": "ec9e35065ce3a49ecec6bd6ff7fec6992476f7bb"
+    },
+    {
+      "jarName": "createcybernetics-0.5.3-neoforge-1.21.1-HOTFIX.jar",
+      "modId": "createcybernetics",
+      "name": "Cybernetics",
+      "version": "0.5.3-neoforge-1.21.1-HOTFIX",
+      "mixinConfigs": [
+        "createcybernetics.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 719878241,
+      "modrinthHash": "d688c1fd221faf755c4562bb07882fedb141ed41"
+    },
+    {
+      "jarName": "curios-neoforge-9.5.1+1.21.1.jar",
+      "modId": "curios",
+      "name": "Curios API",
+      "version": "9.5.1+1.21.1",
+      "mixinConfigs": [
+        "curios.neoforge.mixins.json",
+        "curios.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 933317947,
+      "modrinthHash": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4"
+    },
+    {
+      "jarName": "curvy_pipes-1.21.1-1.15.10.jar",
+      "modId": "curvy_pipes",
+      "name": "Curvy Pipes",
+      "version": "1.15.10",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1560482601,
+      "modrinthHash": "c73395eaaf47eeb79a7cc9f30559c9f0a451b596"
+    },
+    {
+      "jarName": "dark_loading_screen-neoforge-1.21.1-1.0.1.jar",
+      "modId": "dark_loading_screen",
+      "name": "Dark Loading Screen",
+      "version": "1.0.0",
+      "mixinConfigs": [
+        "dark_loading_screen-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 382696282,
+      "modrinthHash": "a211952c6290c2755853a1cdf1935a6fb824b80e"
+    },
+    {
+      "jarName": "databank-1.3.2.1.jar",
+      "modId": "databank",
+      "name": "Databank",
+      "version": "1.3.2.1",
+      "mixinConfigs": [
+        "databank.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3478465989,
+      "modrinthHash": "d0d9890a2dbf5dcd43d2c79d1228630af0dd7695"
+    },
+    {
+      "jarName": "dimdoors-neoforge-1.21.1-6.2.2.jar",
+      "modId": "dimdoors",
+      "name": "DimensionalDoors",
+      "version": "6.2.2",
+      "mixinConfigs": [
+        "dimdoors.mixins.json",
+        "dimdoors.neoforge.mixins.json",
+        "dimdoors.sable_compat.mixins.json",
+        "dimdoors.create_compat.mixins.json",
+        "dimdoors.simulated_compat.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "jgrapht-core-1.1.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "poly2tri.java-0.1.1.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 3388206004,
+      "modrinthHash": "43c8bec68ecf1197ee4312060dc56f1550c1bfba"
+    },
+    {
+      "jarName": "dog-1.2.0-1.21.1-neoforge-hotfix2.jar",
+      "modId": "dog",
+      "name": "DoG",
+      "version": "1.2.0",
+      "mixinConfigs": [
+        "dog.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2328682732,
+      "modrinthHash": "3b3a93773b5bde132664d17e3c949f24e46a79db"
+    },
+    {
+      "jarName": "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+      "modId": "dynamic_fps",
+      "name": "Dynamic FPS",
+      "version": "3.11.4",
+      "mixinConfigs": [
+        "dynamic_fps-common.mixins.json",
+        "dynamic_fps.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "battery-2.0.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 250368856,
+      "modrinthHash": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e"
+    },
+    {
+      "jarName": "e4mc-neoforge-6.2.3.jar",
+      "modId": "e4mc",
+      "name": "e4mc",
+      "version": "6.2.3",
+      "mixinConfigs": [
+        "e4mc.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "kaleido-config-0.3.3+1.3.2.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 4278316790,
+      "modrinthHash": "7127478b19531091257b3f58cd734a638200e481"
+    },
+    {
+      "jarName": "electric_boogaloo-1.0.0+1.21.1-neoforge.jar",
+      "modId": "electric_boogaloo",
+      "name": "Electric Boogaloo",
+      "version": "1.0.0+1.21.1-neoforge",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 759005861,
+      "modrinthHash": "1a3ae4c62bc48c8f098626f72dcae43278ceacf6"
+    },
+    {
+      "jarName": "ElysiumAPI-1.21.1-2.0.1.jar",
+      "modId": "elysium_api",
+      "name": "Elysium-API",
+      "version": "2.0.1",
+      "mixinConfigs": [
+        "elysium_api.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1041396983,
+      "modrinthHash": "01754addbc1d0607d81fcd37e0605138bec4ceaf"
+    },
+    {
+      "jarName": "emi-1.1.24+1.21.1+neoforge.jar",
+      "modId": "emi",
+      "name": "EMI",
+      "version": "1.1.24+1.21.1+neoforge",
+      "mixinConfigs": [
+        "emi.mixins.json",
+        "emi-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2937070771,
+      "modrinthHash": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a"
+    },
+    {
+      "jarName": "enhancedblockentities-0.13.2+1.21-neoforge.jar",
+      "modId": "enhancedblockentities",
+      "name": "Enhanced Block Entities Reloaded",
+      "version": "0.13.2",
+      "mixinConfigs": [
+        "enhancedblockentities.legacy.mixins.json",
+        "enhancedblockentities.mixins.json",
+        "enhancedblockentities.sodium.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "mixinconstraints-1.1.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 2097949336,
+      "modrinthHash": "d771adc27656c13baa073b87b327460aa5b4009f"
+    },
+    {
+      "jarName": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "modId": "entityculling",
+      "name": "EntityCulling",
+      "version": "1.12.3",
+      "mixinConfigs": [
+        "entityculling.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "TRansition-1.0.29-1.21.1-neoforge-SNAPSHOT.jar",
+          "modId": "transition",
+          "name": "TRansition",
+          "version": "1.0.29",
+          "mixinConfigs": [
+            "transition.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "TRender-1.0.18-1.21.1-neoforge-SNAPSHOT.jar",
+          "modId": "trender",
+          "name": "TRender",
+          "version": "1.0.18",
+          "mixinConfigs": [
+            "trender.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2060102641,
+      "modrinthHash": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604"
+    },
+    {
+      "jarName": "Epic Jungle Temples v1.0.2.jar",
+      "modId": "mr_epic_structuresjungletemples",
+      "name": "Epic Structures: Jungle Temples",
+      "version": "1.0.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 48821564,
+      "modrinthHash": "a93405ca7e625f56cba52f0b36ce358eba512844"
+    },
+    {
+      "jarName": "epic-structures-dungeons-1.2.9-1.20-26.2.jar",
+      "modId": "mr_epic_structuresdungeons",
+      "name": "Epic Structures: Dungeons",
+      "version": "1.2.9",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 769154077,
+      "modrinthHash": "1b2d189e4f30c32a4feefc3841ed04c78550060f"
+    },
+    {
+      "jarName": "Epic-Villages-2.0.1.jar",
+      "modId": "mr_epic_structuresvillages",
+      "name": "Epic Structures: Villages",
+      "version": "2.0.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 952143500,
+      "modrinthHash": "ae47ce9479a0abbf6dab0aaf7db94b9601faa1ae"
+    },
+    {
+      "jarName": "everycomp-1.21-2.11.64-neoforge.jar",
+      "modId": "everycomp",
+      "name": "Every Compat",
+      "version": "1.21-2.11.64",
+      "mixinConfigs": [
+        "everycomp-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2512089426,
+      "modrinthHash": "ec0e210b219c8fd97c7b3e720881baacfa8e48d9"
+    },
+    {
+      "jarName": "ExclusionsLib-1.1.0-NEO.jar",
+      "modId": "exclusions_lib",
+      "name": "Exclusions Lib",
+      "version": "1.1.0-NEO",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 788402612,
+      "modrinthHash": "50d33588e3b346d9f8898993d115c05ea45037ec"
+    },
+    {
+      "jarName": "ExtraDisks-1.21.1-4.0.15.jar",
+      "modId": "extradisks",
+      "name": "Extra Disks",
+      "version": "1.21.1-4.0.15",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3670627074,
+      "modrinthHash": "d2b4a80b1770e8cae2bc233774ed7ed4abd81510"
+    },
+    {
+      "jarName": "faunaengine-1.3-1.21.1-neoforge.jar",
+      "modId": "faunaengine",
+      "name": "FAUNA Engine",
+      "version": "1.3",
+      "mixinConfigs": [
+        "faunaengine.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2744331380,
+      "modrinthHash": "6895a5e4324930dd9538cff249fde2e434f67e58"
+    },
+    {
+      "jarName": "ferritecore-7.0.3-neoforge.jar",
+      "modId": "ferritecore",
+      "name": "Ferrite Core",
+      "version": "7.0.3",
+      "mixinConfigs": [
+        "ferritecore.modelsides.mixin.json",
+        "ferritecore.mrl.mixin.json",
+        "ferritecore.dedupbakedquad.mixin.json",
+        "ferritecore.threaddetec.mixin.json",
+        "ferritecore.datacomponents.mixin.json",
+        "ferritecore.blockstatecache.mixin.json",
+        "ferritecore.dedupmultipart.mixin.json",
+        "ferritecore.accessors.mixin.json",
+        "ferritecore.fastmap.mixin.json",
+        "ferritecore.predicates.mixin.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2808038058,
+      "modrinthHash": "9563692efb708b6b568df27a01ec52f6311928ef"
+    },
+    {
+      "jarName": "fight_club-neoforge-1.21.1-1.1.1.jar",
+      "modId": "fight_club",
+      "name": "Fight Club",
+      "version": "1.1.1",
+      "mixinConfigs": [
+        "fight_club.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3674509720,
+      "modrinthHash": "c3059c25902601b30f4e75f08a383bdb2a1456b7"
+    },
+    {
+      "jarName": "forge-weeping_angels-mc1.21-v1.0.4-forge.jar",
+      "modId": "weeping_angels",
+      "name": "Weeping Angels",
+      "version": "1",
+      "mixinConfigs": [
+        "weeping_angels-common.mixins.json",
+        "weeping_angels.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1576280319,
+      "modrinthHash": "d6d813d7df884602a4648b27d0cefada0a9b120a"
+    },
+    {
+      "jarName": "framework-neoforge-1.21.1-0.13.11.jar",
+      "modId": "framework",
+      "name": "Framework",
+      "version": "0.13.11",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1313912180,
+      "modrinthHash": "e46eb138fbb13a12f37154fb4ec407d64b326475"
+    },
+    {
+      "jarName": "ftb-chunks-neoforge-2101.1.25.jar",
+      "modId": "ftbchunks",
+      "name": "FTB Chunks",
+      "version": "2101.1.25",
+      "mixinConfigs": [
+        "ftbchunks-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1294849575,
+      "modrinthHash": "41188aab15ee24572ed045e3af9ff49732fae227"
+    },
+    {
+      "jarName": "ftb-library-neoforge-2101.1.41.jar",
+      "modId": "ftblibrary",
+      "name": "FTB Library",
+      "version": "2101.1.41",
+      "mixinConfigs": [
+        "ftblibrary-common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "webp-0.2.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 2193969820,
+      "modrinthHash": "74f01c5288fa370996e18260597b46ec58bc4c55"
+    },
+    {
+      "jarName": "ftb-teams-neoforge-2101.1.12.jar",
+      "modId": "ftbteams",
+      "name": "FTB Teams",
+      "version": "2101.1.12",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 512067364,
+      "modrinthHash": "9c831fbbbccf2178827c3ccf278b2f2a0ce57306"
+    },
+    {
+      "jarName": "ftb-ultimine-neoforge-2101.1.16.jar",
+      "modId": "ftbultimine",
+      "name": "FTB Ultimine",
+      "version": "2101.1.16",
+      "mixinConfigs": [
+        "ftbultimine-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 782025661,
+      "modrinthHash": "05f903f5e9950b415582d0b1fd540e1eca7bff9d"
+    },
+    {
+      "jarName": "ftbchunks-xaero-claims-neoforge-1.21.1-1.0.0.jar",
+      "modId": "ftbchunks_xaero_claims",
+      "name": "FTB Chunks Claims for Xaero\u0027s Maps",
+      "version": "1.0.0",
+      "mixinConfigs": [
+        "ftbchunks_xaero_claims.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2320135705,
+      "modrinthHash": "c5520bee5d81ca46f0e3a753719bdeeddc013e09"
+    },
+    {
+      "jarName": "gear_balancer-neoforge-1.21.1-1.0.2.jar",
+      "modId": "gear_balancer",
+      "name": "Gear Balancer",
+      "version": "1.0.2",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 10250467,
+      "modrinthHash": "d89aa6c49f965ff484c0be04763f9512987fe3e9"
+    },
+    {
+      "jarName": "geckolib-neoforge-1.21.1-4.9.6.jar",
+      "modId": "geckolib",
+      "name": "GeckoLib 4",
+      "version": "4.9.6",
+      "mixinConfigs": [
+        "geckolib.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2118373255,
+      "modrinthHash": "56a92ca535021e7ebcc55c51617500d708416ca0"
+    },
+    {
+      "jarName": "gigeresque-neoforge-1.21.1-0.8.16.jar",
+      "modId": "gigeresque",
+      "name": "Gigeresque",
+      "version": "0.8.16",
+      "mixinConfigs": [
+        "gigeresque.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3224753804,
+      "modrinthHash": "5f9ba243c76fa5989758d7ddc6868bbc3f8efd86"
+    },
+    {
+      "jarName": "gnetum-3.3.7.jar",
+      "modId": "gnetum",
+      "name": "Gnetum",
+      "version": "3.3.7",
+      "mixinConfigs": [
+        "gnetum.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1457212992,
+      "modrinthHash": "c71f592fc679664d497518ca6cb6762460a2426f"
+    },
+    {
+      "jarName": "gravestone-neoforge-1.21.1-1.0.40.jar",
+      "modId": "gravestone",
+      "name": "Gravestone Mod",
+      "version": "1.21.1-1.0.40",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 4069622433,
+      "modrinthHash": "97230b93af34ac6581ed36b0cc98f6b16b06c04e"
+    },
+    {
+      "jarName": "greg-neoforge-1.1.0.jar",
+      "modId": "greg",
+      "name": "Greg",
+      "version": "1.1.0",
+      "mixinConfigs": [
+        "greg.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3133384381,
+      "modrinthHash": "8dd0f91aa42f1ec3836e73b5585ae5f076b152f6"
+    },
+    {
+      "jarName": "guardvillagers-2.4.13-1.21.1.jar",
+      "modId": "guardvillagers",
+      "name": "Guard Villagers",
+      "version": "2.4.13",
+      "mixinConfigs": [
+        "guardvillagers.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3877056934,
+      "modrinthHash": "62ed676c45f5a00eb872b0109229f66c16f4d9af"
+    },
+    {
+      "jarName": "hats-1.21.1-3.0.0.jar",
+      "modId": "hats",
+      "name": "Hats (Classic)",
+      "version": "1.21.1-3.0.0",
+      "mixinConfigs": [
+        "hats.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2621606191,
+      "modrinthHash": "a5be2cc0560d595c39d5324b5a50a73c8c5f819c"
+    },
+    {
+      "jarName": "heimlich-neoforge-1.21.1-1.0.1.jar",
+      "modId": "heimlich",
+      "name": "The Heimlich",
+      "version": "1.0.1",
+      "mixinConfigs": [
+        "heimlich.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1127145122,
+      "modrinthHash": "27bca3e86babdf341b06e7e87455e10edba7ea9e"
+    },
+    {
+      "jarName": "IceAndFireCE-2.2.2-1.21.1-neoforge.jar",
+      "modId": "iceandfire",
+      "name": "Ice And Fire Community Edition",
+      "version": "2.2.2",
+      "mixinConfigs": [
+        "iceandfire.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "integration-neoforge-0.2.jar",
+          "modId": "integration",
+          "name": "Integration",
+          "version": "0.2",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 3513856553,
+      "modrinthHash": "4a880074fd19c3d506c122349b7138a239598317"
+    },
+    {
+      "jarName": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+      "modId": "immediatelyfast",
+      "name": "ImmediatelyFast",
+      "version": "1.6.15+1.21.1",
+      "mixinConfigs": [
+        "immediatelyfast-common.mixins.json",
+        "immediatelyfast-neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "Reflect-1.6.2.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 348531941,
+      "modrinthHash": "f991166f7c82b493481c876e3c83c9fac4159671"
+    },
+    {
+      "jarName": "Immersive-Vehicles-1.21.1-25.0.0.jar",
+      "modId": "mts",
+      "name": "Immersive Vehicles (formerly MTS)",
+      "version": "25.0.0",
+      "mixinConfigs": [
+        "mts-sodium.mixins.json",
+        "mts.mixins.json",
+        "mts-flashback.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 396167750,
+      "modrinthHash": "b8c9a4a497731ee9a3127993cec9ca79dfc0d17b"
+    },
+    {
+      "jarName": "infernalmobs-1.21.1.3NF.jar",
+      "modId": "infernalmobs",
+      "name": "Infernal Mobs",
+      "version": "1.21.1.3NF",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1249910450,
+      "modrinthHash": "b5f0dae19f55e89980e4590a86f30fc2731bcf99"
+    },
+    {
+      "jarName": "infinity-2.7.3+1.21.1-neoforge.jar",
+      "modId": "infinity",
+      "name": "Infinite Dimensions",
+      "version": "2.7.3+1.21.1",
+      "mixinConfigs": [
+        "infinity.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 657794173,
+      "modrinthHash": "89b6db656a7a46c75cdc5f7f16dc5ddb9369656d"
+    },
+    {
+      "jarName": "infinity_gauntlet-1.5.1.1-neoforge-1.21.1.jar",
+      "modId": "infinity_gauntlet",
+      "name": "infinity gauntlet",
+      "version": "1.5.1.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3419358994,
+      "modrinthHash": "fac2672436fb3c44b25525edaafcbc285928ce01"
+    },
+    {
+      "jarName": "integrated_api-neoforge-1.21.1-1.10.1.jar",
+      "modId": "integrated_api",
+      "name": "Integrated API",
+      "version": "1.10.1",
+      "mixinConfigs": [
+        "integrated_api-common.mixins.json",
+        "integrated_api-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4426111,
+      "modrinthHash": "01880bf21699d2286ca83543e743a899116af132"
+    },
+    {
+      "jarName": "integrated_inventory_pets-neoforge-1.21.1-1.2.0.jar",
+      "modId": "integrated_inventory_pets",
+      "name": "Integrated Inventory Pets",
+      "version": "1.2.0",
+      "mixinConfigs": [
+        "integrated_inventory_pets.weather2.mixins.json",
+        "integrated_inventory_pets.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1769676429,
+      "modrinthHash": "e3a6c4d201ea5ab47c5fe1c970cc14433087ea16"
+    },
+    {
+      "jarName": "integrated_superheroes-neoforge-1.4.7-1.21.1.jar",
+      "modId": "integrated_superheroes",
+      "name": "Integrated Superheroes",
+      "version": "1.4.7+1.21.1",
+      "mixinConfigs": [
+        "integrated_superheroes.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 535025728,
+      "modrinthHash": "7f7781c76f0b83b60d09f5c5a1a422e11c4d41cb"
+    },
+    {
+      "jarName": "inventoryessentials-neoforge-1.21.1-21.1.20.jar",
+      "modId": "inventoryessentials",
+      "name": "Inventory Essentials",
+      "version": "21.1.20",
+      "mixinConfigs": [
+        "inventoryessentials.mixins.json",
+        "inventoryessentials.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 419162123,
+      "modrinthHash": "7a3d6c52ae45491581a97bf09053cd0bd14d4a82"
+    },
+    {
+      "jarName": "inventorypets-2.2.9.jar",
+      "modId": "inventorypets",
+      "name": "Inventory Pets",
+      "version": "2.2.9",
+      "mixinConfigs": [
+        "inventorypets.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 993301223,
+      "modrinthHash": "d84742d55270f37e8e5ac51aefdaba30872b5e6c"
+    },
+    {
+      "jarName": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+      "modId": "iris",
+      "name": "Iris",
+      "version": "1.8.14-beta.1+mc1.21.1",
+      "mixinConfigs": [
+        "mixins.iris.compat.sodium.json",
+        "mixins.iris.forge.json",
+        "iris-batched-entity-rendering.mixins.json",
+        "mixins.iris.devenvironment.json",
+        "mixins.iris.fixes.maxfpscrash.json",
+        "mixins.iris.json",
+        "mixins.iris.fantastic.json",
+        "mixins.iris.integrationtest.json",
+        "mixins.iris.vertexformat.json",
+        "mixins.iris.bettermipmaps.json",
+        "mixins.iris.compat.dh.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-api-base-0.4.42+d1308ded19.jar",
+          "modId": "fabric_api_base",
+          "name": "Forgified Fabric API Base",
+          "version": "0.4.42+d1308ded19",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar",
+          "modId": "fabric_block_view_api_v2",
+          "name": "Forgified Fabric BlockView API (v2)",
+          "version": "1.0.10+9afaaf8c19",
+          "mixinConfigs": [
+            "fabric-block-view-api-v2.client.mixins.json",
+            "fabric-block-view-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "fabric-renderer-api-v1-3.4.0+acb05a3919.jar",
+          "modId": "fabric_renderer_api_v1",
+          "name": "Forgified Fabric Renderer API (v1)",
+          "version": "3.4.0+acb05a3919",
+          "mixinConfigs": [
+            "fabric-renderer-api-v1.debughud.mixins.json",
+            "fabric-renderer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar",
+          "modId": "fabric_rendering_data_attachment_v1",
+          "name": "Forgified Fabric Rendering Data Attachment (v1)",
+          "version": "0.3.48+73761d2e19",
+          "mixinConfigs": [
+            "fabric-rendering-data-attachment-v1.client.mixins.json",
+            "fabric-rendering-data-attachment-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "glsl-transformer-3.0.0-pre3.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "jcpp-1.4.14.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1155826160,
+      "modrinthHash": "1bd129cf7bce65d6b1c0543045f0620c98a0f885"
+    },
+    {
+      "jarName": "ironchest-1.21-neoforge-16.0.7.jar",
+      "modId": "ironchest",
+      "name": "Iron Chests",
+      "version": "1.21-neoforge-16.0.7",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 988191719,
+      "modrinthHash": "7064b4ea349f37d95a6448c3179dc0a2cad0c162"
+    },
+    {
+      "jarName": "Jade-1.21.1-NeoForge-15.10.6.jar",
+      "modId": "jade",
+      "name": "Jade",
+      "version": "15.10.6+neoforge",
+      "mixinConfigs": [
+        "jade.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2677633875,
+      "modrinthHash": "88ee316e68900080b017f60c12162e2731924cf8"
+    },
+    {
+      "jarName": "Jadens-Nether-Expansion-2.4.1.jar",
+      "modId": "netherexp",
+      "name": "Jaden\u0027s Nether Expansion",
+      "version": "2.4.1",
+      "mixinConfigs": [
+        "netherexp.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "biolith-neoforge-3.0.10.jar",
+          "modId": "biolith",
+          "name": "Biolith",
+          "version": "3.0.10",
+          "mixinConfigs": [
+            "biolith.mixins.json",
+            "biolith.neoforge.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 934935268,
+      "modrinthHash": "ccbf6bce83cb9c73c3160a5395fb898132205117"
+    },
+    {
+      "jarName": "jeed-1.21-2.3.6-neoforge.jar",
+      "modId": "jeed",
+      "name": "Just Enough Effects Descriptions",
+      "version": "1.21-2.3.6",
+      "mixinConfigs": [
+        "jeed.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3542268103,
+      "modrinthHash": "a5a6e195cc71db8ebf8c5f29deef35e050edff88"
+    },
+    {
+      "jarName": "jei-1.21.1-neoforge-19.76.1.484.jar",
+      "modId": "jei",
+      "name": "Just Enough Items",
+      "version": "19.76.1.484",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1689620462,
+      "modrinthHash": "fddcd847175d82282d6f406c9efa3ff1a95b71de"
+    },
+    {
+      "jarName": "jupiter-2.3.7-1.21.1-neoforge.jar",
+      "modId": "jupiter",
+      "name": "Jupiter",
+      "version": "2.3.7",
+      "mixinConfigs": [
+        "jupiter.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1237137279,
+      "modrinthHash": "569fb484ea5c8e8d690945ad4cd132131a719751"
+    },
+    {
+      "jarName": "justenoughthreads-0.14.10-1.21.1.jar",
+      "modId": "justenoughthreads",
+      "name": "Just Enough Threads",
+      "version": "0.14.10",
+      "mixinConfigs": [
+        "justenoughthreads.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1318388482,
+      "modrinthHash": "b4fed3bed4ccf4c06329ea044fef70a141fedf36"
+    },
+    {
+      "jarName": "kotlinforforge-5.13.0-all.jar",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "thedarkcolour.kffmod-5.13.0.jar",
+          "modId": "kotlinforforge",
+          "name": "Kotlin For Forge",
+          "version": "5.13.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "thedarkcolour.kfflang-5.13.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlin-stdlib-2.4.21.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlinx-serialization-json-jvm-1.13.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlin-reflect-2.4.21.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlin-stdlib-jdk7-2.4.21.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlinx-serialization-core-jvm-1.13.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlinx-coroutines-jdk8-1.11.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlinx-coroutines-core-jvm-1.11.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "kotlin-stdlib-jdk8-2.4.21.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "thedarkcolour.kfflib-5.13.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 2163251858,
+      "modrinthHash": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237"
+    },
+    {
+      "jarName": "kubejs-neoforge-2101.7.2-build.381.jar",
+      "modId": "kubejs",
+      "name": "KubeJS",
+      "version": "2101.7.2-build.381",
+      "mixinConfigs": [
+        "kubejs.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "animated-gif-lib-for-java-animated-gif-lib-1.7.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "better-advanced-tooltips-2101.1.0-build.1.jar",
+          "modId": "betteradvancedtooltips",
+          "name": "Better Advanced Tooltips",
+          "version": "2101.1.0-build.1",
+          "mixinConfigs": [
+            "betteradvancedtooltips.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "tiny-java-server-1.0.0-build.33.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1938562348,
+      "modrinthHash": "c795402c73988ed0c03ce61767f9606aa1d606d8"
+    },
+    {
+      "jarName": "kubejs_oritech-neoforge-1.21.1-0.4.6.jar",
+      "modId": "kubejs_oritech",
+      "name": "KubeJS Oritech",
+      "version": "1.21.1-0.4.6",
+      "mixinConfigs": [
+        "kubejs_oritech.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2907558139,
+      "modrinthHash": "5b518ea975c400e50ae8c2a844608773c91f6139"
+    },
+    {
+      "jarName": "lambdynamiclights-4.8.12-1.21.1.jar",
+      "modId": "lambdynlights",
+      "name": "LambDynamicLights",
+      "version": "4.8.12+1.21.1",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "lambdynamiclights-4.8.12+1.21.1-neoforge.jar",
+          "modId": "lambdynlights_runtime",
+          "name": "LambDynamicLights (Runtime)",
+          "version": "4.8.12+1.21.1",
+          "mixinConfigs": [
+            "lambdynlights.mixins.json",
+            "lambdynlights.lightsource.mixins.json"
+          ],
+          "jarJarMods": [
+            {
+              "jarName": "yumi-mc-foundation-1.0.0-beta.1+1.21.1-mojmap.jar",
+              "modId": "yumi_mc_core",
+              "name": "Yumi Minecraft Libraries: Foundation",
+              "version": "1.0.0-beta.1+1.21.1",
+              "mixinConfigs": [
+                "yumi_mc_core.mixins.json",
+                "yumi_mc_core.neoforge.mixins.json"
+              ],
+              "jarJarMods": [
+                {
+                  "jarName": "yumi-commons-collections-1.0.0.jar",
+                  "modId": "yumi_commons_collections",
+                  "name": "Yumi Commons: Collections",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-core-1.0.0.jar",
+                  "modId": "yumi_commons_core",
+                  "name": "Yumi Commons: Core",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-event-1.0.0.jar",
+                  "modId": "yumi_commons_event",
+                  "name": "Yumi Commons: Event",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                }
+              ],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "spruceui-6.2.5+1.21.1-mojmap.jar",
+              "modId": "spruceui",
+              "name": "SpruceUI",
+              "version": "6.2.5+1.21.1",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "pridelib-1.2.4+1.21.1-mojmap.jar",
+              "modId": "pride",
+              "name": "Pride Lib",
+              "version": "1.2.4+1.21.1",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "lambdynamiclights-api-4.8.12+1.21.1-mojmap.jar",
+              "modId": "lambdynlights_api",
+              "name": "LambDynamicLights (API)",
+              "version": "4.8.12+1.21.1",
+              "mixinConfigs": [],
+              "jarJarMods": [
+                {
+                  "jarName": "yumi-commons-collections-1.0.0.jar",
+                  "modId": "yumi_commons_collections",
+                  "name": "Yumi Commons: Collections",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-core-1.0.0.jar",
+                  "modId": "yumi_commons_core",
+                  "name": "Yumi Commons: Core",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-event-1.0.0.jar",
+                  "modId": "yumi_commons_event",
+                  "name": "Yumi Commons: Event",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                }
+              ],
+              "pathFromJarJar": "/META-INF/jars/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "lambdynamiclights-4.8.12+1.21.1.jar",
+          "modId": "lambdynlights_runtime",
+          "name": "LambDynamicLights (Runtime)",
+          "version": "4.8.12+1.21.1",
+          "mixinConfigs": [
+            "lambdynlights.mixins.json",
+            "lambdynlights.lightsource.mixins.json"
+          ],
+          "jarJarMods": [
+            {
+              "jarName": "lambdynamiclights-api-4.8.12+1.21.1.jar",
+              "modId": "lambdynlights_api",
+              "name": "LambDynamicLights (API)",
+              "version": "4.8.12+1.21.1",
+              "mixinConfigs": [],
+              "jarJarMods": [
+                {
+                  "jarName": "yumi-commons-collections-1.0.0.jar",
+                  "modId": "yumi_commons_collections",
+                  "name": "Yumi Commons: Collections",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-core-1.0.0.jar",
+                  "modId": "yumi_commons_core",
+                  "name": "Yumi Commons: Core",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-event-1.0.0.jar",
+                  "modId": "yumi_commons_event",
+                  "name": "Yumi Commons: Event",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                }
+              ],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "pridelib-1.2.4+1.21.1.jar",
+              "modId": "pride",
+              "name": "Pride Lib",
+              "version": "1.2.4+1.21.1",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "spruceui-6.2.5+1.21.1.jar",
+              "modId": "spruceui",
+              "name": "SpruceUI",
+              "version": "6.2.5+1.21.1",
+              "mixinConfigs": [
+                "spruceui.mixins.json"
+              ],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jars/"
+            },
+            {
+              "jarName": "yumi-mc-foundation-1.0.0-beta.1+1.21.1.jar",
+              "modId": "yumi_mc_core",
+              "name": "Yumi Minecraft Libraries: Foundation",
+              "version": "1.0.0-beta.1+1.21.1",
+              "mixinConfigs": [
+                "yumi_mc_core.mixins.json",
+                "yumi_mc_core.neoforge.mixins.json"
+              ],
+              "jarJarMods": [
+                {
+                  "jarName": "yumi-commons-event-1.0.0.jar",
+                  "modId": "yumi_commons_event",
+                  "name": "Yumi Commons: Event",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-core-1.0.0.jar",
+                  "modId": "yumi_commons_core",
+                  "name": "Yumi Commons: Core",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                },
+                {
+                  "jarName": "yumi-commons-collections-1.0.0.jar",
+                  "modId": "yumi_commons_collections",
+                  "name": "Yumi Commons: Collections",
+                  "version": "1.0.0",
+                  "mixinConfigs": [],
+                  "jarJarMods": [],
+                  "pathFromJarJar": "/META-INF/jars/"
+                }
+              ],
+              "pathFromJarJar": "/META-INF/jars/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3108266790,
+      "modrinthHash": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3"
+    },
+    {
+      "jarName": "lithium-neoforge-0.15.4+mc1.21.1.jar",
+      "modId": "lithium",
+      "name": "Lithium",
+      "version": "0.15.4+mc1.21.1",
+      "mixinConfigs": [
+        "lithium.mixins.json",
+        "lithium-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 557102447,
+      "modrinthHash": "97212e45c963730bbfc7c44780df99317814c21b"
+    },
+    {
+      "jarName": "lithostitched-1.8.1-neoforge-21.1.jar",
+      "modId": "lithostitched",
+      "name": "Lithostitched",
+      "version": "1.8.1",
+      "mixinConfigs": [
+        "lithostitched.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "apollib-1.2.0-neoforge-21.1.jar",
+          "modId": "apollib",
+          "name": "Apollib",
+          "version": "1.2.0",
+          "mixinConfigs": [],
+          "jarJarMods": [
+            {
+              "jarName": "json5-java-3.0.0.jar",
+              "mixinConfigs": [],
+              "jarJarMods": [],
+              "pathFromJarJar": "/META-INF/jarjar/"
+            }
+          ],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1833100066,
+      "modrinthHash": "88cdded5b617e19b4d2676948b5550699de23578"
+    },
+    {
+      "jarName": "lodestone-1.21.1-1.8.2.jar",
+      "modId": "lodestone",
+      "name": "Lodestone",
+      "version": "1.8.2",
+      "mixinConfigs": [
+        "lodestone.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2407022906,
+      "modrinthHash": "d1f7c638fac5192e01b1873f27e694a3c262ad11"
+    },
+    {
+      "jarName": "lootr-neoforge-1.21.1-1.11.38.127.jar",
+      "modId": "lootr",
+      "name": "Lootr",
+      "version": "1.21.1-1.11.38.127",
+      "mixinConfigs": [
+        "lootr-neoforge.mixins.json",
+        "lootr-neoforge-digsite_workshop.mixins.json",
+        "lootr-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1432197188,
+      "modrinthHash": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58"
+    },
+    {
+      "jarName": "lucky_block-neoforge-0.1.4+1.21.1.jar",
+      "modId": "lucky",
+      "name": "Lucky Block",
+      "version": "0.1.4+1.21.1",
+      "mixinConfigs": [
+        "lucky.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1794197079,
+      "modrinthHash": "d2f0e0122a15963dc82c03d40bcb385d89b64218"
+    },
+    {
+      "jarName": "malisisdoorsreborn-neoforge-1.21.1-1.0.20.jar",
+      "modId": "malisisdoorsreborn",
+      "name": "Malisis Doors (Reborn)",
+      "version": "1.0.20",
+      "mixinConfigs": [
+        "mixins.malisisdoorsreborn.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3275890376,
+      "modrinthHash": "304606a421233e035d6ffea99b351e837d7e8afa"
+    },
+    {
+      "jarName": "marvel-2.1.0-pre6-1.21.1-neoforge.jar",
+      "modId": "marvel",
+      "name": "Marvel Superheroes",
+      "version": "2.1.0-pre6",
+      "mixinConfigs": [
+        "marvel_integrations.mixins.json",
+        "marvel.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3014587264,
+      "modrinthHash": "6badd2aaa8d362410de0cbe339505001de55a656"
+    },
+    {
+      "jarName": "marvellegacy-1.1.1-alpha.jar",
+      "modId": "marvellegacy",
+      "name": "Marvel Legacy",
+      "version": "1.1.1-alpha",
+      "mixinConfigs": [
+        "marvellegacy.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "sable-companion-common-1.21.1-1.6.0.jar",
+          "modId": "sablecompanion",
+          "name": "Sable Companion",
+          "version": "1.6.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 3412492366,
+      "modrinthHash": "2b176a99e5c8d94381edf3e748ea5e9f61cde3cd"
+    },
+    {
+      "jarName": "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "mixinConfigs": [],
+      "jarJarMods": [
+        {
+          "jarName": "mezz_config-1.21.1-neoforge-0.7.3.jar",
+          "modId": "mezz_config",
+          "name": "MezzConfig",
+          "version": "0.7.3",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 683442529,
+      "modrinthHash": "8ea0f578e4554ac5283ad33accfe0eb145a4e910"
+    },
+    {
+      "jarName": "mffs-5.4.44.jar",
+      "modId": "mffs",
+      "name": "Modular Force Field System",
+      "version": "5.4.44",
+      "mixinConfigs": [
+        "mffs.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "streamex-0.8.4.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1682611843,
+      "modrinthHash": "b53874c0a6c4454ebd9ede32c8a27d2d42924f93"
+    },
+    {
+      "jarName": "miners_dream-neoforge-1.21.1-1.0.1.jar",
+      "modId": "miners_dream",
+      "name": "Miner\u0027s Dream",
+      "version": "1.0.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2009063071,
+      "modrinthHash": "ccc5b406f7c16eb63f568c49435316f26ef93430"
+    },
+    {
+      "jarName": "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+      "modId": "modernfix",
+      "name": "ModernFix",
+      "version": "5.28.0+mc1.21.1",
+      "mixinConfigs": [
+        "modernfix-modernfix.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4045512208,
+      "modrinthHash": "394ceee6751bb4139972337828d6b2fb61272a85"
+    },
+    {
+      "jarName": "modonomicon-1.21.1-neoforge-1.123.3.jar",
+      "modId": "modonomicon",
+      "name": "Modonomicon",
+      "version": "1.123.3",
+      "mixinConfigs": [
+        "modonomicon.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "commonmark-0.33.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "commonmark-ext-gfm-strikethrough-0.33.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "commonmark-ext-ins-0.33.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 2538663424,
+      "modrinthHash": "20b6a603f7cb23f81189bee63786220191851a99"
+    },
+    {
+      "jarName": "moonlight-1.21.1-3.9.3-neoforge.jar",
+      "modId": "moonlight",
+      "name": "Moonlight Lib",
+      "version": "1.21.1-3.9.3",
+      "mixinConfigs": [
+        "moonlight.mixins.json",
+        "moonlight-common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "codecui-neoforge-1.21.1-1.4.13.jar",
+          "modId": "codecui",
+          "name": "CodecUI",
+          "version": "1.21.1-1.4.13",
+          "mixinConfigs": [
+            "codecui.mixins.json",
+            "codecui-codec.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "sable-companion-common-1.21.1-1.6.0.jar",
+          "modId": "sablecompanion",
+          "name": "Sable Companion",
+          "version": "1.6.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 3198670760,
+      "modrinthHash": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244"
+    },
+    {
+      "jarName": "morejs-neoforge-1.21.1-0.16.0.jar",
+      "modId": "morejs",
+      "name": "MoreJS",
+      "version": "1.21.1-0.16.0",
+      "mixinConfigs": [
+        "morejs.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3732970515,
+      "modrinthHash": "7e8aea4f03b18076cab5555f6d30e35ff919b342"
+    },
+    {
+      "jarName": "morph-neoforge-1.21.1-1.3.13.jar",
+      "modId": "morph",
+      "name": "Morph",
+      "version": "1.3.13",
+      "mixinConfigs": [
+        "morph-neoforge.mixins.json",
+        "morph-bettercombat.mixins.json",
+        "morph-compat.mixins.json",
+        "morph.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1113938582,
+      "modrinthHash": "07ff137b3fe6bd24a3e0a58fbea60f3b68c2ada3"
+    },
+    {
+      "jarName": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+      "modId": "mousetweaks",
+      "name": "Mouse Tweaks",
+      "version": "2.26.1",
+      "mixinConfigs": [
+        "mousetweaks-fabric.mixins.json",
+        "mousetweaks.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 845432825,
+      "modrinthHash": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc"
+    },
+    {
+      "jarName": "MTS-Official-Pack-1.21.1-V30.jar",
+      "modId": "mtsofficialpack",
+      "name": "Immersive Vehicles (MTS/IV) - Official Content Pack",
+      "version": "30",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2131316436,
+      "modrinthHash": "076f89000cdf4faac1d4b291f7723e8405ee986e"
+    },
+    {
+      "jarName": "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+      "modId": "mutantmonsters",
+      "name": "Mutant Monsters",
+      "version": "21.1.1",
+      "mixinConfigs": [
+        "mutantmonsters.common.mixins.json",
+        "mutantmonsters.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2173260079,
+      "modrinthHash": "c9981cf323d5e0fd49387ad20dafec1f58b2c88d"
+    },
+    {
+      "jarName": "natures_spirit-2.3.2-1.21.1.jar",
+      "modId": "natures_spirit",
+      "name": "Nature\u0027s Spirit",
+      "version": "2.3.2-1.21.1",
+      "mixinConfigs": [
+        "natures_spirit.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2523556407,
+      "modrinthHash": "df178fbd03d204a69f355f9b613dd4f18639ec78"
+    },
+    {
+      "jarName": "NeoSync-1.21.1-1.7.8.jar",
+      "modId": "neosync",
+      "name": "NeoSync",
+      "version": "1.21.1-1.7.8",
+      "mixinConfigs": [
+        "neosync.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3343053278,
+      "modrinthHash": "ea6cdae4bb9efad41fad4e2c2d2164d7f98e3fcc"
+    },
+    {
+      "jarName": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+      "modId": "notenoughanimations",
+      "name": "NotEnoughAnimations",
+      "version": "1.12.8",
+      "mixinConfigs": [
+        "notenoughanimations.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "TRansition-1.0.29-1.21.1-neoforge-SNAPSHOT.jar",
+          "modId": "transition",
+          "name": "TRansition",
+          "version": "1.0.29",
+          "mixinConfigs": [
+            "transition.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "TRender-1.0.18-1.21.1-neoforge-SNAPSHOT.jar",
+          "modId": "trender",
+          "name": "TRender",
+          "version": "1.0.18",
+          "mixinConfigs": [
+            "trender.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 122074608,
+      "modrinthHash": "b361827eaa73bb3224f7e468204366cc89cc6428"
+    },
+    {
+      "jarName": "OAmP-1.21.1-V4.jar",
+      "modId": "oamp",
+      "name": "Immersive Vehicles (MTS/IV) - Official Automobile Pack",
+      "version": "4",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1489865942,
+      "modrinthHash": "d9fb17410f527462900eb65c9c16eddfe5ac8799"
+    },
+    {
+      "jarName": "Opposing-Force-1.21.1-3.0.0-beta9-hotfix.jar",
+      "modId": "opposing_force",
+      "name": "Opposing Force",
+      "version": "3.0.0-beta9-hotfix",
+      "mixinConfigs": [
+        "opposing_force.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1561178614,
+      "modrinthHash": "01632ffb17e7da2184718f54bef8f44c758a5316"
+    },
+    {
+      "jarName": "orbital_railgun-1.2.0+mc1.21.1.jar",
+      "modId": "orbital_railgun",
+      "name": "Orbital Railgun: Renewed",
+      "version": "1.2.0+mc1.21.1",
+      "mixinConfigs": [
+        "orbital_railgun.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 767595738,
+      "modrinthHash": "a7d4212180050c532100a0cf5ec26b7cab273ec2"
+    },
+    {
+      "jarName": "oritech-neoforge-1.21.1-1.2.14.jar",
+      "modId": "oritech",
+      "name": "Oritech",
+      "version": "1.2.14",
+      "mixinConfigs": [
+        "oritech_forge.mixins.json",
+        "oritech.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "GrandPower-3.0.2.jar",
+          "modId": "grandpower",
+          "name": "Grand Power",
+          "version": "3.0.2",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 4055620708,
+      "modrinthHash": "f597244b7bfe23820f4b2ed9efc50fe3c32921eb"
+    },
+    {
+      "jarName": "OverflowingBars-v21.1.1-1.21.1-NeoForge.jar",
+      "modId": "overflowingbars",
+      "name": "Overflowing Bars",
+      "version": "21.1.1",
+      "mixinConfigs": [
+        "overflowingbars.common.mixins.json",
+        "overflowingbars.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2850836309,
+      "modrinthHash": "a9dea4b9ef893fc955512ff2dee75c9c82e09a52"
+    },
+    {
+      "jarName": "pac-1.0.2-neoforge-1.21.1.jar",
+      "modId": "pac",
+      "name": "PAC",
+      "version": "1.0.1",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 4047118395,
+      "modrinthHash": "81cfc8052d1cb03febeaeada1d06cd728ea4f9b6"
+    },
+    {
+      "jarName": "Pastel-1.1.5.5.jar",
+      "modId": "pastel",
+      "name": "Pastel",
+      "version": "1.1.5.5",
+      "mixinConfigs": [
+        "pastel.mixins.json",
+        "pastel.client.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "additionalentityattributes-2.0.0+1.21.1-neoforge.jar",
+          "modId": "additionalentityattributes",
+          "name": "Additional Entity Attributes",
+          "version": "2.0.0+1.21.1",
+          "mixinConfigs": [
+            "additionalentityattributes.mixins.json",
+            "additionalentityattributes.neoforge.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "jgrapht-core-1.5.2.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "jheaps-0.14.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "apfloat-1.10.1.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3556225684,
+      "modrinthHash": "53a582520b78aebd56c9be1fd041472047dca3d3"
+    },
+    {
+      "jarName": "pet_project-neoforge-1.21.1-1.0.0-1.21.1.jar",
+      "modId": "pet_project",
+      "name": "Pet Project",
+      "version": "1.0.0+1.21.1",
+      "mixinConfigs": [
+        "pet_project.knockout.mixins.json",
+        "pet_project.power.mixins.json",
+        "pet_project.roster.mixins.json",
+        "pet_project.modes.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 999974076,
+      "modrinthHash": "740d74ce5b2aeca171f9ef95a38ac28dee69def5"
+    },
+    {
+      "jarName": "phobiafilter-neoforge-1.0.0-1.21.1.jar",
+      "modId": "phobiafilter",
+      "name": "Phobia Filter",
+      "version": "1.0.0+1.21.1",
+      "mixinConfigs": [
+        "phobiafilter.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2563319544,
+      "modrinthHash": "87a6406eab00f9e4a4c0d2b92f962cc73f1ebf20"
+    },
+    {
+      "jarName": "Placebo-1.21.1-9.9.4.jar",
+      "modId": "placebo",
+      "name": "Placebo",
+      "version": "9.9.4",
+      "mixinConfigs": [
+        "placebo.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3528719163,
+      "modrinthHash": "007d52a42020a331d5272495f6d676e0ad1a2c13"
+    },
+    {
+      "jarName": "Platform-neoforge-1.21.1-1.4.2.jar",
+      "modId": "platform",
+      "name": "Platform",
+      "version": "1.4.2",
+      "mixinConfigs": [
+        "platform.mixins.json",
+        "platform-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1303425455,
+      "modrinthHash": "38947983b65b08bffdcbbc347949a7bc5c6426e1"
+    },
+    {
+      "jarName": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+      "modId": "playeranimator",
+      "name": "Player Animator",
+      "version": "2.0.4+1.21.1",
+      "mixinConfigs": [
+        "playerAnimator-common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 533269171,
+      "modrinthHash": "05be8ddcc78532b9a5520c718edc6c971cd0057c"
+    },
+    {
+      "jarName": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+      "modId": "puzzleslib",
+      "name": "Puzzles Lib",
+      "version": "21.1.66",
+      "mixinConfigs": [
+        "puzzleslib.common.mixins.json",
+        "puzzleslib.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3931789888,
+      "modrinthHash": "fd584167f1277aef5411a98a22390c65cabe6e07"
+    },
+    {
+      "jarName": "randomium-1.21-1.33.4-neoforge.jar",
+      "modId": "randomium",
+      "name": "Randomium",
+      "version": "1.21-1.33.4",
+      "mixinConfigs": [
+        "randomium-common.mixins.json",
+        "randomium.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3322566884,
+      "modrinthHash": "500d2085153706e84739d8b929e4a4240555709f"
+    },
+    {
+      "jarName": "refinedstorage-jei-integration-neoforge-1.0.0.jar",
+      "modId": "refinedstorage_jei_integration",
+      "name": "Refined Storage - JEI Integration",
+      "version": "1.0.0",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3819701406,
+      "modrinthHash": "c9c7f27cd0a7d33eefd56edfad2a033898af9e3d"
+    },
+    {
+      "jarName": "refinedstorage-neoforge-2.0.9.jar",
+      "modId": "refinedstorage",
+      "name": "Refined Storage",
+      "version": "2.0.9",
+      "mixinConfigs": [
+        "refinedstorage.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 655162662,
+      "modrinthHash": "bf05b983968e75b5466a270c68d1fdc7ba2a5e77"
+    },
+    {
+      "jarName": "refinedstorage-quartz-arsenal-neoforge-1.0.8.jar",
+      "modId": "refinedstorage_quartz_arsenal",
+      "name": "Refined Storage - Quartz Arsenal",
+      "version": "1.0.8",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1395364683,
+      "modrinthHash": "9cef673570c599ef6ab37934285e79f93e8640c4"
+    },
+    {
+      "jarName": "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+      "modId": "refurbished_furniture",
+      "name": "MrCrayfish\u0027s Furniture Mod: Refurbished",
+      "version": "1.0.22",
+      "mixinConfigs": [
+        "refurbished_furniture.common.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2252929595,
+      "modrinthHash": "6c209e6b755ff26218efd55aedf2dea49183d29b"
+    },
+    {
+      "jarName": "reliable_recipes-3.9.1-1.21.1-neoforge.jar",
+      "modId": "reliable_recipes",
+      "name": "Reliable Recipes",
+      "version": "3.9.1+1.21.1",
+      "mixinConfigs": [
+        "reliable_recipes.mixins.json",
+        "reliable_recipes.neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "mixinconstraints-1.1.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 945072023,
+      "modrinthHash": "b91bc278a7ca1a195079bda48d5a983edbae9dc0"
+    },
+    {
+      "jarName": "reliable_remover-3.10.1-1.21.1-neoforge.jar",
+      "modId": "reliable_remover",
+      "name": "Reliable Remover",
+      "version": "3.10.1+1.21.1",
+      "mixinConfigs": [
+        "reliable_remover.neoforge.mixins.json",
+        "reliable_remover.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "mixinconstraints-1.1.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 759530812,
+      "modrinthHash": "0b0ea4e318f156a4009d9460e7fdfbf34e3222d5"
+    },
+    {
+      "jarName": "reliable_replacer-1.9.1-1.21.1-neoforge.jar",
+      "modId": "reliable_replacer",
+      "name": "Reliable Replacer",
+      "version": "1.9.1+1.21.1",
+      "mixinConfigs": [
+        "reliable_replacer.mixins.json",
+        "reliable_replacer.neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "mixinconstraints-1.1.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 4062204428,
+      "modrinthHash": "274aa3e074d435db20396be1e865236db220e551"
+    },
+    {
+      "jarName": "Replication-1.21.1-1.2.8.jar",
+      "modId": "replication",
+      "name": "Replication",
+      "version": "1.21.1-1.2.8",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2519311835,
+      "modrinthHash": "59232e7ac1e970ee59acfcfe293e43d9e4dbbd98"
+    },
+    {
+      "jarName": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+      "modId": "resourcefulconfig",
+      "name": "Resourcefulconfig",
+      "version": "3.0.11",
+      "mixinConfigs": [
+        "resourcefulconfig.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2675167766,
+      "modrinthHash": "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031"
+    },
+    {
+      "jarName": "resourcefullib-neoforge-1.21-3.0.12.jar",
+      "modId": "resourcefullib",
+      "name": "Resourceful Lib",
+      "version": "3.0.12",
+      "mixinConfigs": [
+        "resourcefullib.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "bytecodecs-1.1.2.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        },
+        {
+          "jarName": "yabn-1.0.3.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 539815838,
+      "modrinthHash": "24389c8e48ff0e8594e4686b750c494c66a5f8df"
+    },
+    {
+      "jarName": "retrodamageindicators-1.21.1-1.0.3.jar",
+      "modId": "retrodamageindicators",
+      "name": "ReRetro Damage Indicators",
+      "version": "1.0.3",
+      "mixinConfigs": [
+        "retrodamageindicators.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 734597510,
+      "modrinthHash": "ed7c24a89a708a4a04545d0eb105ac77b376d060"
+    },
+    {
+      "jarName": "rhino-2101.2.7-build.85.jar",
+      "modId": "rhino",
+      "name": "Rhino",
+      "version": "2101.2.7-build.85",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 2915791629,
+      "modrinthHash": "370598a1d2321c8a705ce539eb970375f20150c3"
+    },
+    {
+      "jarName": "ScalableLux-0.1.0.1+neoforge.1cb1e91-all.jar",
+      "modId": "scalablelux",
+      "name": "ScalableLux",
+      "version": "0.1.0.1+neoforge.1cb1e91",
+      "mixinConfigs": [
+        "scalablelux.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1583058731,
+      "modrinthHash": "d087823f3aec9e1ba5d8ec9b2888c35f95c06d4e"
+    },
+    {
+      "jarName": "ScorchedGuns-1.5.jar",
+      "modId": "scguns",
+      "name": "Scorched Guns",
+      "version": "1.5",
+      "mixinConfigs": [
+        "scguns.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2296179517,
+      "modrinthHash": "d9b2678b014c3ee4ad2599877dbb3e017675dd6b"
+    },
+    {
+      "jarName": "Sinew-1.21.1-1.5.0.jar",
+      "modId": "sinew",
+      "name": "Sinew",
+      "version": "1.5.0",
+      "mixinConfigs": [
+        "sinew.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1670491589,
+      "modrinthHash": "1fd83ef636339d5b3699a3a51826429ed24f48b2"
+    },
+    {
+      "jarName": "sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
+      "modId": "sizeable_foliage",
+      "name": "Sizeable Foliage",
+      "version": "1.4.0",
+      "mixinConfigs": [
+        "sizeable_foliage.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1514310214,
+      "modrinthHash": "31726f917fd25a99bd30d1bd7625aab65d42e58b"
+    },
+    {
+      "jarName": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+      "modId": "sodium",
+      "name": "Sodium",
+      "version": "0.8.15+mc1.21.1",
+      "mixinConfigs": [
+        "sodium-neoforge.mixins.json",
+        "sodium-common.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "fabric-api-base-0.4.42+d1308ded19.jar",
+          "modId": "fabric_api_base",
+          "name": "Forgified Fabric API Base",
+          "version": "0.4.42+d1308ded19",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "fabric-block-view-api-v2-1.0.10+9afaaf8c19.jar",
+          "modId": "fabric_block_view_api_v2",
+          "name": "Forgified Fabric BlockView API (v2)",
+          "version": "1.0.10+9afaaf8c19",
+          "mixinConfigs": [
+            "fabric-block-view-api-v2.client.mixins.json",
+            "fabric-block-view-api-v2.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "fabric-renderer-api-v1-3.4.1+9125b6dc19.jar",
+          "modId": "fabric_renderer_api_v1",
+          "name": "Forgified Fabric Renderer API (v1)",
+          "version": "3.4.1+9125b6dc19",
+          "mixinConfigs": [
+            "fabric-renderer-api-v1.debughud.mixins.json",
+            "fabric-renderer-api-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "fabric-rendering-data-attachment-v1-0.3.48+73761d2e19.jar",
+          "modId": "fabric_rendering_data_attachment_v1",
+          "name": "Forgified Fabric Rendering Data Attachment (v1)",
+          "version": "0.3.48+73761d2e19",
+          "mixinConfigs": [
+            "fabric-rendering-data-attachment-v1.client.mixins.json",
+            "fabric-rendering-data-attachment-v1.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "net.caffeinemc.sodium-neoforge-0.8.15+mc1.21.1-mod.jar",
+          "modId": "sodium",
+          "name": "Sodium",
+          "version": "0.8.15+mc1.21.1",
+          "mixinConfigs": [
+            "sodium-neoforge.mixins.json",
+            "sodium-common.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 4263970077,
+      "modrinthHash": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+    },
+    {
+      "jarName": "spark-1.10.124-neoforge.jar",
+      "modId": "spark",
+      "name": "spark",
+      "version": "1.10.124",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3447435049,
+      "modrinthHash": "9430cc2ab64ff89d698be593769fb9f9ee4efae6"
+    },
+    {
+      "jarName": "Stellar.View-1.21.1-0.5.3-NeoForge.jar",
+      "modId": "stellarview",
+      "name": "Stellar View",
+      "version": "0.5.3",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 3340047692,
+      "modrinthHash": "261694bb91958c8f6b86fc04001d9c8b56d4348c"
+    },
+    {
+      "jarName": "stellarview_mixin_renderer-1.21.1-neoforge-2.1.1.jar",
+      "modId": "stellarview_mixin_renderer",
+      "name": "StellarView Mixin renderer",
+      "version": "2.1.1",
+      "mixinConfigs": [
+        "stellarview_mixin_renderer.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4167193999,
+      "modrinthHash": "de4cb6a0137068b1385ade58aa3a4ca77301f363"
+    },
+    {
+      "jarName": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+      "modId": "supplementaries",
+      "name": "Supplementaries",
+      "version": "1.21.1-4.1.4",
+      "mixinConfigs": [
+        "supplementaries-common.mixins.json",
+        "supplementaries.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "sable-companion-common-1.21.1-1.6.0.jar",
+          "modId": "sablecompanion",
+          "name": "Sable Companion",
+          "version": "1.6.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1674906966,
+      "modrinthHash": "61932662ec2d95634a7685543a58b2cc99125e11"
+    },
+    {
+      "jarName": "tempad-1.21.1-3.0.4-all.jar",
+      "modId": "tempad",
+      "name": "Tempad",
+      "version": "3.0.4",
+      "mixinConfigs": [
+        "META-INF/tempad.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "resourcefullibkt-neoforge-1.21-2.0.2.jar",
+          "modId": "resourcefullibkt",
+          "name": "Resourceful Lib Kotlin",
+          "version": "2.0.2",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "common-storage-lib-data-neoforge-1.21.1-0.0.7.jar",
+          "modId": "common_storage_lib_data",
+          "name": "Common Storage Lib: Data",
+          "version": "0.0.7",
+          "mixinConfigs": [
+            "common_storage_lib_data.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "olympus-neoforge-1.21-1.0.18.jar",
+          "modId": "olympus",
+          "name": "Olympus",
+          "version": "1.0.18",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 75398697,
+      "modrinthHash": "7a4d6837c6f7a4c9a8f4e7054952df25c148033e"
+    },
+    {
+      "jarName": "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+      "modId": "terrablender",
+      "name": "TerraBlender",
+      "version": "4.1.0.8",
+      "mixinConfigs": [
+        "terrablender_neoforge.mixins.json",
+        "terrablender.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4290330137,
+      "modrinthHash": "2016eed89eac0eb0510d2190c3b0b80bf4346191"
+    },
+    {
+      "jarName": "thematic-heroes-1.21.1-1.1.2.jar",
+      "modId": "thematic_heroes",
+      "name": "Thematic: Heroes",
+      "version": "1.1.2",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 1065429375,
+      "modrinthHash": "266d71fefb1cb066747e940b3e1098fe7deec698"
+    },
+    {
+      "jarName": "thematic-neoforge-1.21.1-1.7.2.jar",
+      "modId": "thematic",
+      "name": "Thematic",
+      "version": "1.7.2",
+      "mixinConfigs": [
+        "thematic-neoforge.mixins.json",
+        "thematic-mc121.mixins.json",
+        "thematic.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 78902222,
+      "modrinthHash": "86674f60ee6056848453917285f0bbea3d1cfc44"
+    },
+    {
+      "jarName": "timevortex-neoforge-1.3.12-beta-1.21.1.jar",
+      "modId": "timevortex",
+      "name": "The Time Vortex Mod",
+      "version": "1.3.12-beta+1.21.1",
+      "mixinConfigs": [
+        "timevortex.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2711822355,
+      "modrinthHash": "95789746ac37c53cc2a40e1bd572936a308a7d78"
+    },
+    {
+      "jarName": "titanium-1.21-4.0.56.jar",
+      "modId": "titanium",
+      "name": "Titanium",
+      "version": "4.0.56",
+      "mixinConfigs": [],
+      "jarJarMods": [],
+      "curseForgeHash": 4014978616,
+      "modrinthHash": "b7f6cb784d19ad35236b7aeba72b61d1fdab789e"
+    },
+    {
+      "jarName": "transmog-neoforge-1.6.0+1.21.1.jar",
+      "modId": "transmog",
+      "name": "Transmog",
+      "version": "1.6.0",
+      "mixinConfigs": [
+        "mixins.transmog.common.json",
+        "mixins.transmog.neoforge.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1235670440,
+      "modrinthHash": "fb37ae0a35e8bb9340e61007275121f02cf7a8bc"
+    },
+    {
+      "jarName": "travelersbackpack-neoforge-1.21.1-10.1.42.jar",
+      "modId": "travelersbackpack",
+      "name": "Traveler\u0027s Backpack",
+      "version": "10.1.42",
+      "mixinConfigs": [
+        "travelersbackpack.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 4269810206,
+      "modrinthHash": "a20421c6932beff5b1790621ce147be365b6bdbb"
+    },
+    {
+      "jarName": "uranus-2.4.1-bugfix-1.21.1-neoforge.jar",
+      "modId": "uranus",
+      "name": "Uranus",
+      "version": "2.4.1-bugfix",
+      "mixinConfigs": [
+        "uranus.mixins.json",
+        "uranus-neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "architectury-neoforge-13.0.8.jar",
+          "modId": "architectury",
+          "name": "Architectury",
+          "version": "13.0.8",
+          "mixinConfigs": [
+            "architectury.mixins.json",
+            "architectury-common.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jars/"
+        }
+      ],
+      "curseForgeHash": 3390854945,
+      "modrinthHash": "ccdb021d6eb0f0699a7113c814d3886eac458874"
+    },
+    {
+      "jarName": "VanillaBackport-neoforge-1.21.1-1.2.2.jar",
+      "modId": "vanillabackport",
+      "name": "VanillaBackport",
+      "version": "1.2.2",
+      "mixinConfigs": [
+        "vanillabackport.mixins.json",
+        "vanillabackport-neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 945660010,
+      "modrinthHash": "12871e5330f8b33df7740a975047fc9a584d0387"
+    },
+    {
+      "jarName": "viltrumitecore-1.12.4-neoforge-1.21.1.jar",
+      "modId": "viltrumitecore",
+      "name": "Viltrumite",
+      "version": "1.12.4",
+      "mixinConfigs": [
+        "viltrumitecore.client.mixins.json",
+        "viltrumitecore.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2549241662,
+      "modrinthHash": "18d6d7b1c0051d41e5238772474e73ee4225673b"
+    },
+    {
+      "jarName": "viltrumiteflight-1.6.10-neoforge-1.21.1.jar",
+      "modId": "viltrumiteflight",
+      "name": "ViltrumiteFlight",
+      "version": "1.6.10",
+      "mixinConfigs": [
+        "viltrumiteflight.client.mixins.json",
+        "viltrumiteflight.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 1279666611,
+      "modrinthHash": "f9aa3177fa153a5fc69e778bde33f3a046a465b5"
+    },
+    {
+      "jarName": "vista-1.21.1-6.0.4-neoforge.jar",
+      "modId": "vista",
+      "name": "Vista",
+      "version": "1.21.1-6.0.4",
+      "mixinConfigs": [
+        "vista-common.mixins.json",
+        "vista.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "sable-companion-common-1.21.1-1.6.0.jar",
+          "modId": "sablecompanion",
+          "name": "Sable Companion",
+          "version": "1.6.0",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1118718342,
+      "modrinthHash": "544bfbaf683ff5d202786fb76d61700c60dc56d0"
+    },
+    {
+      "jarName": "wan_ancient_beasts-neoforge_1.21.1_1.4.3.jar",
+      "modId": "wan_ancient_beasts",
+      "name": "Wan\u0027s Ancient Beasts",
+      "version": "1.4.3",
+      "mixinConfigs": [
+        "wan_ancient_beasts.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 3814891556,
+      "modrinthHash": "513dc3beffd4a7a99468245c8fd7d7927bbe6baf"
+    },
+    {
+      "jarName": "waystones-neoforge-1.21.1-21.1.48.jar",
+      "modId": "waystones",
+      "name": "Waystones",
+      "version": "21.1.48",
+      "mixinConfigs": [
+        "waystones.mixins.json",
+        "waystones.neoforge.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 43898189,
+      "modrinthHash": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919"
+    },
+    {
+      "jarName": "weather2-neoforge-1.21.0-2.8.7.jar",
+      "modId": "weather2",
+      "name": "Weather2",
+      "version": "1.21.0-2.8.7",
+      "mixinConfigs": [
+        "weather2.mixins.json"
+      ],
+      "jarJarMods": [],
+      "curseForgeHash": 2693716471,
+      "modrinthHash": "a091ee91c7f4644e3bf6811007bbf29d268d906a"
+    },
+    {
+      "jarName": "witchery-0.5.42-mc1.21.1.jar",
+      "modId": "witchery",
+      "name": "Witchery",
+      "version": "0.5.42+mc1.21.1",
+      "mixinConfigs": [
+        "witchery.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "sable-companion-common-1.21.1-1.4.2.jar",
+          "modId": "sablecompanion",
+          "name": "Sable Companion",
+          "version": "1.4.2",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 4168650661,
+      "modrinthHash": "bf83c2dc02b0f8e3ff404e36a8a84a45fb247e32"
+    },
+    {
+      "jarName": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+      "modId": "xaerominimap",
+      "name": "Xaero\u0027s Minimap",
+      "version": "26.6.0",
+      "mixinConfigs": [
+        "xaerohud.neoforge.mixins.json",
+        "xaerohud.mixins.json",
+        "xaerominimap.neoforge.mixins.json",
+        "xaerominimap.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "xaerolib-neoforge-1.21.1-1.7.3.jar",
+          "modId": "xaerolib",
+          "name": "XaeroLib",
+          "version": "1.7.3",
+          "mixinConfigs": [
+            "xaerolib.neoforge.mixins.json",
+            "xaerolib.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 638024693,
+      "modrinthHash": "551e8e2aa3498b506cc949a74606cdc0380e5e00"
+    },
+    {
+      "jarName": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+      "modId": "xaeroworldmap",
+      "name": "Xaero\u0027s World Map",
+      "version": "1.47.0",
+      "mixinConfigs": [
+        "xaeroworldmap.mixins.json",
+        "xaeroworldmap.neoforge.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "xaerolib-neoforge-1.21.1-1.7.3.jar",
+          "modId": "xaerolib",
+          "name": "XaeroLib",
+          "version": "1.7.3",
+          "mixinConfigs": [
+            "xaerolib.neoforge.mixins.json",
+            "xaerolib.mixins.json"
+          ],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 3642320361,
+      "modrinthHash": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f"
+    },
+    {
+      "jarName": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+      "modId": "yet_another_config_lib_v3",
+      "name": "YetAnotherConfigLib",
+      "version": "3.8.2+1.21.1-neoforge",
+      "mixinConfigs": [
+        "yacl.mixins.json",
+        "yacl-fabric.mixins.json"
+      ],
+      "jarJarMods": [
+        {
+          "jarName": "common-image-3.12.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "common-io-3.12.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "common-lang-3.12.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "gson-0.2.1.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "imageio-core-3.12.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "imageio-metadata-3.12.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "imageio-webp-3.12.0.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        },
+        {
+          "jarName": "json-0.2.1.jar",
+          "mixinConfigs": [],
+          "jarJarMods": [],
+          "pathFromJarJar": "/META-INF/jarjar/"
+        }
+      ],
+      "curseForgeHash": 1474701975,
+      "modrinthHash": "fe270c9f6e0a8142cf316944087f5109cef08bbb"
+    }
+  ]
+}

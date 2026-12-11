@@ -1,0 +1,13 @@
+name = "Phobia Filter | Arachnophobia"
+filename = "phobiafilter-neoforge-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "87a6406eab00f9e4a4c0d2b92f962cc73f1ebf20"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9822351
+project-id = 1831453

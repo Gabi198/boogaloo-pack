@@ -1,0 +1,13 @@
+{
+  "_comment": "Two small hooks: data/<ns>/status_effects/<id>.json. pose draws the holder lying flat (\"lying\": on its side, as a body falls dead; \"lying_back\": face up, as a sleeper) -- only how it looks, movement is the effect's other fields'. on_hurt runs when a living attacker strikes the holder (owner and source are the holder, hit is the attacker): here thorns, 4 back at whoever struck. Not re-entered while one on_hurt is still answering. You supply: a lang name, and a move that puts the effect on a body.",
+  "category": "beneficial",
+  "color": "#E05050",
+  "pose": "lying_back",
+  "on_hurt": [
+    {
+      "type": "thematic:damage",
+      "damage": 4,
+      "damage_type": "minecraft:thorns"
+    }
+  ]
+}

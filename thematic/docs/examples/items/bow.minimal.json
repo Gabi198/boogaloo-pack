@@ -1,0 +1,4 @@
+{
+  "_comment": "Bows always stack to 1 and draw arrows from the wearer's quiver ability.",
+  "type": "thematic:bow"
+}

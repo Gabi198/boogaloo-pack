@@ -1,0 +1,5 @@
+{
+  "_comment": "A marker effect with no behaviour of its own: data/<ns>/status_effects/<id>.json. It exists so another effect can name it (dread's resisted_by), and a script can put it on a body for a couple of seconds at a time. Same shape for a resistance marker (dread_ward); a marker the client must see (fog, lift) has to be a real effect, not a flag. You supply: a lang name, and the passive that keeps it on the wearer.",
+  "category": "beneficial",
+  "color": "#B7B7C8"
+}

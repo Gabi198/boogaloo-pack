@@ -1,0 +1,7 @@
+{
+  "_comment": "Goes in data/<ns>/items/<id>.json. A head item a move puts on someone: while worn it stuns (attack keys blocked) until swings wear it down.",
+  "type": "thematic:status_wearable",
+  "stun": true,
+  "max_damage": 20,
+  "model": "thematic:gold_lasso"
+}

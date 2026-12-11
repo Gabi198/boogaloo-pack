@@ -1,0 +1,5 @@
+{
+  "_comment": "Goes in data/<ns>/blocks/<id>.json. The least that works: a plain full block (thematic:solid; a .json file always names its type) that starts from stone's settings, with its item in Thematic's blocks tab. Ship its blockstate, block and item models, loot table (loot_tables/blocks/<id>.json) and name like any block's.",
+  "type": "thematic:solid",
+  "copy": "minecraft:stone"
+}

@@ -1,0 +1,10 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A storm-caller's great bolt: it flashes 6 to 10 times, each flash hitting whoever its owner may hit round it for 4 and holding them 2 seconds, with no clip played on a player it holds; drawn three times vanilla's size. Spawn it with summon, which hands it its owner (and may give its own damage and hold).",
+  "type": "thematic:strike",
+  "size": [6.0, 6.0],
+  "flashes": [6, 10],
+  "damage": 4,
+  "stun": 2,
+  "victim_animation": "",
+  "render": { "scale": 3.0 }
+}

@@ -1,0 +1,7 @@
+{
+  "_comment": "data/<ns>/recipes/<id>.json: a recipe for one of the machines. recipe_type picks the machine: thematic:alloy_smelting (2 inputs, fuelled), thematic:centrifuging (3 inputs) or thematic:plate_press (1 input). Inputs are vanilla ingredients and match in any order.",
+  "type": "thematic:machine_recipe",
+  "recipe_type": "thematic:plate_press",
+  "inputs": [{ "item": "minecraft:iron_ingot" }],
+  "result": { "item": "thematic:iron_plate" }
+}

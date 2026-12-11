@@ -1,0 +1,68 @@
+{
+  "_comment": "Goes in data/<ns>/entities/<id>.json. A squad flier in full: bring it in with thematic:summon (keepOne, tag \"my_squad_<n>\", options { slot: n }, shareDamageToOwner) and it flies in its owner's formation. formation is the list of patterns: the one whose owner flag is set (setFlag, usually from a console choice) wins, else the first with no flag. engage \"owner_targets\" picks nothing on its own: only what the owner hurt in the last engage_memory ticks, what hurt the owner or the squad, and stand-ins (\"any\", the default, also takes the nearest monster). kit lists the owner's suit moves it fires at its target. expend is what a console strike order makes of it: a homing charge that turns at most 24 degrees a tick toward its target while it stays within 64 blocks, and goes off on contact. A flier obeys grounding like a player: the grounded effect or a status effect with lift_cut brings it down or trims its climb, and a stun switches its AI off. A formation of your own is a script (formations/swarm_arc.js); the squad's pattern list is the built-in kinds. You supply: the model and texture, the kit moves (ids of moves on the owner's suit, here only `punch`), the summon move and a console or setFlag that sets the my_squad_escort / my_squad_scout flags, a lang name, and a restart to register the id.",
+  "type": "thematic:owned_summon",
+  "base": "squad",
+  "size": [
+    0.5,
+    1.0
+  ],
+  "attributes": {
+    "minecraft:generic.max_health": 40,
+    "minecraft:generic.movement_speed": 0.4,
+    "minecraft:generic.follow_range": 48
+  },
+  "render": {
+    "model": "thematic:drone",
+    "scale": 0.8
+  },
+  "lifespan": 0,
+  "die_with_owner": true,
+  "weightless": true,
+  "squad": {
+    "formation": [
+      {
+        "kind": "surround",
+        "radius": 5,
+        "height": 1.5,
+        "speed": 0.7
+      },
+      {
+        "kind": "escort",
+        "flag": "my_squad_escort",
+        "radius": 4,
+        "height": 2,
+        "speed": 0.8,
+        "passes": true
+      },
+      {
+        "kind": "ring",
+        "flag": "my_squad_scout",
+        "radius": 24,
+        "height": 6,
+        "speed": 0.9,
+        "defend_only": true,
+        "engage": "any"
+      }
+    ],
+    "kit": [
+      "punch"
+    ],
+    "engage": "owner_targets",
+    "engage_memory": 200,
+    "engage_range": 32,
+    "spread_radius": 10,
+    "retreat_below": 0.5,
+    "stand_in": false,
+    "expend": {
+      "speed": 1.4,
+      "seconds": 6,
+      "reach": 1.5,
+      "damage": 40,
+      "radius": 6,
+      "homing_range": 64,
+      "turn": 24,
+      "launch_sound": "minecraft:entity.firework_rocket.launch",
+      "burst_sound": "minecraft:entity.generic.explode"
+    }
+  }
+}

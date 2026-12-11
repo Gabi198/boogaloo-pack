@@ -1,0 +1,13 @@
+name = "Heimlich"
+filename = "heimlich-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "27bca3e86babdf341b06e7e87455e10edba7ea9e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9978216
+project-id = 1836530

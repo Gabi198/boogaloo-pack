@@ -1,0 +1,17 @@
+{
+  "_comment": "Goes to data/<namespace>/armor_tags/<any folders>/<id>.json. The file name is the tag's id, so rename this file (e.g. my_pack_wall_crawler.json). A suit gets everything here by listing the id in its \"tags\". includes: other tags (or suit ids) applied first; this file's own entries then add to or replace theirs. Keys starting with _ are ignored.",
+  "includes": ["tank_i"],
+  "abilities": [
+    {"identifier": "acrobatics", "keybind": "key.thematic.passive", "options": {"fields": {"level": "2"}}},
+    {"identifier": "climbing", "keybind": "key.thematic.utility"},
+    {"identifier": "web_sling", "keybind": "key.thematic.utility", "remove": true}
+  ],
+  "stats": [
+    {"identifier": "thematic:base_generic_speed", "minimum": 30, "maximum": 50}
+  ],
+  "fighting_type": ["BRAWLER", "UTILITY"],
+  "attributes": [
+    {"identifier": "pehkui:jump_height", "effect": 1.4},
+    {"identifier": "pehkui:falling", "effect": 0.5}
+  ]
+}

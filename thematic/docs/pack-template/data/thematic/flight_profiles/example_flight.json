@@ -1,0 +1,18 @@
+{
+  "_comment": "How your hero flies. A profile is a parent plus the differences, so this is nearly always a handful of lines -- inherit one of the six shipped profiles (thematic:no_hands, one_hand_left, one_hand_right, both_hands, jetpack, winged) and say only what makes your character theirs. A suit names one with \"flight_profile\"; a suit that names none flies exactly as it always did, so delete this file if your hero flies like everyone else. Fields: DOCS/addon-format.md section Flight profiles. /reload picks up edits without a restart.",
+  "parent": "thematic:one_hand_right",
+  "hover": {
+    "_comment": "0.175 is Thematic's normal hover. Lower is a drift, higher is a shove.",
+    "speed": 0.14
+  },
+  "fast": {
+    "_comment": "0.375 is Thematic's normal fast flight. acceleration is how hard the velocity is pulled toward where they are looking.",
+    "speed": 0.45,
+    "acceleration": 0.35
+  },
+  "lean": {
+    "_comment": "How far the body lays over, and how quickly it gets there. A heavy flyer leans further and slower.",
+    "maxTilt": 22.0,
+    "springIn": 0.24
+  }
+}

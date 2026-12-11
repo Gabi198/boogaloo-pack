@@ -1,0 +1,13 @@
+{
+  "_comment": "Goes in data/<ns>/throwables/<id>.json. A thrown club that ricochets from body to body (chain: true is three bodies, the nearest within 15 it may hit and see, players first) and then flies home, carrying the club from the thrower's hand.",
+  "model": "mypack:club",
+  "velocity": 2.0,
+  "damage": 6,
+  "discard_on_entity_hit": false,
+  "item_source": "using",
+  "thrown_item": { "pickup": "owner" },
+  "chain": true,
+  "return": { "after_ticks": 40, "speed": 1.8, "catch_distance": 2.0 },
+  "render": { "spin": 36 },
+  "on_entity_hit": [ { "type": "thematic:projectile_damage" } ]
+}

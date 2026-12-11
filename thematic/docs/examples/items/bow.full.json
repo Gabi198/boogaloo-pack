@@ -1,0 +1,17 @@
+{
+  "_comment": "Every bow field. extra_arrows_from and arrow_override_from name the wearer's moves by id (while a data move in arrow_override_from is on, the bow fires its arrow and keeps the last one under track); on_shoot runs once per arrow loosed, with the arrow as its hit.",
+  "type": "thematic:bow",
+  "rarity": "epic",
+  "fireproof": true,
+  "creative_tab": "thematic:equipment",
+  "creative_order": 4800,
+  "pull_speed": 1.0,
+  "ammo": "quiver",
+  "arrow": "thematic:arrow",
+  "extra_arrows_from": ["double_arrow", "survivalist"],
+  "arrow_override_from": { "ability": "grapple", "arrow": "thematic:arrow_grapple", "track": "grapple_entity" },
+  "draw_sound": "thematic:bow_draw",
+  "animation_file": "thematic:greenarrowbow",
+  "stats": { "damage": 3 },
+  "on_shoot": []
+}

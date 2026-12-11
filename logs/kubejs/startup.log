@@ -1,0 +1,13 @@
+[13:00:05] [INIT] KubeJS 2101.7.2-build.381; MC 2101 NeoForge
+[13:00:05] [INIT] Loaded plugins:
+[13:00:05] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSPlugin
+[13:00:05] [INIT] - dev.latvian.mods.kubejs.plugin.builtin.BuiltinKubeJSClientPlugin
+[13:00:05] [INIT] - dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration
+[13:00:05] [INIT] - com.almostreliable.morejs.Plugin
+[13:00:05] [INIT] - com.buuz135.replication.integration.kubejs.ReplicationKubeJSPlugin
+[13:00:05] [INIT] - com.almostreliable.kubeoritech.KubePlugin
+[13:00:15] [INFO] Loaded script startup_scripts:main.js in 0.606 s
+[13:00:15] [INFO] Loaded script startup_scripts:royal_armor.js in 0.018 s
+[13:00:15] [INFO] Loaded 2/2 KubeJS startup scripts in 11.493 s with 0 errors and 0 warnings
+[13:00:18] [INFO] Validated 128 files in kubejs/assets/ in 1986ms
+[13:01:35] [INFO] Validated 8938 files in kubejs/data/ in 76882ms
